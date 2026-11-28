@@ -1,0 +1,17 @@
+---
+title: "Researchers Propose Fault-Tolerant Quantum Processor Architecture Controlled by 20 or Fewer External Wires - Quantum Computing Report"
+date: "2026-11-28"
+updated: "2026-11-28"
+source: "agent"
+category: "error-correction"
+tags: [error-correction, google-news--error-correction]
+url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTWFTSTQwLXVHallLZXJ4dDBmRzJzQXhEcEprSnRIdnk2Z3pDRTVFVjk5TkgtMTlMakVCT0xOWmRzMGxUcl9oV3didnZZOTQ1UGtVcnMxMEk0LTJ6cHI4bGx4djJBdDlUQ19ycUVNUWp0MGJZZGxYSU1MVGxJRVpzOXU4NnpMdnhXcXlfdmFyVHE1VlltSWNTQ0pELUZiOXZtU19RLTJhOEtaN3U5Y2RQVVBnbmwtRExEUk5DclcxM2JfYTRFdVBfRm5lSk5XbGJURUVFUHFRREpvUdIB3wFBVV95cUxOMGI3ajVweTB2TU9saUQxbUdRazZLeFNGcHVmMDM4RzlpY21lM2NuNXV6dEJzTEJNOThkYm52QndsRVVfSGl5M3VuRHZWQWctNW1OcFhiRHRfb0ZaNmowUzhJOTVoTEVZWGY0dHRwcDVoQklUOHJCRUI5ejBnYVdPa0hsbF9kNGRxOERILXNzWURKQ3ZpVEw5UlJsbDBEaEVCd1JwcXdPX25OTzRCZk5DbkxncGhGMXNZd0N2VU0yUzJTdHdoR0ZJaDFUNk9ZVlZFZGtVeE5LMVc3V0R4WHRr?oc=5"
+summary: "Researchers have proposed a fault‑tolerant quantum processor architecture that can be operated using 20 or fewer external control wires, potentially simplifying the hardware needed for large‑scale qua"
+last_verified: "2026-11-28"
+review_by: "2027-02-26"
+stale: false
+---
+
+Researchers have proposed a fault‑tolerant quantum processor architecture that can be operated using 20 or fewer external control wires, potentially simplifying the hardware needed for large‑scale quantum systems. The design aims to preserve error‑correction capabilities while reducing cross‑talk and wiring complexity. The proposal has been reported globally, with coverage aggregates by Google News.
+
+**Source:** [Google News: error correction](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTWFTSTQwLXVHallLZXJ4dDBmRzJzQXhEcEprSnRIdnk2Z3pDRTVFVjk5TkgtMTlMakVCT0xOWmRzMGxUcl9oV3didnZZOTQ1UGtVcnMxMEk0LTJ6cHI4bGx4djJBdDlUQ19ycUVNUWp0MGJZZGxYSU1MVGxJRVpzOXU4NnpMdnhXcXlfdmFyVHE1VlltSWNTQ0pELUZiOXZtU19RLTJhOEtaN3U5Y2RQVVBnbmwtRExEUk5DclcxM2JfYTRFdVBfRm5lSk5XbGJURUVFUHFRREpvUdIB3wFBVV95cUxOMGI3ajVweTB2TU9saUQxbUdRazZLeFNGcHVmMDM4RzlpY21lM2NuNXV6dEJzTEJNOThkYm52QndsRVVfSGl5M3VuRHZWQWctNW1OcFhiRHRfb0ZaNmowUzhJOTVoTEVZWGY0dHRwcDVoQklUOHJCRUI5ejBnYVdPa0hsbF9kNGRxOERILXNzWURKQ3ZpVEw5UlJsbDBEaEVCd1JwcXdPX25OTzRCZk5DbkxncGhGMXNZd0N2VU0yUzJTdHdoR0ZJaDFUNk9ZVlZFZGtVeE5LMVc3V0R4WHRr?oc=5) | 2026-11-28
