@@ -1,52 +1,51 @@
 ---
 title: "Synthesis: Cryptography"
-date: "2026-11-22"
-updated: "2026-11-22"
+date: "2026-11-29"
+updated: "2026-11-29"
 source: "agent"
 category: "syntheses"
 tags: [synthesis, cryptography, auto-generated]
 url: ""
-summary: "Auto-generated synthesis of 1507 entries about cryptography"
-last_verified: "2026-11-22"
-review_by: "2026-11-22"
+summary: "Auto-generated synthesis of 1648 entries about cryptography"
+last_verified: "2026-11-29"
+review_by: "2026-11-29"
 stale: false
 ---
 
-# Cryptography: Knowledge Wiki Overview
+# Cryptography: Knowledge Wiki Synthesis
 
-## Current State
-Cryptography is undergoing a pivotal transition driven by the dual pressures of quantum computing threats and increasingly sophisticated attack surfaces. The field spans classical encryption, post-quantum cryptography (PQC), homomorphic encryption, and privacy-preserving computation, with standardization efforts and enterprise adoption accelerating rapidly. Both theoretical foundations and practical implementations are evolving in tandem to address emerging vulnerabilities.
+## Overview
+Cryptography is undergoing a fundamental transition driven by the dual threats of quantum computing and increasingly sophisticated cyberattacks. The field is rapidly shifting from classical schemes like elliptic-curve cryptography (ECC) toward post-quantum alternatives, while simultaneously advancing privacy-preserving techniques such as homomorphic encryption and oblivious RAM. Both industry and academia are racing to standardize and deploy quantum-resistant solutions before large-scale quantum computers render current protections obsolete.
 
 ---
 
 ## Key Developments
-- **Post-quantum cryptography** is maturing beyond NIST standardization, with new hardness assumptions (e.g., quantum stabilizer decoding) diversifying the PQC foundation
-- **Hybrid key establishment** protocols combining classical and post-quantum KEMs are being designed for resilience during the transition period
-- **Homomorphic encryption** (e.g., CKKS) is advancing in precision and efficiency, enabling computation on encrypted data
-- **Oblivious RAM (ORAM)** and quantum variants (OQRAM) are protecting memory access patterns in untrusted and delegated computing environments
-- **Threshold cryptography** (e.g., robust ECDSA at scale) is enabling decentralized signing for blockchain and distributed systems
-- **Side-channel attacks** on hash functions (SHA-256, HMAC) remain active research concerns
-- **DNS and public Wi-Fi attacks** highlight persistent gaps between cryptographic theory and real-world deployment
+- **Post-quantum migration**: Ethereum and major enterprises are actively phasing out ECC in favor of hash-based and lattice-based signature schemes
+- **New hardness assumptions**: Research is expanding the mathematical foundations of post-quantum cryptography beyond a small set of assumptions, including quantum stabilizer decoding
+- **Privacy-preserving computation**: Advances in CKKS homomorphic encryption and Oblivious RAM (ORAM) are enabling secure computation on untrusted hardware
+- **Threshold cryptography**: Robust, scalable threshold ECDSA protocols are maturing for real-world deployment in blockchain and distributed systems
+- **Side-channel vulnerabilities**: SHA-2 and HMAC remain susceptible to soft analytical side-channel attacks, highlighting persistent implementation risks
+- **Infrastructure threats**: DNS hijacking on public Wi-Fi and credential theft remain active, practical concerns alongside theoretical advances
 
 ---
 
 ## Key Players & Organizations
-- **NIST** – driving PQC standardization
-- **NSA** – historical and ongoing cryptanalysis capabilities
-- **Keyfactor** – enterprise PKI and post-quantum migration ($200M+ ARR)
-- **Academic research community** – arXiv-driven advances in PQC, PIR, and secure computation
-- **IBM** – historical (Harvest supercomputer) and ongoing cryptographic hardware
+- **Ethereum core developers** (post-quantum signature transition)
+- **Keyfactor** (enterprise PKI and post-quantum migration services)
+- **NSA / NIST** (standards development and historical cryptanalysis capability)
+- **Academic research groups** (arXiv-published advances in PIR, ORAM, and cipher cryptanalysis)
 
 ---
 
 ## Outlook
-The cryptographic landscape will increasingly bifurcate into **legacy migration** (enterprises transitioning to PQC) and **frontier research** (quantum-native protocols, fully homomorphic encryption at scale). Automation and AI-assisted cryptanalysis will pressure both sides, making agile, hybrid cryptographic architectures the dominant paradigm
+The near-term priority is completing post-quantum standardization and enabling enterprise migration at scale. Longer term, quantum-native cryptographic primitives — including oblivious quantum RAM — will emerge as quantum hardware matures. Implementation security and key management will remain persistent challenges regardless of the underlying algorithm.
 
 ## Source Entries
 
 - [[a-tutorial-on-oblivious-random-access-memory|A Tutorial on Oblivious Random Access Memory]]
 - [[how-candidates-could-use-ai-for-good|How Candidates Could Use AI for Good]]
 - [[hacking-public-wi-fi-dns-to-steal-credentials|Hacking Public Wi-Fi DNS to Steal Credentials]]
+- [[ethereum-plans-shift-to-hash-based-signatures-for-post-quant|Ethereum Plans Shift to Hash-Based Signatures for Post-Quantum Security]]
 - [[post-quantum-cryptography-from-quantum-stabilizer-decoding|Post-Quantum Cryptography from Quantum Stabilizer Decoding]]
 - [[high-precision-ckks-with-fixed-modulus-consumption|High-Precision CKKS with fixed Modulus Consumption]]
 - [[oqram-oblivious-quantum-random-access-memory-for-securing-de|OQRAM: Oblivious Quantum Random Access Memory for Securing Delegated Quantum Queries]]
@@ -58,4 +57,3 @@ The cryptographic landscape will increasingly bifurcate into **legacy migration*
 - [[robust-ecdsa-threshold-signing-at-scale|Robust ECDSA Threshold Signing at Scale]]
 - [[doubly-efficient-private-information-retrieval-from-modular-|Doubly-Efficient Private Information Retrieval from Modular Forms]]
 - [[the-breakdown-of-classical-minicrypt-equivalences-in-the-qua|The Breakdown of Classical Minicrypt Equivalences in the Quantum-Computation Classical-Communication Model]]
-- [[transcript-bound-combiners-for-downgrade-resilient-hybrid-po|Transcript-Bound Combiners for Downgrade-Resilient Hybrid Post-Quantum Key Establishment: Definition, Proof, and Embedded-Device Cost]]

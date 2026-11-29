@@ -14,7 +14,7 @@ stale: false
 
 # All Tools
 
-Auto-generated index of tools extracted from wiki entries. 112 tools with 2+ mentions.
+Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ mentions.
 
 ## CUDA-Q
 *Mentioned in 36 entries*
@@ -36,7 +36,7 @@ Auto-generated index of tools extracted from wiki entries. 112 tools with 2+ men
 - [[nvidia-expands-open-source-cuda-q-platform-for-fault-toleran]]
 
 ## PennyLane
-*Mentioned in 32 entries*
+*Mentioned in 33 entries*
 
 - [[as-we-gear-up-for-qhack-2026the-premier-quantum-coding-compe]]
 - [[catch-the-session-from-100---230-pm-to-learn-how-pennylane-p]]
@@ -207,6 +207,15 @@ Auto-generated index of tools extracted from wiki entries. 112 tools with 2+ men
 - [[psiquantum-and-brookhaven-national-lab-partner-to-develop-fa]]
 - [[updates-from-the-team-behind-constructpsiquantums-open-acces]]
 
+## Google News
+*Mentioned in 5 entries*
+
+- [[qmines-limited-stock-price-prediction-today-tomorrow-next-we]]
+- [[quantum-x-labs-launches-quantum-error-correction-program---q]]
+- [[tracking-progress-on-the-path-to-ibm-quantum-starling---ibm-]]
+- [[zapata-election-numbers---kgns]]
+- [[zapata-quantum-inc-sec-filing-aug-11-2026---stock-titan]]
+
 ## CUDA-Q Logical
 *Mentioned in 5 entries*
 
@@ -283,14 +292,6 @@ Auto-generated index of tools extracted from wiki entries. 112 tools with 2+ men
 - [[qc-ware-demonstration-of-hybrid-quantum-classical-workflow-u]]
 - [[qc-wares-promethium-executes-first-quantum-chemistry-run-on-]]
 
-## Google News
-*Mentioned in 4 entries*
-
-- [[quantum-x-labs-launches-quantum-error-correction-program---q]]
-- [[tracking-progress-on-the-path-to-ibm-quantum-starling---ibm-]]
-- [[zapata-election-numbers---kgns]]
-- [[zapata-quantum-inc-sec-filing-aug-11-2026---stock-titan]]
-
 ## variational quantum eigensolver
 *Mentioned in 4 entries*
 
@@ -298,6 +299,14 @@ Auto-generated index of tools extracted from wiki entries. 112 tools with 2+ men
 - [[connectivity-controls-variational-accessibility-in-symmetry-]]
 - [[demonstration-of-subspace-search-variational-quantum-eigenso]]
 - [[on-the-convergence-of-the-variational-quantum-eigensolver-an]]
+
+## TFHE
+*Mentioned in 4 entries*
+
+- [[bolt-fhe-an-efficient-unified-framework-for-gpu-based-tfhe-b]]
+- [[descent-pbs-programmable-bootstrapping-beyond-the-ring-dimen]]
+- [[low-noise-multi-value-bootstrapping-via-log-unit-lattice-sea]]
+- [[lutune-automated-lookup-table-optimization-for-efficient-tfh]]
 
 ## Pelagos
 *Mentioned in 4 entries*
@@ -461,13 +470,6 @@ Auto-generated index of tools extracted from wiki entries. 112 tools with 2+ men
 - [[pasqal-launches-neutral-atom-agentic-toolkit-and-demonstrate]]
 - [[what-if-your-next-quantum-experiment-started-in-your-coding-]]
 
-## TFHE
-*Mentioned in 3 entries*
-
-- [[bolt-fhe-an-efficient-unified-framework-for-gpu-based-tfhe-b]]
-- [[descent-pbs-programmable-bootstrapping-beyond-the-ring-dimen]]
-- [[low-noise-multi-value-bootstrapping-via-log-unit-lattice-sea]]
-
 ## Strongpoint
 *Mentioned in 3 entries*
 
@@ -502,6 +504,13 @@ Auto-generated index of tools extracted from wiki entries. 112 tools with 2+ men
 - [[anyon-technologies-and-q-ctrl-partner-on-self-calibrating-hy]]
 - [[q-ctrl-demonstrates-push-button-cold-start-calibration-on-qu]]
 - [[q-ctrl-unifies-boulder-opal-and-fire-opal-into-autonomous-en]]
+
+## Lean 4
+*Mentioned in 3 entries*
+
+- [[google-deepmind-and-google-quantum-ai-use-lean-4-to-discover]]
+- [[researchers-introduce-qeclean-framework-to-formally-verify-q]]
+- [[trotter-error-bounds-in-lean-4-with-a-cancellation-aware-ana]]
 
 ## Rust
 *Mentioned in 2 entries*
@@ -827,17 +836,17 @@ Auto-generated index of tools extracted from wiki entries. 112 tools with 2+ men
 - [[q-ctrl-expands-fire-opal-suite-with-constrained-optimization]]
 - [[q-ctrl-unifies-boulder-opal-and-fire-opal-into-autonomous-en]]
 
-## Lean 4
-*Mentioned in 2 entries*
-
-- [[google-deepmind-and-google-quantum-ai-use-lean-4-to-discover]]
-- [[researchers-introduce-qeclean-framework-to-formally-verify-q]]
-
 ## ForShor
 *Mentioned in 2 entries*
 
 - [[zapata-and-umd-launch-forshor-for-verified-ai-assisted-quant]]
 - [[zapata-quantums-forshor-launches-open-challenge-for-ai-verif]]
+
+## ForShor.ai
+*Mentioned in 2 entries*
+
+- [[zapata-quantum-and-university-of-maryland-launch-forshorai-f]]
+- [[zapata-quantum-launches-forshorai-an-ai-drive---pluang]]
 
 ## Quantum Watchdog
 *Mentioned in 2 entries*
@@ -850,3 +859,9 @@ Auto-generated index of tools extracted from wiki entries. 112 tools with 2+ men
 
 - [[nvidiaai-s-open-source-holoscan-sensor-bridge-hsb-is-a-power]]
 - [[we-added-support-for-nvidias-open-source-holoscan-sensor-bri]]
+
+## Qmod
+*Mentioned in 2 entries*
+
+- [[classiq-collaborations-with-shionogi-kddi-research-and-softb]]
+- [[classiq-updates-qmod-compiler-to-synthesize-2048-bit-shors-a]]
