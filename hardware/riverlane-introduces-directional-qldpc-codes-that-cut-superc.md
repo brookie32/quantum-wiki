@@ -1,0 +1,17 @@
+---
+title: "Riverlane Introduces Directional qLDPC Codes That Cut Superconducting Qubit Overhead by Up to 70% on Standard Square Grids - Quantum Computing Report"
+date: "2026-11-30"
+updated: "2026-12-01"
+source: "agent"
+category: "hardware"
+tags: [hardware, google-news--error-correction-companies]
+url: "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSGNOS1NMa2NfTUVtUVZnQ2xjeXI2cnIwU2t3aVVWT19KUG1qWjBaX3dkc1FRN0wxYVdzei1HbXl1eXMwZEVJTnlJNFh4VVBUaDBfT3VwZmlZUHBRemU2ZDlaYnpDNzU3ZDhhNUY3N0RvMWpkZDdLQktfNXgtY1FwUWhxQkpqNk1XNHgtZE5lNVRaSFdkZmlnWnJCMERBS2w5WXoxT1lGY1c4SDZsT0Z3Qk9fUWlicUxDSncyTTFCMGdnYVBYelk1NFh2ekJOX2xGNFoxNlpvQVk1aWhqdWJyc3dLdWgzbThjZ2xINVFR0gHzAUFVX3lxTE9qcV9zcWN3dTNEYlJfN3NxWElvclQyejRtbDNqcjFxSzFCOVduOGQtZWhZVV8weGluUjI5Q0RSNFFjbnNURVAtYVF4YVpuNDJfbXFJTC1BZXNOQ1ZXLTYzT1ZzVlphVXlfdGlZb1o5Nkx0NWQyR3ZzeDhvcWJfb2VBRVBxcnVYTU9XNTZkcFZiNG5td2FyYy0wOWNXTURxN0RWa2tUdV9PQXF2dFNiOG9rWnVmWG1fWXloM3BVVThXNE5hRHkxeG0zZkw2a1p2bVZYSjFRby0tQjdpblZyQ2w1VXY5eHE3UmplS1RCdXdTT1JqTQ?oc=5"
+summary: "Riverlane has announced a new family of directional quantum low‑density parity‑check (qLDPC) codes that target superconducting qubit devices arranged on standard square grids. According to the company"
+last_verified: "2026-12-01"
+review_by: "2027-03-01"
+stale: false
+---
+
+Riverlane has announced a new family of directional quantum low‑density parity‑check (qLDPC) codes that target superconducting qubit devices arranged on standard square grids. According to the company, the codes can reduce logical‑qubit overhead by as much as 70 %,
+
+**Source:** [Google News: error correction companies](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSGNOS1NMa2NfTUVtUVZnQ2xjeXI2cnIwU2t3aVVWT19KUG1qWjBaX3dkc1FRN0wxYVdzei1HbXl1eXMwZEVJTnlJNFh4VVBUaDBfT3VwZmlZUHBRemU2ZDlaYnpDNzU3ZDhhNUY3N0RvMWpkZDdLQktfNXgtY1FwUWhxQkpqNk1XNHgtZE5lNVRaSFdkZmlnWnJCMERBS2w5WXoxT1lGY1c4SDZsT0Z3Qk9fUWlicUxDSncyTTFCMGdnYVBYelk1NFh2ekJOX2xGNFoxNlpvQVk1aWhqdWJyc3dLdWgzbThjZ2xINVFR0gHzAUFVX3lxTE9qcV9zcWN3dTNEYlJfN3NxWElvclQyejRtbDNqcjFxSzFCOVduOGQtZWhZVV8weGluUjI5Q0RSNFFjbnNURVAtYVF4YVpuNDJfbXFJTC1BZXNOQ1ZXLTYzT1ZzVlphVXlfdGlZb1o5Nkx0NWQyR3ZzeDhvcWJfb2VBRVBxcnVYTU9XNTZkcFZiNG5td2FyYy0wOWNXTURxN0RWa2tUdV9PQXF2dFNiOG9rWnVmWG1fWXloM3BVVThXNE5hRHkxeG0zZkw2a1p2bVZYSjFRby0tQjdpblZyQ2w1VXY5eHE3UmplS1RCdXdTT1JqTQ?oc=5) | 2026-11-30
