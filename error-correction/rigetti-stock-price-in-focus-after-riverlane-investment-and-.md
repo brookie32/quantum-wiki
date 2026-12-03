@@ -1,0 +1,17 @@
+---
+title: "Rigetti Stock Price In Focus After Riverlane Investment And Cybersecurity Warning - Simply Wall St"
+date: "2026-12-03"
+updated: "2026-12-03"
+source: "agent"
+category: "error-correction"
+tags: [error-correction, google-news--error-correction-companies]
+url: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbmdTRjYxTkYxQUtBVEoteTlaWHVIdUg0eXhnQTgzWVVfOGxVYkR5cnBmcmluZ3Fsb29GMTVWb01VdWdMYTh0WTc4TS05bnVyUC1LUU1CeXhTNkRhQlBxU3RYbkQtQlljbndFWkdhNWVkQ0FvRkJPUFNlOWRrUTVUNGtha0k3Q1A0QW1CbWRYakhaM2p4WXlXcFk1ZjByZkJIVU5ud3JHS0l3UWxVM3Zkb1VsX25DSXdRaTl1ZXBzSUdDRDBrU1VER3k5d1otSGJzMUVzWUl1OHZpRXdwSGfSAd4BQVVfeXFMTW5nU0Y2MU5GMUFLQVRKLXk5Wlh1SHVINHl4Z0E4M1lVXzhsVWJEeXJwZnJpbmdxbG9vRjE1Vm9NVXVnTGE4dFk3OE0tOW51clAtS1FNQnl4UzZEYUJQcVN0WG5ELUJZY253RVpHYTVlZENBb0ZCT1BTZTlka1E1VDRrYWtJN0NQNEFtQm1kWGpIWjNqeFl5V3BZNWYwcmZCSFVObndyR0tJd1FsVTN2ZG9VbF9uQ0l3UWk5dWVwc0lHQ0Qwa1NVREd5OXdaLUhiczFFc1lJdTh2aUV3cEhn?oc=5"
+summary: "Rigetti’s share price is currently in focus after news of a new investment from Riverlane and a subsequent cybersecurity warning concerning the company. The developments were reported on simplywallst."
+last_verified: "2026-12-03"
+review_by: "2027-03-03"
+stale: false
+---
+
+Rigetti’s share price is currently in focus after news of a new investment from Riverlane and a subsequent cybersecurity warning concerning the company. The developments were reported on simplywallst.com and subsequently aggregated by Google News for up‑to‑date coverage. The story highlights investor interest coupled with potential security concerns that may influence market perception of Rigetti’s valuation.
+
+**Source:** [Google News: error correction companies](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbmdTRjYxTkYxQUtBVEoteTlaWHVIdUg0eXhnQTgzWVVfOGxVYkR5cnBmcmluZ3Fsb29GMTVWb01VdWdMYTh0WTc4TS05bnVyUC1LUU1CeXhTNkRhQlBxU3RYbkQtQlljbndFWkdhNWVkQ0FvRkJPUFNlOWRrUTVUNGtha0k3Q1A0QW1CbWRYakhaM2p4WXlXcFk1ZjByZkJIVU5ud3JHS0l3UWxVM3Zkb1VsX25DSXdRaTl1ZXBzSUdDRDBrU1VER3k5d1otSGJzMUVzWUl1OHZpRXdwSGfSAd4BQVVfeXFMTW5nU0Y2MU5GMUFLQVRKLXk5Wlh1SHVINHl4Z0E4M1lVXzhsVWJEeXJwZnJpbmdxbG9vRjE1Vm9NVXVnTGE4dFk3OE0tOW51clAtS1FNQnl4UzZEYUJQcVN0WG5ELUJZY253RVpHYTVlZENBb0ZCT1BTZTlka1E1VDRrYWtJN0NQNEFtQm1kWGpIWjNqeFl5V3BZNWYwcmZCSFVObndyR0tJd1FsVTN2ZG9VbF9uQ0l3UWk5dWVwc0lHQ0Qwa1NVREd5OXdaLUhiczFFc1lJdTh2aUV3cEhn?oc=5) | 2026-12-03
