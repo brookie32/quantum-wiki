@@ -1,0 +1,17 @@
+---
+title: "Quantinuum Demonstrates Real-Time GPU-Decoded Universal Fault-Tolerant Computation on 98-Qubit Helios Processor - Quantum Computing Report"
+date: "2026-12-02"
+updated: "2026-12-03"
+source: "agent"
+category: "hardware"
+tags: [hardware, google-news--error-correction]
+url: "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS2tBZjFUQ29jS082ajNrQ0txMzlVVUI0dWRzT1Y3el93UmxtdjFnLUVMMTk4eHFwLXZZNEd5b18xUndOYmZZYWNZdjc0RENHU0QySjFMbEh4TmMwSU5ySHcyVFF1R1J4RGYzU3VOdkoxY0g4Uy04akVZb0htV2oweTRfejV3U2lXSk1OajZyU2lTeE1ZSnYwLXNUcDZPR2dCVDZLN0lkS2xaY3doemNPLXRZaHdpU2cxM05pM1JmWWNtX2tVcVBvb2dXTjYyam9ONEZuMkdtWk10RVRCazJVNtIB5gFBVV95cUxQRTBDb3B1ckY4R3ZxczBHZzRFeVhQWW1vVDBqczdYd0ZsLWY5d3VnY1RLaUd6MmFMbUJGY19Wb180bHc3d2l2cjZVQ3UwWFotRHE0d1hkVzRKTnptZ2JLb1A1aERCZ1RpblNicjhLZUc5cVhldzYwVFBSMEFwWXRfNEFJSEFVYkZNWmlmbUpZMmNwR0loLWZUNEZXU2R4OXBQQnpVd3JkclBwT2V0UmMyOUtaUmZBUk1SNTZQaUZrQkd6Sk1mQVRHV3BJdDN0cGNSeUtyb0xMX0pmU1dwdk4waWZEaGdXQQ?oc=5"
+summary: "Quantinuum has shown that its 98‑qubit Helios processor can perform universal, fault‑tolerant quantum computations with real‑time decoding using GPUs. The achievement marks a key step toward practical"
+last_verified: "2026-12-03"
+review_by: "2027-03-03"
+stale: false
+---
+
+Quantinuum has shown that its 98‑qubit Helios processor can perform universal, fault‑tolerant quantum computations with real‑time decoding using GPUs. The achievement marks a key step toward practical large‑scale quantum processing and is covered in global news feeds via Google News aggregates.
+
+**Source:** [Google News: error correction](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS2tBZjFUQ29jS082ajNrQ0txMzlVVUI0dWRzT1Y3el93UmxtdjFnLUVMMTk4eHFwLXZZNEd5b18xUndOYmZZYWNZdjc0RENHU0QySjFMbEh4TmMwSU5ySHcyVFF1R1J4RGYzU3VOdkoxY0g4Uy04akVZb0htV2oweTRfejV3U2lXSk1OajZyU2lTeE1ZSnYwLXNUcDZPR2dCVDZLN0lkS2xaY3doemNPLXRZaHdpU2cxM05pM1JmWWNtX2tVcVBvb2dXTjYyam9ONEZuMkdtWk10RVRCazJVNtIB5gFBVV95cUxQRTBDb3B1ckY4R3ZxczBHZzRFeVhQWW1vVDBqczdYd0ZsLWY5d3VnY1RLaUd6MmFMbUJGY19Wb180bHc3d2l2cjZVQ3UwWFotRHE0d1hkVzRKTnptZ2JLb1A1aERCZ1RpblNicjhLZUc5cVhldzYwVFBSMEFwWXRfNEFJSEFVYkZNWmlmbUpZMmNwR0loLWZUNEZXU2R4OXBQQnpVd3JkclBwT2V0UmMyOUtaUmZBUk1SNTZQaUZrQkd6Sk1mQVRHV3BJdDN0cGNSeUtyb0xMX0pmU1dwdk4waWZEaGdXQQ?oc=5) | 2026-12-02
