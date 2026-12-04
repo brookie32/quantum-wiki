@@ -1,0 +1,17 @@
+---
+title: "Daughter, grandkids of woman who died in fire seek $4.4 million settlement OK - The Eastsider LA"
+date: "2026-12-04"
+updated: "2026-12-04"
+source: "agent"
+category: "machine-learning"
+tags: [machine-learning, google-news--qml-companies]
+url: "https://news.google.com/rss/articles/CBMikgJBVV95cUxNaXU3NXA5Z0V3R3RrZVBPV1lMTlJidEs3TU55c25xaG9sQzd5S1k2UFMyaldiaVhUVjRoT2VfeDczWVl6Ry0zcDAwUXdDT1FGNDFsbHg5eE9wTEJhY192bk9OS2ZTc0MxZW81M0xXS29TbjZ0bWIzS2NDUFNtSUFQMy12Qm1YclFBVG9idGhxY1VWcEF4SUJ5eWRjaDcyUFU3YVBacGlNblVvb0lUN2dnc095SGp4eGxsQXBrZFVLdUIxVUtXQnluR0JUbHF6dXlaSTVReUtJTl9tMkZOcHh5cVh1c0RXR2RUVEZObGM5dkViY1hDcEN3bHRxbkRaZF9TS3JWd2J5VkthMnNEVWk1MGh30gGXAkFVX3lxTE1TU09HX2Vwc3BNM1I0TzdsWnN2dktXNG50LWdTZUFuNkxLWE0wTTRaMXJIbTFERndOanFycjlGNWlHbWdzWE9UQTc0bkdvdFlyUmREU1hwX1VTc0NyOV9GQ0hJZjg2U1U0YWJqcU9JTWdnUmtDbFlVTE5QdHkyZTI3Q0pRYWRRdUVHVURYck84bWtiQ3NfdnVWMzBvS3kyemc1Y1JNRi1idDh2bjB5NllIQy01YW9rbFpXcTlVekRyenIzVkJqY1BIMHdhSTlJVVhSMU9VQjk0bDd6MTdfcm5vdnhsQzktQnRJNVBWLWFhNmRBUlVSWDhCdEVjUGVyUjJSSzcyMWk0bFVGNW5IN19LN0hnRnEwQQ?oc=5"
+summary: "The Eastsider LA reports that the daughter and grandchildren of a woman who died in a house‑fire are seeking a $4.4 million settlement related to the incident. The filing indicates they allege liabili"
+last_verified: "2026-12-04"
+review_by: "2027-03-04"
+stale: false
+---
+
+The Eastsider LA reports that the daughter and grandchildren of a woman who died in a house‑fire are seeking a $4.4 million settlement related to the incident. The filing indicates they allege liability on behalf of the party responsible for the fire, though specific details about defendants or damages remain unpublicised. The case is currently proceeding through civil litigation, with any settlement still pending confirmation.
+
+**Source:** [Google News: QML companies](https://news.google.com/rss/articles/CBMikgJBVV95cUxNaXU3NXA5Z0V3R3RrZVBPV1lMTlJidEs3TU55c25xaG9sQzd5S1k2UFMyaldiaVhUVjRoT2VfeDczWVl6Ry0zcDAwUXdDT1FGNDFsbHg5eE9wTEJhY192bk9OS2ZTc0MxZW81M0xXS29TbjZ0bWIzS2NDUFNtSUFQMy12Qm1YclFBVG9idGhxY1VWcEF4SUJ5eWRjaDcyUFU3YVBacGlNblVvb0lUN2dnc095SGp4eGxsQXBrZFVLdUIxVUtXQnluR0JUbHF6dXlaSTVReUtJTl9tMkZOcHh5cVh1c0RXR2RUVEZObGM5dkViY1hDcEN3bHRxbkRaZF9TS3JWd2J5VkthMnNEVWk1MGh30gGXAkFVX3lxTE1TU09HX2Vwc3BNM1I0TzdsWnN2dktXNG50LWdTZUFuNkxLWE0wTTRaMXJIbTFERndOanFycjlGNWlHbWdzWE9UQTc0bkdvdFlyUmREU1hwX1VTc0NyOV9GQ0hJZjg2U1U0YWJqcU9JTWdnUmtDbFlVTE5QdHkyZTI3Q0pRYWRRdUVHVURYck84bWtiQ3NfdnVWMzBvS3kyemc1Y1JNRi1idDh2bjB5NllIQy01YW9rbFpXcTlVekRyenIzVkJqY1BIMHdhSTlJVVhSMU9VQjk0bDd6MTdfcm5vdnhsQzktQnRJNVBWLWFhNmRBUlVSWDhCdEVjUGVyUjJSSzcyMWk0bFVGNW5IN19LN0hnRnEwQQ?oc=5) | 2026-12-04
