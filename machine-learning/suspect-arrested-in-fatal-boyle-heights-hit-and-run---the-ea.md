@@ -1,0 +1,17 @@
+---
+title: "Suspect arrested in fatal Boyle Heights hit-and-run - The Eastsider LA"
+date: "2026-12-04"
+updated: "2026-12-04"
+source: "agent"
+category: "machine-learning"
+tags: [machine-learning, google-news--qml-companies]
+url: "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbHBZcUJaSHdVZGRFSkJhSDlMSW1SQWVRYnVSOEtfZmZ3Z0k5b0ZtSFFud3lqY1dodHNXTjVRNjhKNlE1bHR5ZEEtd3hWMlRWdS1TMGxwVEcyeVQ4ak03a1F1cURQUnVkcjhYZnl0dU5rcjczQUJHZ3FUVU1HbHFnc0RvY0lXR0hYUTdzcjJER05rTF9mTnRCdHQxbVF2SFpseDhXT25ET19VbVBMakR4MEtMeDVnTU1McEUwU29kNHEtOG5YVC1zRHF2ZWxBbGdUUzUtMW5VZDJYRDR1X1cyRHBkM0ZwYzc1S3hsa0NlTzJTZ9IB9wFBVV95cUxNbjFsTmpBc2gwYXZQRW1zUnJjYlZ1SlE3cXYxbWN1R3NMSWNGTVpKX01JNWtCV0JGX0k0eWxPcVRYWTNydmMtbXdGNUNFSzktWFhrMjRqd3poMVJRUHZEVW9mS1JKS2hCeVg1N0lkSDQ1WVBjWENET2dtVEgzMDlMbVlPUXNlRmtZM3htczNYV1plYzQwVnJaNF9YMENLRGQ1RGJSVlhobGl2V1QwdkJRajM4NFdZbEx6RzRleVdPRURLTjY2VzI5WmMwbDh0bl80aUlPaTF3eXdqWGgyOGF6c2o1WFpSLXN6RjJwRnBKMU1pWTFqaS1N?oc=5"
+summary: "A suspect was arrested following a fatal hit‑and‑run in Boyle Heights, Los Angeles. Police recovered the vehicle and identified the driver as a local resident; he was taken into custody pending furthe"
+last_verified: "2026-12-04"
+review_by: "2027-03-04"
+stale: false
+---
+
+A suspect was arrested following a fatal hit‑and‑run in Boyle Heights, Los Angeles. Police recovered the vehicle and identified the driver as a local resident; he was taken into custody pending further investigation by the LAPD. The incident prompted a broader review of traffic safety measures in the neighborhood.
+
+**Source:** [Google News: QML companies](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbHBZcUJaSHdVZGRFSkJhSDlMSW1SQWVRYnVSOEtfZmZ3Z0k5b0ZtSFFud3lqY1dodHNXTjVRNjhKNlE1bHR5ZEEtd3hWMlRWdS1TMGxwVEcyeVQ4ak03a1F1cURQUnVkcjhYZnl0dU5rcjczQUJHZ3FUVU1HbHFnc0RvY0lXR0hYUTdzcjJER05rTF9mTnRCdHQxbVF2SFpseDhXT25ET19VbVBMakR4MEtMeDVnTU1McEUwU29kNHEtOG5YVC1zRHF2ZWxBbGdUUzUtMW5VZDJYRDR1X1cyRHBkM0ZwYzc1S3hsa0NlTzJTZ9IB9wFBVV95cUxNbjFsTmpBc2gwYXZQRW1zUnJjYlZ1SlE3cXYxbWN1R3NMSWNGTVpKX01JNWtCV0JGX0k0eWxPcVRYWTNydmMtbXdGNUNFSzktWFhrMjRqd3poMVJRUHZEVW9mS1JKS2hCeVg1N0lkSDQ1WVBjWENET2dtVEgzMDlMbVlPUXNlRmtZM3htczNYV1plYzQwVnJaNF9YMENLRGQ1RGJSVlhobGl2V1QwdkJRajM4NFdZbEx6RzRleVdPRURLTjY2VzI5WmMwbDh0bl80aUlPaTF3eXdqWGgyOGF6c2o1WFpSLXN6RjJwRnBKMU1pWTFqaS1N?oc=5) | 2026-12-04
