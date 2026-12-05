@@ -1,0 +1,17 @@
+---
+title: "Veterans plan Sunday vigil for Boyle Heights hit-and-run victim - The Eastsider LA"
+date: "2026-12-05"
+updated: "2026-12-05"
+source: "agent"
+category: "machine-learning"
+tags: [machine-learning, google-news--qml-companies]
+url: "https://news.google.com/rss/articles/CBMiggJBVV95cUxNa1VRS2JkLXlsRHZyV1dsX1V4N0huY2kxQjJFcU9jVVpYMHlFUl9qeUNzQ1cyaGJvOVdmRXd4QTRYSEpMeHNBTlItdzdacmZtTDdTLWFCLTNfUU91Q2liUUFtRkh5Zzd3VjFHU0NYRmR5S2tQR01CdXViMkpiakZ5Q2czU3NqSWZzQVdadEhQemFuaHNtUm1GWjVfRy1RU3NJelNacktkNlEyRVV3cFh5SHNpYkNmTFdOTFBzcjlPZGVRWnBZWThVbVNWb3pLdUhJT2JxSGZqdlo4dmtlY0NzYS1tUlJ2UmI5RU5ETjR5RDRpcmJCVkZHWU5uVHRVNlB5OXfSAYcCQVVfeXFMTUh0VE1RRDNUaWtTOWxYUkMtWE95cXBWYXVHMVlfbDhTWlJqbXFoeWtyMzlscVAyRElWby12aFAwWGZXTmFnVkNkeEpOci1mN3VHczA3T0F3NGNvcEpUcW9Cd3Q2UzBrR3JUSV9SOGJlRkdWR3Z2dmppZXcxRTlsTWlSVEFzdXJZWXdsTWtLTGVWRDJTUkp1NXBmbm5DNmJHTEFZeHFYYkU1Y2c0WEdVd3B0TGRJcW5nRVpwWFpuZUo1RVBNTm5FR2lyV05OOHRfaVM2Ul9tVUI3dEpmYTEzclhpSXlxZllsc19WdWN2NnV0WFhVUVhkSzQ1RHNFSzNpbXp5UFBIdTA?oc=5"
+summary: "Veterans are organizing a Sunday vigil in Boyle Heights to honor a local victim of a hit-and-run incident. The plans were reported by *The Eastsider LA*, with coverage aggregated through Google News. "
+last_verified: "2026-12-05"
+review_by: "2027-03-05"
+stale: false
+---
+
+Veterans are organizing a Sunday vigil in Boyle Heights to honor a local victim of a hit-and-run incident. The plans were reported by *The Eastsider LA*, with coverage aggregated through Google News. No additional details about the event or victim were provided.
+
+**Source:** [Google News: QML companies](https://news.google.com/rss/articles/CBMiggJBVV95cUxNa1VRS2JkLXlsRHZyV1dsX1V4N0huY2kxQjJFcU9jVVpYMHlFUl9qeUNzQ1cyaGJvOVdmRXd4QTRYSEpMeHNBTlItdzdacmZtTDdTLWFCLTNfUU91Q2liUUFtRkh5Zzd3VjFHU0NYRmR5S2tQR01CdXViMkpiakZ5Q2czU3NqSWZzQVdadEhQemFuaHNtUm1GWjVfRy1RU3NJelNacktkNlEyRVV3cFh5SHNpYkNmTFdOTFBzcjlPZGVRWnBZWThVbVNWb3pLdUhJT2JxSGZqdlo4dmtlY0NzYS1tUlJ2UmI5RU5ETjR5RDRpcmJCVkZHWU5uVHRVNlB5OXfSAYcCQVVfeXFMTUh0VE1RRDNUaWtTOWxYUkMtWE95cXBWYXVHMVlfbDhTWlJqbXFoeWtyMzlscVAyRElWby12aFAwWGZXTmFnVkNkeEpOci1mN3VHczA3T0F3NGNvcEpUcW9Cd3Q2UzBrR3JUSV9SOGJlRkdWR3Z2dmppZXcxRTlsTWlSVEFzdXJZWXdsTWtLTGVWRDJTUkp1NXBmbm5DNmJHTEFZeHFYYkU1Y2c0WEdVd3B0TGRJcW5nRVpwWFpuZUo1RVBNTm5FR2lyV05OOHRfaVM2Ul9tVUI3dEpmYTEzclhpSXlxZllsc19WdWN2NnV0WFhVUVhkSzQ1RHNFSzNpbXp5UFBIdTA?oc=5) | 2026-12-05
