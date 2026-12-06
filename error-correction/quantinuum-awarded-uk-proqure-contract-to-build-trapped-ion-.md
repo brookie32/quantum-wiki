@@ -1,0 +1,17 @@
+---
+title: "Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane - Quantum Computing Report"
+date: "2026-12-06"
+updated: "2026-12-06"
+source: "agent"
+category: "error-correction"
+tags: [error-correction, google-news--error-correction-companies]
+url: "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb0ljdXZXN1JYOVpiSk9LSXN1OTBqdXh3TlFKVXUtSV8tNm82R0dJRk1weDRSaEtiZUtQYkVHSFRTaHhWOU1aZHl1NHJ6aUg5VEtFSWgyczRKOS1NRkRsajA1ckh4c0o4ek9oT2JxVVJ3VmhDYTFQY3BMdGhKRldna2Frd1VMRHB6QVZ6REh1alFoMzlNbVBXaVhEWm5WemFYVWZyMmdXRzJ1WTRqUktlNEVPMUFYOUdDR1B6UXhJTnc1MG9BY0F3eVdqSHJtRnRoSnVDVDhyVldqcUNaaU1GVUEta9IB4wFBVV95cUxNb0ljdXZXN1JYOVpiSk9LSXN1OTBqdXh3TlFKVXUtSV8tNm82R0dJRk1weDRSaEtiZUtQYkVHSFRTaHhWOU1aZHl1NHJ6aUg5VEtFSWgyczRKOS1NRkRsajA1ckh4c0o4ek9oT2JxVVJ3VmhDYTFQY3BMdGhKRldna2Frd1VMRHB6QVZ6REh1alFoMzlNbVBXaVhEWm5WemFYVWZyMmdXRzJ1WTRqUktlNEVPMUFYOUdDR1B6UXhJTnc1MG9BY0F3eVdqSHJtRnRoSnVDVDhyVldqcUNaaU1GVUEtaw?oc=5"
+summary: "Quantinuum has secured a contract from UK ProQure to develop a trapped‑ion testbed in partnership with Nu Quantum and Riverlane. The project aims to advance ion‑trap quantum computing technology in th"
+last_verified: "2026-12-06"
+review_by: "2027-03-06"
+stale: false
+---
+
+Quantinuum has secured a contract from UK ProQure to develop a trapped‑ion testbed in partnership with Nu Quantum and Riverlane. The project aims to advance ion‑trap quantum computing technology in the United Kingdom. News of the agreement is reported by multiple global outlets aggregated through Google News.
+
+**Source:** [Google News: error correction companies](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb0ljdXZXN1JYOVpiSk9LSXN1OTBqdXh3TlFKVXUtSV8tNm82R0dJRk1weDRSaEtiZUtQYkVHSFRTaHhWOU1aZHl1NHJ6aUg5VEtFSWgyczRKOS1NRkRsajA1ckh4c0o4ek9oT2JxVVJ3VmhDYTFQY3BMdGhKRldna2Frd1VMRHB6QVZ6REh1alFoMzlNbVBXaVhEWm5WemFYVWZyMmdXRzJ1WTRqUktlNEVPMUFYOUdDR1B6UXhJTnc1MG9BY0F3eVdqSHJtRnRoSnVDVDhyVldqcUNaaU1GVUEta9IB4wFBVV95cUxNb0ljdXZXN1JYOVpiSk9LSXN1OTBqdXh3TlFKVXUtSV8tNm82R0dJRk1weDRSaEtiZUtQYkVHSFRTaHhWOU1aZHl1NHJ6aUg5VEtFSWgyczRKOS1NRkRsajA1ckh4c0o4ek9oT2JxVVJ3VmhDYTFQY3BMdGhKRldna2Frd1VMRHB6QVZ6REh1alFoMzlNbVBXaVhEWm5WemFYVWZyMmdXRzJ1WTRqUktlNEVPMUFYOUdDR1B6UXhJTnc1MG9BY0F3eVdqSHJtRnRoSnVDVDhyVldqcUNaaU1GVUEtaw?oc=5) | 2026-12-06
