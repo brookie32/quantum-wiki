@@ -1,42 +1,44 @@
 ---
 title: "Synthesis: Error-Correction"
-date: "2026-11-29"
-updated: "2026-11-29"
+date: "2026-12-06"
+updated: "2026-12-06"
 source: "agent"
 category: "syntheses"
 tags: [synthesis, error-correction, auto-generated]
 url: ""
-summary: "Auto-generated synthesis of 1247 entries about error-correction"
-last_verified: "2026-11-29"
-review_by: "2026-11-29"
+summary: "Auto-generated synthesis of 1413 entries about error-correction"
+last_verified: "2026-12-06"
+review_by: "2026-12-06"
 stale: false
 ---
 
 # Error-Correction: Knowledge Wiki Overview
 
 ## Current State
-Quantum error correction (QEC) is rapidly maturing from theoretical framework to practical implementation, with researchers achieving landmark milestones such as decoding quantum data at error rates of one in ten million under ~8.5% noise. The field is converging on scalable, fault-tolerant architectures as the critical bridge between today's noisy intermediate-scale devices and future large-scale quantum computers.
+Quantum error correction (QEC) has moved from theoretical foundations into large-scale engineering, with teams achieving real-time decoding at megahertz speeds and error rates as low as one in ten million under realistic noise conditions. The field is now focused on closing the gap between research demonstrations and fault-tolerant computation at practical scale, with hardware benchmarking across multiple platforms accelerating progress.
 
 ---
 
 ## Key Developments
-- **Novel code architectures**: Hierarchical schemes concatenating hypergraph product codes with rotated surface codes, plus CPM-based quantum LDPC code constructions, are expanding the QEC toolkit
-- **Real-time large-scale decoding**: First megaqubit-scale real-time decoders demonstrated, with IonQ pursuing single-CPU decoder implementations to reduce latency bottlenecks
-- **AI-assisted correction**: Google is applying reinforcement learning to QEC, optimizing decoding strategies beyond hand-crafted algorithms
-- **Distributed QEC**: Surface code patch connections via entanglement distillation enabling networked, distributed quantum computing architectures
-- **Benchmarking across hardware**: Jülich Supercomputing Centre has compared QEC primitives across Quantinuum, IBM, and IQM platforms, enabling cross-platform performance baselines
-- **Fault-tolerant algorithm execution**: End-to-end demonstrations of error-corrected algorithm execution are underway
+- **Large-scale real-time decoding** achieved at megahertz rates (Min Ye, Andrii Maksymov, Nicolas Delfosse)
+- **Hierarchical QEC schemes** combining hypergraph product codes with rotated surface codes show improved efficiency
+- **AI/reinforcement learning** applied to QEC decoder optimization (Google)
+- **Single-CPU decoders** being developed to reduce bottlenecks in fault-tolerant pipelines (IonQ)
+- **Improved decoder strategies** that lower computational overhead for fault-tolerant computation
+- **Cross-platform benchmarking** of QEC primitives across Quantinuum, IBM, and IQM hardware (Jülich Supercomputing Centre)
+- **Distributed QEC** via entanglement distillation enabling surface code patch connections without postselection
+- **CPM-based quantum LDPC codes** advancing through new pair-partition construction methods
 
 ---
 
 ## Key Players
-**Industry:** Google, IBM, IonQ, D-Wave, Quantinuum, IQM, Riverlane, QuTech
-**Research/Infrastructure:** Fermilab, Jülich Supercomputing Centre, NVIDIA (GPU-accelerated decoding)
+**Industry:** Google, IBM, IonQ, Quantinuum, IQM, NVIDIA, Riverlane, QuTech
+**Research/Infrastructure:** Jülich Supercomputing Centre, Fermilab, University of Maryland
 
 ---
 
 ## Outlook
-The near-term trajectory points toward **hardware-software co-designed decoders** capable of real-time correction at scale, with AI/ML playing an increasing optimization role. Standardized benchmarking and open-architecture hardware integration (e.g., QuTech's initiative) will accelerate cross-platform progress, with commercially viable fault-tolerant quantum computation targeted within the next several years.
+Error correction is converging toward practical fault-tolerant quantum computation, with decoder speed, hardware integration, and code efficiency as the primary engineering challenges. AI-assisted decoding, modular open-architecture systems, and increased institutional investment (e.g., Railpen, Maryland's Riverlane HQ) signal the transition from laboratory milestones toward deployable, scalable QEC infrastructure within the next several years.
 
 ## Source Entries
 
@@ -51,7 +53,7 @@ The near-term trajectory points toward **hardware-software co-designed decoders*
 - [[researchers-decode-quantum-data-with-error-rate-of-one-in-te|Researchers Decode Quantum Data With Error Rate Of One In Ten Million At 8.5% Noise - Quantum Zeitgeist]]
 - [[connection-of-surface-code-patches-based-on-entanglement-dis|Connection of surface code patches based on entanglement distillation without postselection]]
 - [[researchers-limit-decoder-costs-for-faster-fault-tolerant-co|Researchers Limit Decoder Costs For Faster Fault-Tolerant Computation - Quantum Zeitgeist]]
+- [[railpen-invests-in-quantum-computing-technology---investment|Railpen invests in quantum computing technology - Investment & Pensions Europe]]
 - [[ionq-targets-quantum-error-correction-bottleneck-with-single|IonQ Targets Quantum Error-Correction Bottleneck With Single-CPU DecoderIonQ Says Sin - securityweek.com]]
 - [[nvidia-ibm-fermilab-join-hands-to-advance-quantum-computing-|NVIDIA, IBM, Fermilab join hands to advance quantum computing research - https://www.indiagazette.com/]]
 - [[jlich-supercomputing-centre-benchmark-evaluates-quantum-erro|Jülich Supercomputing Centre Benchmark Evaluates Quantum Error Correction Primitives Across Quantinuum, IBM, and IQM Hardware - Quantum Computing Report]]
-- [[d-wave-making-quantum-error-correction-more-efficient---yout|D-Wave: Making Quantum Error Correction More Efficient - YouTube]]

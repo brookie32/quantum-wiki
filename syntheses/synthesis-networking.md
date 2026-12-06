@@ -1,48 +1,43 @@
 ---
 title: "Synthesis: Networking"
-date: "2026-11-29"
-updated: "2026-11-29"
+date: "2026-12-06"
+updated: "2026-12-06"
 source: "agent"
 category: "syntheses"
 tags: [synthesis, networking, auto-generated]
 url: ""
-summary: "Auto-generated synthesis of 659 entries about networking"
-last_verified: "2026-11-29"
-review_by: "2026-11-29"
+summary: "Auto-generated synthesis of 667 entries about networking"
+last_verified: "2026-12-06"
+review_by: "2026-12-06"
 stale: false
 ---
 
-# Networking (Quantum)
+# Networking (Quantum) – Knowledge Wiki Overview
 
-## Overview
-Quantum networking is rapidly advancing from theoretical foundations toward practical infrastructure, with entanglement distribution, quantum memory, and teleportation emerging as core technical pillars. Research institutions and commercial players are achieving measurable milestones—such as entanglement rates exceeding 1 kHz—while governments and industry consortia are committing significant funding to prototype real-world quantum network deployments.
+## Current State
+Quantum networking is transitioning from theoretical research to early-stage physical deployment, with key milestones in entanglement distribution, quantum key distribution (QKD), and quantum memory now being demonstrated in real-world conditions. Academic institutions, national governments, and private companies are actively co-investing to build scalable quantum network infrastructure. The field is converging around practical challenges including entanglement rates, error correction, and long-distance transmission fidelity.
 
 ---
 
 ## Key Developments
-- **Entanglement milestones**: Trapped ion qubits achieving >1,000 entanglements/second with solid-state quantum memories
-- **Oxford multi-species network**: Strontium and calcium atoms used to create entangled networks with memory storage exceeding 10 seconds
-- **Quantum teleportation benchmarking**: Real-device testing on IBM hardware revealing dephasing patterns critical for protocol refinement
-- **Indefinite causal order**: Experimental QKD leveraging quantum superposition of operation sequences for enhanced security
-- **Repeater chains**: Encoded hybrid repeater architectures addressing decoherence in long-distance entanglement distribution
-- **EU funding**: €47.5M grant awarded to the Quantum Internet Alliance (QIA) for quantum network prototyping
+- **Entanglement milestones**: Oxford researchers demonstrated multi-species atom networks (strontium/calcium) with memory storage exceeding 10 seconds; trapped ion-to-solid-state entanglement rates surpassed 1 kHz
+- **QKD advances**: NEC demonstrated Japan's first outdoor daytime free-space CV-QKD over 340 meters; indefinite causal order QKD protocols explored theoretically
+- **Infrastructure funding**: EU awarded €47.5M to the Quantum Internet Alliance (QIA) for a prototype quantum network; New Mexico's ABQ-Net expanded with four new quantum member firms
+- **Hardware deployment**: IonQ partnered with SDT to deploy a Superion 256 system and establish a quantum memory hub in South Korea
+- **Error correction**: New research addresses coherent logical errors in quantum codes and structural bounds on quantum property estimation
+- **Repeater networks**: Scalable entanglement distribution via encoded hybrid repeater chains advances long-distance networking viability
 
 ---
 
 ## Key Players
-| Organization | Role |
-|---|---|
-| **IonQ / SDT** | Deploying Superion 256 systems; SiV quantum memory hub in South Korea |
-| **Infleqtion / Cisco** | Collaborating on distributed quantum network architecture |
-| **University of Oxford** | Multi-species atomic quantum network research |
-| **QIA (EU)** | Coordinating European quantum internet prototype |
-| **IBM** | Real-device quantum teleportation platform |
-| **ABQ-Net (New Mexico)** | Regional quantum technology ecosystem development |
+**Companies:** IonQ, NEC, Infleqtion, Cisco, SDT
+**Institutions:** University of Oxford, IBM, Quantum Internet Alliance (QIA)
+**Government/Regional:** EU, New Mexico (ABQ-Net), Japan
 
 ---
 
 ## Outlook
-Quantum networking is transitioning from laboratory demonstrations toward regional pilot networks, driven by maturing quantum memory technologies and increased institutional investment. Near-term priorities include scaling entanglement distribution rates, standardizing repeater protocols, and integrating quantum networks with classical infrastructure—positioning the field for functional metro-scale quantum internet within the next 5–10 years.
+Quantum networking is moving toward standardized repeater architectures and regional testbed deployments within the next 2–5 years. Corporate-academic partnerships and state-level funding suggest accelerating commercialization, with distributed quantum computing and secure communications as the primary near-term applications.
 
 ## Source Entries
 
@@ -51,6 +46,7 @@ Quantum networking is transitioning from laboratory demonstrations toward region
 - [[structural-lower-bounds-for-quantum-property-estimation-with|Structural Lower Bounds for Quantum Property Estimation with Persistent Memory]]
 - [[four-quantum-companies-join-new-mexicos-abq-net-as-states-te|Four quantum companies join New Mexico's ABQ-Net as state's tech ecosystem takes shape - The Business Journals]]
 - [[eu-backs-qia-quantum-network-prototype-with-475m-grant---sdx|EU backs QIA quantum network prototype with €47.5M grant - SDxCentral]]
+- [[nec-demonstrates-japans-first-outdoor-daytime-free-space-qua|NEC Demonstrates Japan’s First Outdoor Daytime Free-Space Quantum Key Distribution Over 340 Meters Using CV-QKD]]
 - [[atom-light-hybrid-interferometer-for-atomic-sensing-with-qua|Atom-light hybrid interferometer for atomic sensing with quantum memory]]
 - [[code-visible-liouvillian-modes-and-coherent-logical-errors-i|Code-Visible Liouvillian Modes and Coherent Logical Errors in Quantum Codes]]
 - [[ionq-partners-with-sdt-to-deploy-superion-256-quantum-system|IonQ Partners with SDT to Deploy Superion 256 Quantum System and Establish SiV Quantum Memory Assembly Hub in South Korea]]
@@ -60,4 +56,3 @@ Quantum networking is transitioning from laboratory demonstrations toward region
 - [[infleqtion-inc-infq-stock-surges-as-cisco-collaboration-targ|Infleqtion, Inc. (INFQ) Stock Surges as Cisco Collaboration Targets Distributed Quantum Networks - Blockonomi]]
 - [[scalable-entanglement-distribution-using-encoded-hybrid-repe|Scalable entanglement distribution using encoded hybrid repeater chains]]
 - [[tools-for-reducing-service-time-in-near-term-quantum-network|Tools for Reducing Service Time in Near-Term Quantum Networks]]
-- [[symmetric-n-o-m-telecloning-and-remote-quantum-state-inferen|Symmetric N o M telecloning and remote quantum state inference]]

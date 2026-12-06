@@ -1,44 +1,43 @@
 ---
 title: "Synthesis: Cryptography"
-date: "2026-11-29"
-updated: "2026-11-29"
+date: "2026-12-06"
+updated: "2026-12-06"
 source: "agent"
 category: "syntheses"
 tags: [synthesis, cryptography, auto-generated]
 url: ""
-summary: "Auto-generated synthesis of 1648 entries about cryptography"
-last_verified: "2026-11-29"
-review_by: "2026-11-29"
+summary: "Auto-generated synthesis of 1717 entries about cryptography"
+last_verified: "2026-12-06"
+review_by: "2026-12-06"
 stale: false
 ---
 
-# Cryptography: Knowledge Wiki Synthesis
+# Cryptography: Knowledge Wiki Overview
 
-## Overview
-Cryptography is undergoing a fundamental transition driven by the dual threats of quantum computing and increasingly sophisticated cyberattacks. The field is rapidly shifting from classical schemes like elliptic-curve cryptography (ECC) toward post-quantum alternatives, while simultaneously advancing privacy-preserving techniques such as homomorphic encryption and oblivious RAM. Both industry and academia are racing to standardize and deploy quantum-resistant solutions before large-scale quantum computers render current protections obsolete.
+## Current State
+Cryptography is undergoing a fundamental transition driven by the dual pressures of quantum computing threats and increasingly complex trust environments. The field spans classical encryption, post-quantum algorithm development, homomorphic encryption, and hardware-level security, with both academic research and enterprise adoption accelerating rapidly. Standardization bodies and major infrastructure projects are actively migrating away from vulnerable classical schemes.
 
 ---
 
 ## Key Developments
-- **Post-quantum migration**: Ethereum and major enterprises are actively phasing out ECC in favor of hash-based and lattice-based signature schemes
-- **New hardness assumptions**: Research is expanding the mathematical foundations of post-quantum cryptography beyond a small set of assumptions, including quantum stabilizer decoding
-- **Privacy-preserving computation**: Advances in CKKS homomorphic encryption and Oblivious RAM (ORAM) are enabling secure computation on untrusted hardware
-- **Threshold cryptography**: Robust, scalable threshold ECDSA protocols are maturing for real-world deployment in blockchain and distributed systems
-- **Side-channel vulnerabilities**: SHA-2 and HMAC remain susceptible to soft analytical side-channel attacks, highlighting persistent implementation risks
-- **Infrastructure threats**: DNS hijacking on public Wi-Fi and credential theft remain active, practical concerns alongside theoretical advances
+- **Post-quantum cryptography (PQC)** is advancing rapidly, with hash-based signatures and stabilizer-decoding-based schemes emerging as leading candidates to replace elliptic-curve cryptography (ECDSA/ECDH)
+- **Ethereum and blockchain networks** are actively planning migration from elliptic-curve to quantum-resistant signature schemes
+- **Oblivious RAM (ORAM) and quantum variants (OQRAM)** are maturing as techniques to protect memory access patterns in untrusted computing environments
+- **Homomorphic encryption** (e.g., CKKS improvements) is progressing toward practical deployment for privacy-preserving computation
+- **Threshold cryptography** is scaling, with robust multi-party ECDSA protocols becoming viable for enterprise and financial applications
+- **Side-channel attacks** on hash functions (SHA-256, HMAC) remain active threats even against cryptographically sound implementations
+- **Lightweight cryptography** is growing in importance for resource-constrained IoT devices
 
 ---
 
 ## Key Players & Organizations
-- **Ethereum core developers** (post-quantum signature transition)
-- **Keyfactor** (enterprise PKI and post-quantum migration services)
-- **NSA / NIST** (standards development and historical cryptanalysis capability)
-- **Academic research groups** (arXiv-published advances in PIR, ORAM, and cipher cryptanalysis)
+- **Ethereum Foundation**, **Keyfactor**, **IBM** (historical and current), **NSA/NIST**
+- Academic research communities driving PQC standardization and ORAM theory
 
 ---
 
 ## Outlook
-The near-term priority is completing post-quantum standardization and enabling enterprise migration at scale. Longer term, quantum-native cryptographic primitives — including oblivious quantum RAM — will emerge as quantum hardware matures. Implementation security and key management will remain persistent challenges regardless of the underlying algorithm.
+The cryptographic landscape will increasingly bifurcate between **legacy system migration** (prioritizing quantum resistance) and **frontier research** in areas like quantum-secure private information retrieval and fully homomorphic encryption. Enterprise demand for PQC tooling is already monetizing significantly, as evidenced by rapid ARR growth among security vendors. Standardization of post-quantum primitives will be the defining challenge of the next 3–5 years.
 
 ## Source Entries
 

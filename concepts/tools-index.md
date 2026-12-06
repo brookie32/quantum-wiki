@@ -14,10 +14,10 @@ stale: false
 
 # All Tools
 
-Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ mentions.
+Auto-generated index of tools extracted from wiki entries. 124 tools with 2+ mentions.
 
 ## CUDA-Q
-*Mentioned in 36 entries*
+*Mentioned in 40 entries*
 
 - [[cuda-q-logical-retargetable-compilation-for-fault-tolerant-q]]
 - [[explore-nvidia-cuda-q-applications-hub-and-academic-library-]]
@@ -36,7 +36,7 @@ Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ men
 - [[nvidia-expands-open-source-cuda-q-platform-for-fault-toleran]]
 
 ## PennyLane
-*Mentioned in 33 entries*
+*Mentioned in 35 entries*
 
 - [[as-we-gear-up-for-qhack-2026the-premier-quantum-coding-compe]]
 - [[catch-the-session-from-100---230-pm-to-learn-how-pennylane-p]]
@@ -55,7 +55,7 @@ Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ men
 - [[next-week-the-global-quantum-community-lands-in-toronto-for-]]
 
 ## Qiskit
-*Mentioned in 25 entries*
+*Mentioned in 26 entries*
 
 - [[chatgpt-solves-all-tested-qiskit-homework-assignments]]
 - [[exploring-observability-options-for-quantum-sdk-workflows-ru]]
@@ -68,10 +68,10 @@ Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ men
 - [[making-quantum-sdks-more-accessible-lessons-from-contributin]]
 - [[observing-the-quantum-compiler-through-automatic-experiment-]]
 - [[oxford-quantum-circuits-releases-erado-an-open-source-qiskit]]
+- [[q-ctrl-launches-fire-opal-ftqc-software-suite-and-releases-o]]
 - [[q-hack-india-2026---the-quantum-build-challenge]]
 - [[qdc-2026-what-quantum-developers-need-to-know-ibm-quantum-co]]
 - [[qevolve-bench-a-seed-benchmark-for-quantum-sdk-evolution-and]]
-- [[qgss-2026-certificates-query]]
 
 ## QAOA
 *Mentioned in 17 entries*
@@ -93,8 +93,9 @@ Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ men
 - [[setting-angles-in-quantum-approximate-optimization-at-utilit]]
 
 ## NVQLink
-*Mentioned in 14 entries*
+*Mentioned in 17 entries*
 
+- [[alice-bob-achieves-sub-microsecond-continuous-stream-gpu-dec]]
 - [[alice-bob-demonstrates-gpu-decoding-for-ldpc-cat-codes-via-n]]
 - [[alice-bob-demonstrates-gpu-decoding-for-quantum-error-correc]]
 - [[anyon-computing-unveils-nvqlink-based-quantum-control-system]]
@@ -108,7 +109,7 @@ Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ men
 - [[quandela-and-nvidia-outline-photonic-qpu-integration-archite]]
 - [[quandela-demonstrates-live-hybrid-photonic-gpu-qpu-architect]]
 - [[quantum-machines-demonstrates-sub-microsecond-surface-code-d]]
-- [[seeqc-demonstrates-quantum-error-correction-performance-gain]]
+- [[quantum-machines-links-quantum-system-opx1000-to-nvidia-plat]]
 
 ## Backline
 *Mentioned in 12 entries*
@@ -127,7 +128,7 @@ Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ men
 - [[xanadu-and-amd-launch-open-source-backline-extension-for-pen]]
 
 ## Variational Quantum Eigensolver
-*Mentioned in 8 entries*
+*Mentioned in 9 entries*
 
 - [[a-practical-introduction-to-vqe-methods-challenges-and-appli]]
 - [[can-chemically-inspired-parameter-initialization-mitigate-ba]]
@@ -137,6 +138,7 @@ Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ men
 - [[pauli-string-grouping-for-vqe-measurement-reduction-on-a-spa]]
 - [[probing-the-ground-state-of-the-antiferromagnetic-heisenberg]]
 - [[sok-adversarial-robustness-of-the-variational-quantum-eigens]]
+- [[variational-quantum-eigensolver-vqe-meaning-and-demo---mlqai]]
 
 ## Slurm
 *Mentioned in 8 entries*
@@ -150,6 +152,27 @@ Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ men
 - [[pasqal-integrates-quantum-processors-with-slurm-hres]]
 - [[quantinuum-details-nexus-hybrid-workflow-runtime-integration]]
 
+## Helios
+*Mentioned in 7 entries*
+
+- [[mitsui-co-and-mitsubishi-electric-benchmark-approximate-and-]]
+- [[quantinuum-achieves-factor-12-quantum-error-suppression-on-h]]
+- [[quantinuum-and-ge-vernova-target-high-temperature-supercondu]]
+- [[quantinuum-claims-quantum-error-correction-record-on-helios-]]
+- [[quantinuum-demonstrates-999995-logical-memory-fidelity-on-he]]
+- [[quantinuum-reports-tenfold-reduction-in-quantum-error-rates-]]
+- [[quantinuum-uses-real-time-gpu-decoding-to-guide-fault-tolera]]
+
+## PennyLaneAI
+*Mentioned in 6 entries*
+
+- [[create-meaningful-quantum-algorithms-from-inspiration-to-imp]]
+- [[from-unveiling-aurora-the-worlds-first-networked-photonic-qu]]
+- [[ieeequantumweek-is-coming-to-toronto-and-xanadu-is-proud-to-]]
+- [[mark-your-calendars-and-prep-your-questions-for-building-bac]]
+- [[the-results-of-the-2026-unitaryfdn-quantum-open-source-softw]]
+- [[together-theyll-explore-everything-from-real-applications-th]]
+
 ## Amazon Braket
 *Mentioned in 6 entries*
 
@@ -160,15 +183,15 @@ Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ men
 - [[quera-ceo-andy-ory-at-quantum-world-congress-classical-compu]]
 - [[running-scalable-hybrid-quantum-classical-workflows-by-integ]]
 
-## Helios
+## Sqale
 *Mentioned in 6 entries*
 
-- [[mitsui-co-and-mitsubishi-electric-benchmark-approximate-and-]]
-- [[quantinuum-achieves-factor-12-quantum-error-suppression-on-h]]
-- [[quantinuum-and-ge-vernova-target-high-temperature-supercondu]]
-- [[quantinuum-claims-quantum-error-correction-record-on-helios-]]
-- [[quantinuum-demonstrates-999995-logical-memory-fidelity-on-he]]
-- [[quantinuum-reports-tenfold-reduction-in-quantum-error-rates-]]
+- [[demonstration-of-30-logical-qubits-on-sqale]]
+- [[how-neutral-atoms-became-a-frontrunner-in-the-quantum-race]]
+- [[how-will-infleqtions-sqale-and-nvidia-gpus-work-together-at-]]
+- [[infleqtion-achieves-30-entangled-logical-qubits-on-its-sqale]]
+- [[infleqtion-appoints-dr-joseph-buck-as-senior-vice-president-]]
+- [[infleqtion-to-install-first-neutral-atom-quantum-computer-at]]
 
 ## JUPITER
 *Mentioned in 6 entries*
@@ -252,13 +275,14 @@ Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ men
 - [[ltm-brings-ai-powered-quantum-error-mitigation-to-ibm-quantu]]
 - [[ltm-gains-on-bringing-ai-powered-quantum-error-mitigation-to]]
 
-## PennyLaneAI
-*Mentioned in 4 entries*
+## Fire Opal
+*Mentioned in 5 entries*
 
-- [[from-unveiling-aurora-the-worlds-first-networked-photonic-qu]]
-- [[ieeequantumweek-is-coming-to-toronto-and-xanadu-is-proud-to-]]
-- [[the-results-of-the-2026-unitaryfdn-quantum-open-source-softw]]
-- [[together-theyll-explore-everything-from-real-applications-th]]
+- [[q-ctrl-expands-fire-opal-into-fault-tolerant-quantum-computi]]
+- [[q-ctrl-expands-fire-opal-suite-with-constrained-optimization]]
+- [[q-ctrl-launches-fire-opal-ftqc-to-cut-quantum-error-costs---]]
+- [[q-ctrl-unifies-boulder-opal-and-fire-opal-into-autonomous-en]]
+- [[team-qumbia-wins-ibm-qdc-2026-developer-challenge-using-q-ct]]
 
 ## PyTorch
 *Mentioned in 4 entries*
@@ -276,13 +300,13 @@ Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ men
 - [[optimization-landscape-geometry-in-vqe-for-frustrated-quantu]]
 - [[quantum-computing-solution-of-the-bethe-salpeter-equation-fo]]
 
-## Sqale
+## GPU
 *Mentioned in 4 entries*
 
-- [[demonstration-of-30-logical-qubits-on-sqale]]
-- [[how-neutral-atoms-became-a-frontrunner-in-the-quantum-race]]
-- [[infleqtion-achieves-30-entangled-logical-qubits-on-its-sqale]]
-- [[infleqtion-appoints-dr-joseph-buck-as-senior-vice-president-]]
+- [[phase-diagram-of-lasing-under-correlated-pump-from-gpu-accel]]
+- [[quantinuum-claims-first-fault-tolerant-quantum-compute-via-g]]
+- [[quantinuum-demonstrates-first-fault-tolerant-quantum-computa]]
+- [[quantinuum-demonstrates-real-time-gpu-decoding-during-quantu]]
 
 ## Promethium
 *Mentioned in 4 entries*
@@ -511,6 +535,20 @@ Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ men
 - [[google-deepmind-and-google-quantum-ai-use-lean-4-to-discover]]
 - [[researchers-introduce-qeclean-framework-to-formally-verify-q]]
 - [[trotter-error-bounds-in-lean-4-with-a-cancellation-aware-ana]]
+
+## OPX1000
+*Mentioned in 3 entries*
+
+- [[quantum-machines-demonstrates-sub-microsecond-surface-code-d]]
+- [[quantum-machines-links-quantum-system-opx1000-to-nvidia-plat]]
+- [[quantum-machines-releases-end-to-end-latency-telemetry-for-o]]
+
+## Orqid
+*Mentioned in 3 entries*
+
+- [[haiqu-launches-orqid-an-end-to-end-toolkit-for-early-fault-t]]
+- [[haiqu-launches-orqid-toolkit-and-open-qecx-exchange-standard]]
+- [[haiqu-launches-orqid-toolkit-to-speed-up-quantum-error-corre]]
 
 ## Rust
 *Mentioned in 2 entries*
@@ -752,6 +790,12 @@ Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ men
 - [[quantum-elements-constellation-wins-tmcnet-2026-quantum-comp]]
 - [[rigetti-computing-integrates-quantum-elements-constellation-]]
 
+## Classiq
+*Mentioned in 2 entries*
+
+- [[classiq-partners-with-carahsoft-to-distribute-quantum-softwa]]
+- [[ntt-docomo-business-partners-with-classiq-to-expand-enterpri]]
+
 ## FHEW
 *Mentioned in 2 entries*
 
@@ -830,12 +874,6 @@ Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ men
 - [[seafood-puts-octopus-and-quantum-computers-on-the-same-menu]]
 - [[university-of-osaka-integrates-domestic-superconducting-quan]]
 
-## Fire Opal
-*Mentioned in 2 entries*
-
-- [[q-ctrl-expands-fire-opal-suite-with-constrained-optimization]]
-- [[q-ctrl-unifies-boulder-opal-and-fire-opal-into-autonomous-en]]
-
 ## ForShor
 *Mentioned in 2 entries*
 
@@ -865,3 +903,39 @@ Auto-generated index of tools extracted from wiki entries. 114 tools with 2+ men
 
 - [[classiq-collaborations-with-shionogi-kddi-research-and-softb]]
 - [[classiq-updates-qmod-compiler-to-synthesize-2048-bit-shors-a]]
+
+## Starling
+*Mentioned in 2 entries*
+
+- [[ibm-targets-2029-for-fault-tolerant-quantum-computing-with-s]]
+- [[ibm-targets-2029-for-starling-fault-tolerant-quantum-compute]]
+
+## QECX
+*Mentioned in 2 entries*
+
+- [[haiqu-launches-orqid-toolkit-and-open-qecx-exchange-standard]]
+- [[haiqu-launches-qecx-a-standard-for-quantum-error-code-exchan]]
+
+## Fire Opal FTQC
+*Mentioned in 2 entries*
+
+- [[fire-opal-ftqc-brings-performance-software-to-fault-tolerant]]
+- [[q-ctrl-launches-fire-opal-ftqc-software-suite-and-releases-o]]
+
+## SOGRAND
+*Mentioned in 2 entries*
+
+- [[mit-and-northeastern-improve-quantum-error-correction-with-s]]
+- [[mit-and-northeastern-researchers-speed-up-quantum-error-corr]]
+
+## Qrunch 2
+*Mentioned in 2 entries*
+
+- [[kvantify-launches-qrunch-2-to-advance-quantum-enabled-applic]]
+- [[kvantify-launches-qrunch-2-with-adaptive-sqdrift-bayesian-qp]]
+
+## Qniverse
+*Mentioned in 2 entries*
+
+- [[ionq-and-c-dac-sign-mou-to-explore-trapped-ion-quantum-acces]]
+- [[ionq-and-cdacindia-have-signed-a-memorandum-of-understanding]]

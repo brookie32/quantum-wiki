@@ -14,7 +14,7 @@ stale: false
 
 # All Models
 
-Auto-generated index of models extracted from wiki entries. 27 models with 2+ mentions.
+Auto-generated index of models extracted from wiki entries. 30 models with 2+ mentions.
 
 ## Claude
 *Mentioned in 12 entries*
@@ -61,6 +61,23 @@ Auto-generated index of models extracted from wiki entries. 27 models with 2+ me
 - [[quantum-aware-transformer-model-for-state-classification]]
 - [[yonsei-university-researchers-develop-mamba-state-space-neur]]
 
+## Groq 3 LPX
+*Mentioned in 5 entries*
+
+- [[nvidia-advances-quantum-error-correction-with-groq-3-lpx-for]]
+- [[nvidia-applies-groq-3-lpx-to-quantum-error-correction-decodi]]
+- [[nvidia-demonstrates-groq-3-lpx-quantum-error-correction-deco]]
+- [[nvidia-reports-nearly-14-fold-speedup-in-quantum-error-corre]]
+- [[nvidia-strengthens-us-quantum-leadership-with-groq-3-lpx-bre]]
+
+## QAOA
+*Mentioned in 4 entries*
+
+- [[feasibility-and-optimum-recovery-in-warm-start-quantum-optim]]
+- [[quantum-informed-graph-decomposition]]
+- [[rigetti-computing-research-shows-qaoa-navigates-spin-glass-o]]
+- [[safe-ma-qaoa-surrogate-assisted-and-fine-tuning-enhanced-mul]]
+
 ## Quasar 438B
 *Mentioned in 4 entries*
 
@@ -68,6 +85,14 @@ Auto-generated index of models extracted from wiki entries. 27 models with 2+ me
 - [[multiverse-computing-launches-quasar-438b-the-highest-scorin]]
 - [[multiverse-computings-quasar-438b-becomes-europes-top-ai-mod]]
 - [[multiverse-computings-quasar-438b-tops-european-ai-scoring--]]
+
+## Ash
+*Mentioned in 4 entries*
+
+- [[ash-by-multiverse-a-robot-model-60-smaller---meteora-web]]
+- [[hugging-face-and-multiverse-computing-unveil-ash-a-compact-p]]
+- [[multiverse-computing-releases-compact-ash-models-for-8-gb-ed]]
+- [[multiverse-computing-shrinks-physical-intelligences-pi05-by-]]
 
 ## LittleLamb
 *Mentioned in 3 entries*
@@ -89,13 +114,6 @@ Auto-generated index of models extracted from wiki entries. 27 models with 2+ me
 - [[aps-journals-report-massive-influx-of-amateur-papers-more-th]]
 - [[chatgpt-solves-all-tested-qiskit-homework-assignments]]
 - [[llm-based-social-engineering-scams]]
-
-## QAOA
-*Mentioned in 3 entries*
-
-- [[feasibility-and-optimum-recovery-in-warm-start-quantum-optim]]
-- [[quantum-informed-graph-decomposition]]
-- [[safe-ma-qaoa-surrogate-assisted-and-fine-tuning-enhanced-mul]]
 
 ## Nighthawk
 *Mentioned in 3 entries*
@@ -188,6 +206,12 @@ Auto-generated index of models extracted from wiki entries. 27 models with 2+ me
 
 - [[firstqfm-foundation-model-cuts-quantum-gate-times-by-33-on-q]]
 - [[firstqfm-model-cuts-single-qubit-gate-times-by-33-on-quantwa]]
+
+## NVIDIA Ising
+*Mentioned in 2 entries*
+
+- [[atom-computing-deploys-autonomous-ai-agent-built-on-nvidia-i]]
+- [[seeqc-demonstrates-quantum-error-correction-performance-gain]]
 
 ## Mamba
 *Mentioned in 2 entries*

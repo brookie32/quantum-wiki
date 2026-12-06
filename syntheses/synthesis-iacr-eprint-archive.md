@@ -1,37 +1,38 @@
 ---
 title: "Synthesis: Iacr-Eprint-Archive"
-date: "2026-11-29"
-updated: "2026-11-29"
+date: "2026-12-06"
+updated: "2026-12-06"
 source: "agent"
 category: "syntheses"
 tags: [synthesis, iacr-eprint-archive, auto-generated]
 url: ""
-summary: "Auto-generated synthesis of 1089 entries about iacr-eprint-archive"
-last_verified: "2026-11-29"
-review_by: "2026-11-29"
+summary: "Auto-generated synthesis of 1122 entries about iacr-eprint-archive"
+last_verified: "2026-12-06"
+review_by: "2026-12-06"
 stale: false
 ---
 
 # IACR ePrint Archive: Knowledge Wiki Overview
 
 ## Current State
-The IACR Cryptology ePrint Archive serves as the primary preprint repository for cutting-edge cryptography research, hosting thousands of papers spanning theoretical foundations to applied systems. It functions as the de facto first-publication venue for the global cryptographic research community, with submissions spanning post-quantum cryptography, secure computation, zero-knowledge proofs, and blockchain security. The archive reflects an accelerating pace of innovation driven by real-world deployment pressures across privacy, AI, and decentralized systems.
+The IACR Cryptology ePrint Archive serves as the primary preprint repository for cutting-edge cryptography research, hosting thousands of papers spanning theoretical foundations and applied security. The archive reflects an increasingly interdisciplinary field where cryptography intersects with machine learning, blockchain, and distributed systems. Publication velocity has accelerated significantly as ZK-proofs, secure computation, and privacy-preserving technologies attract both academic and industrial interest.
 
 ## Key Developments
-- **Zero-Knowledge Proofs (ZKP):** Rapid expansion of ZK-friendly primitives, hash functions, and sublinear verification schemes for MPC, including novel attacks on ZK-optimized constructions like Reinforced Concrete
-- **Secure Multi-Party Computation (MPC):** Advances in maliciously secure protocols, oblivious joins, three-party shuffles, and efficient sorting with practical performance targets
-- **Privacy-Preserving AI:** Emerging work on private LLM inference (e.g., HERMES) and cryptanalytic neural network extraction attacks
-- **Lattice Cryptography & Coding Theory:** New NP-hardness results for CVP on cyclotomic ideals, Gabidulin code decoding, and improved Reed-Solomon list-size bounds
-- **Blockchain & Incentive Security:** Formal analyses of selfish mining profitability and temporal composability in proof-of-work systems
-- **Efficient Elliptic Curve Arithmetic:** Faster complete formulas targeting widely deployed curves including secp256k1, BN, and BLS families
+- **Zero-Knowledge Proofs**: Rapid expansion of ZK-friendly hash function designs and new attack analyses (e.g., Reinforced Concrete collision attacks)
+- **Secure Multi-Party Computation**: Advances in maliciously secure protocols, sublinear verification for MPC over Z_{2^k}, and three-party shuffle constructions
+- **Privacy-Preserving ML**: Practical frameworks like HERMES enabling private LLM inference, and CNN extraction attack research
+- **Lattice & Coding Theory**: New NP-hardness results for CVP on cyclotomic ideals and Gabidulin code decoding push theoretical boundaries
+- **Blockchain & Incentive Mechanisms**: Formal analysis of selfish mining composability and temporal profitability conditions
+- **Oblivious Computation**: TEE-based distributed oblivious join protocols addressing side-channel vulnerabilities
+- **Classical Cryptanalysis**: Differential fault attacks on legacy standards (GEA-1/GEA-2) and improved Coppersmith small-root bounds
 
 ## Key Players
-- Academic institutions (MIT, ETH Zurich, Stanford, CWI, various European universities)
-- Industry research labs (Ethereum Foundation, Protocol Labs, Google Security, IBM Research)
-- IACR as the organizing body
+- **Academic institutions**: MIT, ETH Zurich, Stanford, CWI, and major European universities
+- **Industry research labs**: Google, Meta, Ethereum Foundation, Protocol Labs, NTT Research
+- **IACR itself** as the governing body maintaining archive infrastructure
 
 ## Outlook
-Research is converging on **practical deployment** of advanced cryptographic primitives, with privacy-preserving machine learning, post-quantum migration, and efficient ZK systems dominating near-term agendas. Expect continued cross-pollination between theoretical hardness results and systems-
+The archive will increasingly feature cryptography at the intersection of AI and privacy, particularly post-quantum migration research and efficient ZK systems for real-world deployment. Expect growing industrial contributions as regulatory pressure around data privacy intensifies and standardization bodies demand formally vetted primitives.
 
 ## Source Entries
 
