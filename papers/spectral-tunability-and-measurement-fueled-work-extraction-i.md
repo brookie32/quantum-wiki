@@ -1,0 +1,17 @@
+---
+title: "Spectral tunability and measurement-fueled work extraction in a sinusoidally modulated quantum well"
+date: "2026-12-07"
+updated: "2026-12-07"
+source: "agent"
+category: "papers"
+tags: [papers, arxiv-quant-ph]
+url: "https://arxiv.org/abs/2612.07367"
+summary: "arXiv:2612.07367v1 Announce Type: new Abstract: We investigate the spectral control of measurement-fueled work extraction for a particle in a hard-walled well with a sinusoidally modulated bottom, whi"
+last_verified: "2026-12-07"
+review_by: "2027-03-07"
+stale: false
+---
+
+arXiv:2612.07367v1 Announce Type: new Abstract: We investigate the spectral control of measurement-fueled work extraction for a particle in a hard-walled well with a sinusoidally modulated bottom, which serves as the working medium of a single-bath, measurement-driven quantum engine. A sparse Dirichlet-basis representation treats arbitrary integer spatial frequencies k and reduces to the Mathieu recurrence for k=1. Using the exact complete-space energy injected by a nonselective Gaussian position measurement as an independent benchmark, we write the quasistatic efficiency as a positive, measurement-weighted average of pairwise gap ratios. This identifies the transitions that govern the conversion and provides a necessary and sufficient criterion for comparison with a uniformly rescaled spectrum. At fixed bath temperature, a constrained grid search over the modulation strengths, the spatial mode, and the measurement resolution selects the second spatial mode, with efficiency 0.709. When the potential amplitude, mass, well width, temperature, and measurement resolution are matched across modes, the second mode again performs best, with efficiency 0.816 against 0.782 and 0.598 for the first and third modes, whereas at this measurement resolution the fourth mode consumes work because its two interior minima produce a nearly degenerate ground doublet; a sharper measurement that resolves the two minima restores engine operation. Coherent finite-time simulations with smooth ramps approach the exact sudden limit of zero work as au^2, show strong work consumption at intermediate ramp durations, and identify the second mode as the fastest to enter the engine regime and the closest to its quasistatic value there. The results concern an ideal working medium with instantaneous measurement and complete rethermalization, and exclude apparatus and control-hardware costs.
+
+**Source:** [arXiv quant-ph](https://arxiv.org/abs/2612.07367) | 2026-12-07

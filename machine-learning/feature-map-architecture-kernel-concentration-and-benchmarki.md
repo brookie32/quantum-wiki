@@ -1,0 +1,17 @@
+---
+title: "Feature-map architecture, kernel concentration and benchmarking practice for quantum kernels on breast cancer data"
+date: "2026-12-07"
+updated: "2026-12-07"
+source: "agent"
+category: "machine-learning"
+tags: [machine-learning, arxiv-quant-ph]
+url: "https://arxiv.org/abs/2611.32942"
+summary: "arXiv:2611.32942v2 Announce Type: replace Abstract: Quantum kernel methods are a promising route for learning from small clinical datasets, but their performance depends on circuit architecture and on"
+last_verified: "2026-12-07"
+review_by: "2027-03-07"
+stale: false
+---
+
+arXiv:2611.32942v2 Announce Type: replace Abstract: Quantum kernel methods are a promising route for learning from small clinical datasets, but their performance depends on circuit architecture and on how benchmarks are designed. We study 8-qubit fidelity kernels on breast cancer data, all evaluated by exact classical statevector simulation, on three benchmarks: Wisconsin Diagnostic Breast Cancer (WDBC), 1,200 simulated M-SYNTH mammogram patches in raw and processed form, and BreastMNIST. A pre-specified sweep of 336 configurations of entanglement topology, repetitions and bandwidth shows that architecture acts on performance mainly through kernel concentration: the ratio of the mean kernel entry to the 2^{-8} Haar floor correlates with validation AUC at rho = +0.88 on WDBC and -0.94 on raw M-SYNTH. Kernel-target alignment computed on training data tracks performance on both (+0.90, +0.94), a design signal available before validation. On raw M-SYNTH the all-to-all ZZ kernel reached test AUC 0.7045, on par with a random forest at the same input (0.7026; p = 0.94) and 0.0378 above a classical Gaussian surrogate whose metric is derived from the circuit's entanglement graph (0.6667; p = 0.018), a difference within the pre-declared minimum detectable effect. Benchmark design shaped the apparent quantum-classical gap: with a tuned RBF support vector machine as the only comparator the difference was +0.1736 (p = 5.2e-06), and best-of-30 seed selection added 0.0210 on BreastMNIST. On WDBC the kernel approached tuned classical models as the training set grew (-0.014 AUC at N = 300). We condense these measurements into architecture diagnostics and a five-component reporting standard for clinical quantum-kernel benchmarks.
+
+**Source:** [arXiv quant-ph](https://arxiv.org/abs/2611.32942) | 2026-12-07
