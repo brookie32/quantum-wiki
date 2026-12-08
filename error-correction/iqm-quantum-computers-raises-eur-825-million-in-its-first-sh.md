@@ -1,0 +1,17 @@
+---
+title: "IQM Quantum Computers Raises EUR 82.5 Million in Its First Share Offering on Nasdaq Helsinki to Accelerate Its Path to Fault-Tolerant Quantum Computing - Business Wire"
+date: "2026-12-08"
+updated: "2026-12-08"
+source: "agent"
+category: "error-correction"
+tags: [error-correction, google-news--error-correction]
+url: "https://news.google.com/rss/articles/CBMi6ANBVV95cUxNSkR4NTNVMEhCRG5FUlVMemZDRlhnM3JKSzBlUmN4RHdaeDNLWVhzbjU5d3hjT284bUk3NW04bW1KZUNOcE9IcklSUW1BSmYtczRsVlE4bmRuazAwSWEzOVMwT0hzRlVNT3pzeGYwaHc0bS1Tellad0RvRFZDZ09Ea1B5M1hBeGFrbUdsdVpoOHgzS3ZOcUNqQl92RkdqUld3TW91a1VwOXp2aW5yQUNKSTFyUmY0RzZ6X0NYQ3BVZlFnWjN1a1lCMW9FLThBU3lYX0hnRG1rUjJvN0Y4OFhsRTN4YjlwS185SjJFUWRZcGFkdlZzQ1E3cGtqTXM2cVhzWkVCeEFSaktWQzJ3T3FuclJvU1dlNGFxdkdXZEZvVndfQzJ0ZW0xVlhJUlA4SkZvdW5pdDkwSHJqMkdkQS1xbUN5QU9jMWdldjZJVUZEMmZCOWZHZ1lKMTAzWnRZWWRORzdKNEFNSzYtMmdkd1IwcV9aNlJ0ekxKZjJ5aDVlb25QeVVfN1hCUlE3VHAtNUR6bUxsQWY4WGxoN3VRM2NqRDBvWktxdlRNZFZUcjJQZFJOWW9sdTRBeGFvMXdCdXhEanBGSDkzWW0wUmt5RzlIQ0gtNXVnSlRhanpOYmhpOU5obVE4ZUw2Ng?oc=5"
+summary: "IQM Quantum Computers announced its first share offering on Nasdaq Helsinki, raising €82.5 million to fund progress toward fault‑tolerant quantum computing. The offering was reported by Business Wire "
+last_verified: "2026-12-08"
+review_by: "2027-03-08"
+stale: false
+---
+
+IQM Quantum Computers announced its first share offering on Nasdaq Helsinki, raising €82.5 million to fund progress toward fault‑tolerant quantum computing. The offering was reported by Business Wire and aggregated in global news feeds via Google News.
+
+**Source:** [Google News: error correction](https://news.google.com/rss/articles/CBMi6ANBVV95cUxNSkR4NTNVMEhCRG5FUlVMemZDRlhnM3JKSzBlUmN4RHdaeDNLWVhzbjU5d3hjT284bUk3NW04bW1KZUNOcE9IcklSUW1BSmYtczRsVlE4bmRuazAwSWEzOVMwT0hzRlVNT3pzeGYwaHc0bS1Tellad0RvRFZDZ09Ea1B5M1hBeGFrbUdsdVpoOHgzS3ZOcUNqQl92RkdqUld3TW91a1VwOXp2aW5yQUNKSTFyUmY0RzZ6X0NYQ3BVZlFnWjN1a1lCMW9FLThBU3lYX0hnRG1rUjJvN0Y4OFhsRTN4YjlwS185SjJFUWRZcGFkdlZzQ1E3cGtqTXM2cVhzWkVCeEFSaktWQzJ3T3FuclJvU1dlNGFxdkdXZEZvVndfQzJ0ZW0xVlhJUlA4SkZvdW5pdDkwSHJqMkdkQS1xbUN5QU9jMWdldjZJVUZEMmZCOWZHZ1lKMTAzWnRZWWRORzdKNEFNSzYtMmdkd1IwcV9aNlJ0ekxKZjJ5aDVlb25QeVVfN1hCUlE3VHAtNUR6bUxsQWY4WGxoN3VRM2NqRDBvWktxdlRNZFZUcjJQZFJOWW9sdTRBeGFvMXdCdXhEanBGSDkzWW0wUmt5RzlIQ0gtNXVnSlRhanpOYmhpOU5obVE4ZUw2Ng?oc=5) | 2026-12-08
