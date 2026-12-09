@@ -1,0 +1,17 @@
+---
+title: "Classification of collision events in atomic gases: A microscopic view of gas-phase Xe and its nuclear spin interactions"
+date: "2026-12-09"
+updated: "2026-12-09"
+source: "agent"
+category: "sensing"
+tags: [sensing, arxiv-physics-atom-ph]
+url: "https://arxiv.org/abs/2612.13305"
+summary: "arXiv:2612.13305v1 Announce Type: new Abstract: Spin physics in atomic gases provides a platform for studying basic interactions between particles. Their high controllability has enabled applications "
+last_verified: "2026-12-09"
+review_by: "2027-03-09"
+stale: false
+---
+
+arXiv:2612.13305v1 Announce Type: new Abstract: Spin physics in atomic gases provides a platform for studying basic interactions between particles. Their high controllability has enabled applications in, e.g., quantum sensing, fundamental physics, and hyperpolarization of noble-gas nuclei via spin-exchange optical pumping for magnetic resonance spectroscopy. The properties of atomic gases are determined by the microscopic collision events between the atoms and the resulting spin interactions. The collisions have conventionally been divided into two categories, short-lived scattering events and longer-lived van der Waals (vdW) complexes. This division does not rest on a quantitative definition of the collision types and therefore provides no clear connection of the experimental conditions, such as temperature and pressure, to the microscopic collisions. Here we introduce a quantitative algorithm that classifies the collision events in molecular dynamics simulation trajectories. Applied to xenon gas, a prototypical and practically relevant system, the algorithm yields four qualitatively different categories instead of the conventional two: two-body scattering, multi-body scattering, perturbed scattering, and vdW complexes. We analyze the microscopic properties of each category in detail. By combining this analysis with quantum-chemical calculations of the spin interactions, we determine the contribution of each category to the macroscopic nuclear magnetic resonance observables of the gas: the ^{129}Xe chemical shift and the frequency shift caused by the ^{129}Xe-^{131}Xe spin-spin coupling. At 293 K and 1 atm, the vdW complexes account for only 0.4% of the collision events but about one third of both the chemical shift and the coupling-induced frequency shift. This approach connects the microscopic collision dynamics to experimentally observable quantities and provides a foundation for modeling spin physics in atomic gases.
+
+**Source:** [arXiv physics.atom-ph](https://arxiv.org/abs/2612.13305) | 2026-12-09
