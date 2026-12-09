@@ -1,0 +1,17 @@
+---
+title: "Zapata Quantum and Wakefield Research Survey Reports 54% Enterprise Quantum Adoption and Longer Timelines to Competitive Advantage - Quantum Computing Report"
+date: "2026-12-09"
+updated: "2026-12-09"
+source: "agent"
+category: "machine-learning"
+tags: [machine-learning, google-news--qml-companies]
+url: "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYThIY3NHV1U2c1pHNmxhRW9GX3I2YlprdC1hSGNxZW9EU21VbXEzWGszcEtqNHVtdVFBcTktUzdpSEZZX0NsYXIyeGE2Y2RzLVM0cDMtTzFybFBkY1ZBd0x0SF84TGVHSGJjXzF1d0RRV0oyN1VVVXVzX0dvWE44VTI4UFhTMTZhZkstcmZxZ3UxTUVTa1NsaWxIdXVoaHFLRHU4SWg1MWx0RDltck83S0dWX2hHTFVyenNxZ2g4YjMwak1PR3pVeEJKUjRick9udnc2N2tTUEVnLVpZdWoweU9BSE90alpkbG41czZaR2ZlZ0s4OEtDV9IB_gFBVV95cUxPNmZScGM5bHRUZkNZTzNEd1hieGdoVUlnR0wxRjRsSktXbE13Nmtid3BQQmo1dHEzUVdVVzdSMXRnWVhuczdRNWtwNzJCQjZhbVhlYkZTZGlpVUlKVWFMR2RsY19ZT3JMQnROZlFGd2FHQ3ZOdUlGbmJaX183VXJQMWtaVHdZNGV3QjNYYnU0M2Q2NWowRWg1TmcyekQ5bHBVVEdTUGNkemdmOEpLTVhKSS1HYUtoc2RpZV8xUGkxS1NFTnhYM3NOZUQ2SThuZzFRTGoxM2M2RUFfQUk5NUp4azNvNXhYMkMyMEl2cHI2SDV3Rmg2OHRkeGFwblFZdw?oc=5"
+summary: "The Zapata Quantum + Wakefield Research survey reports that roughly **54 % of enterprises have adopted or are actively using quantum computing technologies**. It also finds that **realizing a competit"
+last_verified: "2026-12-09"
+review_by: "2027-03-09"
+stale: false
+---
+
+The Zapata Quantum + Wakefield Research survey reports that roughly **54 % of enterprises have adopted or are actively using quantum computing technologies**. It also finds that **realizing a competitive advantage from quantum solutions is expected to take longer than many companies anticipate**, indicating extended timelines for ROI and strategic impact.
+
+**Source:** [Google News: QML companies](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYThIY3NHV1U2c1pHNmxhRW9GX3I2YlprdC1hSGNxZW9EU21VbXEzWGszcEtqNHVtdVFBcTktUzdpSEZZX0NsYXIyeGE2Y2RzLVM0cDMtTzFybFBkY1ZBd0x0SF84TGVHSGJjXzF1d0RRV0oyN1VVVXVzX0dvWE44VTI4UFhTMTZhZkstcmZxZ3UxTUVTa1NsaWxIdXVoaHFLRHU4SWg1MWx0RDltck83S0dWX2hHTFVyenNxZ2g4YjMwak1PR3pVeEJKUjRick9udnc2N2tTUEVnLVpZdWoweU9BSE90alpkbG41czZaR2ZlZ0s4OEtDV9IB_gFBVV95cUxPNmZScGM5bHRUZkNZTzNEd1hieGdoVUlnR0wxRjRsSktXbE13Nmtid3BQQmo1dHEzUVdVVzdSMXRnWVhuczdRNWtwNzJCQjZhbVhlYkZTZGlpVUlKVWFMR2RsY19ZT3JMQnROZlFGd2FHQ3ZOdUlGbmJaX183VXJQMWtaVHdZNGV3QjNYYnU0M2Q2NWowRWg1TmcyekQ5bHBVVEdTUGNkemdmOEpLTVhKSS1HYUtoc2RpZV8xUGkxS1NFTnhYM3NOZUQ2SThuZzFRTGoxM2M2RUFfQUk5NUp4azNvNXhYMkMyMEl2cHI2SDV3Rmg2OHRkeGFwblFZdw?oc=5) | 2026-12-09
