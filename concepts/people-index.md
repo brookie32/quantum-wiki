@@ -14,7 +14,7 @@ stale: false
 
 # All People
 
-Auto-generated index of people extracted from wiki entries. 314 people with 2+ mentions.
+Auto-generated index of people extracted from wiki entries. 316 people with 2+ mentions.
 
 ## Christian Weedbrook
 *Mentioned in 43 entries*
@@ -150,7 +150,7 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 - [[shors-conjecture-is-true-projective-measurements-suffice-for]]
 
 ## Niccolò De Masi
-*Mentioned in 14 entries*
+*Mentioned in 15 entries*
 
 - [[at-our-investor-day-ceo-niccolodemasi-shared-a-major-milesto]]
 - [[at-reaganinstitutes-rnef-our-ceo-niccolodemasi-speaks-on-the]]
@@ -166,13 +166,15 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 - [[we-solve-problems-that-take-a-century-and-turn-that-into-six]]
 - [[we-were-honored-to-participate-in-the-whitehouse-summit-on-a]]
 - [[were-excited-by-the-validation-and-recognition-that-quantum-]]
+- [[you-will-see-the-compute-landscape-probably-look-as-differen]]
 
 ## Horne
-*Mentioned in 13 entries*
+*Mentioned in 14 entries*
 
 - [[a-measure-for-genuine-tripartite-entanglement]]
 - [[a-multi-affine-geometric-framework-for-quantum-nonlocality-u]]
 - [[a-resource--and-computationally-efficient-protocol-for-multi]]
+- [[approaching-tsirelsons-bound-on-ising-half-chains-near-criti]]
 - [[connectivity-bounds-for-ghz-graphs]]
 - [[deterministic-interconversion-of-the-greenberger-horne-zeili]]
 - [[entanglement-drives-common-noise-into-the-strong-coupling-re]]
@@ -185,7 +187,7 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 - [[unconditional-quantum-advantage-from-a-two-round-chsh-proble]]
 
 ## Daniel Felipe Nino
-*Mentioned in 12 entries*
+*Mentioned in 13 entries*
 
 - [[daniel-felipe-nino-visited-the-mcmaster-computer-science-soc]]
 - [[explore-the-full-program-details-and-schedule-here-httpssite]]
@@ -194,6 +196,7 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 - [[join-ben-lau-daniel-felipe-nino-and-catalina-albornoz-anzola]]
 - [[looking-for-new-ways-to-level-up-your-courses-quantum-comput]]
 - [[ready-to-program-for-the-fault-tolerant-era-dont-miss-ben-la]]
+- [[this-past-summer-xanadu-research-engagement-lead-daniel-feli]]
 - [[turn-quantum-algorithms-into-fault-tolerant-code-with-pennyl]]
 - [[we-are-proud-to-partner-with-the-chicago-quantum-exchange-ch]]
 - [[we-love-connecting-with-the-future-stem-leaders-across-the-c]]
@@ -231,6 +234,21 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 - [[optimal-ghz-extraction-from-mabk-violations]]
 - [[symmetric-multipartite-bell-inequalities-via-frank-wolfe-alg]]
 
+## Niccolo De Masi
+*Mentioned in 11 entries*
+
+- [[ionqs-chairman-and-ceo-niccolodemasi-joined-stephen-sackur-o]]
+- [[ionqs-niccolodemasi-and-chris-ballance-were-featured-in-a-fi]]
+- [[niccolodemasi-fiiinstitute1-were-turning-unsolvable-problems]]
+- [[our-ceo-niccolodemasi-at-the-reagan-national-economic-forum-]]
+- [[quantum-is-coming-sooner-than-people-think-our-chairman-and-]]
+- [[the-nyse-welcomes-ionqinc-to-celebrate-its-investor-day-ionq]]
+- [[to-kick-off-quantumworldcongress-we-hosted-a-robust-panel-op]]
+- [[tomorrow-1p-est-i-am-interviewing-niccolodemasi-ionqinc-on-c]]
+- [[were-a-fully-fledged-quantum-internet-company-says-ionq-ceo-]]
+- [[were-building-the-quantum-ecosystem-for-the-western-worldfor]]
+- [[were-seeing-the-momentum-in-the-cybersecurity-world-move-fro]]
+
 ## Ye
 *Mentioned in 11 entries*
 
@@ -260,20 +278,6 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 - [[synthesis-of-fault-tolerant-state-preparation-circuits-using]]
 - [[topological-quantum-color-code-model-on-infinite-lattice]]
 - [[toric-codes-all-the-way-down-decoupling-translation-invarian]]
-
-## Niccolo De Masi
-*Mentioned in 10 entries*
-
-- [[ionqs-niccolodemasi-and-chris-ballance-were-featured-in-a-fi]]
-- [[niccolodemasi-fiiinstitute1-were-turning-unsolvable-problems]]
-- [[our-ceo-niccolodemasi-at-the-reagan-national-economic-forum-]]
-- [[quantum-is-coming-sooner-than-people-think-our-chairman-and-]]
-- [[the-nyse-welcomes-ionqinc-to-celebrate-its-investor-day-ionq]]
-- [[to-kick-off-quantumworldcongress-we-hosted-a-robust-panel-op]]
-- [[tomorrow-1p-est-i-am-interviewing-niccolodemasi-ionqinc-on-c]]
-- [[were-a-fully-fledged-quantum-internet-company-says-ionq-ceo-]]
-- [[were-building-the-quantum-ecosystem-for-the-western-worldfor]]
-- [[were-seeing-the-momentum-in-the-cybersecurity-world-move-fro]]
 
 ## Calderbank
 *Mentioned in 10 entries*
@@ -657,6 +661,15 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 - [[xanadu-chief-of-staff-nikki-bhatia-joined-research-and-polic]]
 - [[xanadus-chief-of-staff-nikki-bhatia-will-be-attending-the-na]]
 
+## Peres
+*Mentioned in 5 entries*
+
+- [[mermin-peres-magic-rectangles-modulo-odd-primes]]
+- [[on-the-structure-of-low-rank-ppt-entangled-states-violating-]]
+- [[peres-type-criterion-of-einstein-podolsky-rosen-steering-for]]
+- [[scalable-tests-of-quantum-contextuality-from-stabilizer-test]]
+- [[the-mermin-peres-magic-square-game-with-three-or-more-player]]
+
 ## Bohm
 *Mentioned in 4 entries*
 
@@ -737,6 +750,22 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 - [[on-quantum-interactive-proofs-with-a-laconic-prover]]
 - [[unclonable-encryption-from-bb84-states-a-simultaneous-goldre]]
 
+## Caldeira
+*Mentioned in 4 entries*
+
+- [[from-caldeira-leggett-to-multiplicative-noise-state-dependen]]
+- [[quantum-brownian-motion-of-geometry]]
+- [[reducing-spatial-and-temporal-dimensionality-in-the-multidim]]
+- [[scaled-caldeira-leggett-dynamics-deterministic-trajectories-]]
+
+## Leggett
+*Mentioned in 4 entries*
+
+- [[from-caldeira-leggett-to-multiplicative-noise-state-dependen]]
+- [[quantum-brownian-motion-of-geometry]]
+- [[reducing-spatial-and-temporal-dimensionality-in-the-multidim]]
+- [[scaled-caldeira-leggett-dynamics-deterministic-trajectories-]]
+
 ## Jain
 *Mentioned in 4 entries*
 
@@ -801,14 +830,6 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 - [[switching-off-a-high-harmonic-polarization-channel-by-anti-u]]
 - [[topological-phases-protected-by-half-chiral-symmetry]]
 
-## Peres
-*Mentioned in 4 entries*
-
-- [[mermin-peres-magic-rectangles-modulo-odd-primes]]
-- [[on-the-structure-of-low-rank-ppt-entangled-states-violating-]]
-- [[scalable-tests-of-quantum-contextuality-from-stabilizer-test]]
-- [[the-mermin-peres-magic-square-game-with-three-or-more-player]]
-
 ## Wang
 *Mentioned in 4 entries*
 
@@ -816,6 +837,14 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 - [[inverse-current-in-coupled-transport-a-quantum-thermodynamic]]
 - [[on-secure-sorting-and-its-application-to-privacy-preserving-]]
 - [[three-dimensional-qca-that-are-not-stably-circuits]]
+
+## Clauser
+*Mentioned in 4 entries*
+
+- [[a-multi-affine-geometric-framework-for-quantum-nonlocality-u]]
+- [[approaching-tsirelsons-bound-on-ising-half-chains-near-criti]]
+- [[entanglement-preservation-and-clauser-horne-nonlocality-in-e]]
+- [[unconditional-quantum-advantage-from-a-two-round-chsh-proble]]
 
 ## Jonathan Wurtz
 *Mentioned in 4 entries*
@@ -925,6 +954,13 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 - [[infleqtion-ceo-matt-kinsella-provides-testimony-for-house-co]]
 - [[infleqtion-leaders-to-speak-at-quantum-world-congress-2026]]
 - [[matt-kinsella-infleqtion-why-neutral-atoms-power-sensors-clo]]
+
+## Jordan Shapiro
+*Mentioned in 3 entries*
+
+- [[if-youre-not-preparing-now-youre-already-too-late-in-a-new-w]]
+- [[join-us-at-q2b26-chicago-quantum-summit-where-jordan-shapiro]]
+- [[watch-on-tuesday-where-well-also-hear-from-jordan-shapiro-pr]]
 
 ## Doug Finke
 *Mentioned in 3 entries*
@@ -1087,11 +1123,18 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 - [[practical-optimal-bucket-sets-with-power-of-two-radices-for-]]
 - [[quantum-discrete-logarithms-on-elliptic-curves-with-5n2on-lo]]
 
-## Clauser
+## Shimony
 *Mentioned in 3 entries*
 
 - [[a-multi-affine-geometric-framework-for-quantum-nonlocality-u]]
-- [[entanglement-preservation-and-clauser-horne-nonlocality-in-e]]
+- [[approaching-tsirelsons-bound-on-ising-half-chains-near-criti]]
+- [[unconditional-quantum-advantage-from-a-two-round-chsh-proble]]
+
+## Holt
+*Mentioned in 3 entries*
+
+- [[a-multi-affine-geometric-framework-for-quantum-nonlocality-u]]
+- [[approaching-tsirelsons-bound-on-ising-half-chains-near-criti]]
 - [[unconditional-quantum-advantage-from-a-two-round-chsh-proble]]
 
 ## Roberto Mauro
@@ -1381,12 +1424,6 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 - [[its-almost-time-to-hack-dont-miss-david-ren-on-june-3rd-for-]]
 - [[this-industry-leading-work-was-written-in-collaboration-with]]
 
-## Jordan Shapiro
-*Mentioned in 2 entries*
-
-- [[if-youre-not-preparing-now-youre-already-too-late-in-a-new-w]]
-- [[watch-on-tuesday-where-well-also-hear-from-jordan-shapiro-pr]]
-
 ## Sudiptaa Paul Choudhury
 *Mentioned in 2 entries*
 
@@ -1518,18 +1555,6 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 
 - [[comment-on-the-axiom-of-choice-and-the-no-signalling-princip]]
 - [[tracing-the-loop-non-causal-computation-partial-traces-posts]]
-
-## Caldeira
-*Mentioned in 2 entries*
-
-- [[reducing-spatial-and-temporal-dimensionality-in-the-multidim]]
-- [[scaled-caldeira-leggett-dynamics-deterministic-trajectories-]]
-
-## Leggett
-*Mentioned in 2 entries*
-
-- [[reducing-spatial-and-temporal-dimensionality-in-the-multidim]]
-- [[scaled-caldeira-leggett-dynamics-deterministic-trajectories-]]
 
 ## Ma
 *Mentioned in 2 entries*
@@ -1915,18 +1940,6 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 - [[finite-cutoff-geometry-from-double-scaled-syk]]
 - [[the-jlms-formula-in-a-large-code-with-approximate-error-corr]]
 
-## Shimony
-*Mentioned in 2 entries*
-
-- [[a-multi-affine-geometric-framework-for-quantum-nonlocality-u]]
-- [[unconditional-quantum-advantage-from-a-two-round-chsh-proble]]
-
-## Holt
-*Mentioned in 2 entries*
-
-- [[a-multi-affine-geometric-framework-for-quantum-nonlocality-u]]
-- [[unconditional-quantum-advantage-from-a-two-round-chsh-proble]]
-
 ## Don Garrison
 *Mentioned in 2 entries*
 
@@ -2118,6 +2131,12 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 
 - [[causal-first-valid-work-ticket-lotteries-quantum-work-propor]]
 - [[levis-extension-free-multi-key-fully-homomorphic-encryption-]]
+
+## Caro
+*Mentioned in 2 entries*
+
+- [[new-generalization-bounds-for-quantum-learning-via-f-diverge]]
+- [[toward-joint-optimization-of-circuit-depth-and-training-data]]
 
 ## Navascues
 *Mentioned in 2 entries*
@@ -2322,3 +2341,9 @@ Auto-generated index of people extracted from wiki entries. 314 people with 2+ m
 
 - [[accelerating-computing-with-light]]
 - [[quantum-ingenuity-can-sidestep-limits-of-conventional-chipsw]]
+
+## Chris Weedbrook
+*Mentioned in 2 entries*
+
+- [[change-in-plans-new-date-coming-soon-stay-tuned]]
+- [[xanadu-founder-and-ceo-dr-cweedbrook-will-be-hosting-an-ama-]]

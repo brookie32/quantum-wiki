@@ -17,7 +17,7 @@ stale: false
 Auto-generated index of models extracted from wiki entries. 30 models with 2+ mentions.
 
 ## Claude
-*Mentioned in 12 entries*
+*Mentioned in 13 entries*
 
 - [[an-ai-agent-now-tunes-our-lasers-claude-working-with-anthrop]]
 - [[anthropics-claude-designs-leaner-quantum-circuits-reducing-r]]
@@ -30,6 +30,7 @@ Auto-generated index of models extracted from wiki entries. 30 models with 2+ me
 - [[on-anthropics-ai-misuse-report]]
 - [[some-claude-chats-are-searchable-on-google]]
 - [[today-quera-is-announcing-results-from-our-research-preview-]]
+- [[using-ai-agents-with-amazon-braket]]
 - [[using-ai-for-weapons-development]]
 
 ## Willow

@@ -1,37 +1,43 @@
 ---
 title: "Synthesis: Arxiv-Physics-Chem-Ph"
-date: "2026-12-06"
-updated: "2026-12-06"
+date: "2026-12-13"
+updated: "2026-12-13"
 source: "agent"
 category: "syntheses"
 tags: [synthesis, arxiv-physics-chem-ph, auto-generated]
 url: ""
 summary: "Auto-generated synthesis of 938 entries about arxiv-physics-chem-ph"
-last_verified: "2026-12-06"
-review_by: "2026-12-06"
+last_verified: "2026-12-13"
+review_by: "2026-12-13"
 stale: false
 ---
 
-# arxiv-physics-chem-ph: Synthesis Overview
+# arxiv-physics-chem-ph: Knowledge Wiki Overview
 
 ## Current State
-Computational and physical chemistry is undergoing rapid transformation driven by machine learning interatomic potentials, cavity/polaritonic chemistry, and advanced electrochemical modeling. Researchers are increasingly bridging quantum mechanical rigor with data-driven approaches to tackle problems in energy storage, spectroscopy, and molecular dynamics. The field spans from fundamental quantum effects to applied battery and fuel cell technologies.
+Computational and physical chemistry is undergoing rapid transformation driven by machine learning interatomic potentials, cavity/polaritonic chemistry, and advanced electrochemical modeling. Researchers are bridging quantum mechanical rigor with scalable ML frameworks to simulate complex molecular and materials systems at unprecedented fidelity. Experimental and theoretical advances are converging across energy storage, spectroscopy, and light-matter interaction domains.
+
+---
 
 ## Key Developments
-- **Machine-learned potentials**: Atom-role-aware equivariant architectures (E2Former-V3) and transferable ML potentials for electrolytes are approaching DFT accuracy with far greater efficiency
-- **Polaritonic/cavity chemistry**: Nuclear spin isomers, radiative heat transfer, and reaction control via optical cavities represent an emerging frontier connecting quantum optics and chemistry
-- **Battery & energy materials**: Mechanistic models for LiCoO₂ leaching couple diffusion-reaction kinetics with film passivation, advancing lithium recycling science
-- **Chiral photochemistry**: Synthetic chiral light enables direct asymmetric photochemistry, opening new routes to enantioselective synthesis
-- **Electrochemical modeling**: Fast physics-based impedance models for PEM fuel cells and opto-iontronic iSCAT mapping improve understanding of interfacial charge dynamics
-- **TDDFT & pressure tensor theory**: Fundamental advances in V-representability and local pressure tensor closure address long-standing theoretical gaps
-- **Thermoelectrics**: Homojunction-induced thermopower enhancement in conductive polymers revives interest in organic energy conversion materials
+
+- **Machine-learned potentials**: Equivariant architectures (e.g., E2Former-V3) are approaching DFT accuracy for explicit-solvent systems; transferability across electrolyte concentrations (ZnCl₂) remains an active challenge
+- **Polaritonic chemistry**: Nuclear spin isomers and Pauli principle effects are being rigorously explored in cavity quantum electrodynamics settings, opening new reaction control pathways
+- **Battery & materials recycling**: Mechanistic diffusion-reaction models with film passivation are improving lithium/cobalt recovery predictions from spent LiCoO₂ cathodes
+- **Chiral photochemistry**: Synthetic chiral light enables direct asymmetric photochemical synthesis, advancing enantioselective chemistry without chiral catalysts
+- **Electrochemical interfaces**: Opto-iontronic iSCAT imaging and water-magnetite interface studies are resolving nanoscale ion accumulation and protonation dynamics
+- **Fuel cell modeling**: Physics-based two-phase impedance models for PEM fuel cells now incorporate liquid water effects for improved diagnostics
+- **Pressure tensor theory**: New closures for Irving-Kirkwood profiles address long-standing contour-dependence ambiguities in inhomogeneous fluid simulations
+
+---
 
 ## Key Players
-- Academic groups publishing on arXiv (no dominant commercial players identified in this corpus)
-- Institutions active in ML potentials, TDDFT, and polaritonic chemistry research globally
+Primarily **academic research groups** across computational chemistry, chemical physics, and materials science communities, publishing through arXiv preprints. No dominant commercial entities identified in this corpus.
+
+---
 
 ## Outlook
-The convergence of equivariant neural networks, quantum electrodynamics-inspired cavity chemistry, and high-fidelity electrochemical modeling will likely accelerate materials discovery and fundamental mechanistic understanding. Near-term progress is expected in recyclable battery materials, enantioselective photochemistry, and generative-model-guided molecular sampling.
+The field is converging toward **foundation models for molecular simulation**, tighter integration of quantum optics with synthetic chemistry, and physics-informed ML for electrochemical engineering — collectively accelerating materials discovery and clean energy applications.
 
 ## Source Entries
 
