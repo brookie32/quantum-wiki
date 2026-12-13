@@ -1,0 +1,17 @@
+---
+title: "RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware - Quantum Computing Report"
+date: "2026-12-13"
+updated: "2026-12-13"
+source: "agent"
+category: "error-correction"
+tags: [error-correction, google-news--error-correction]
+url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaEpBdEtrNXVTNXU3LVRyYmJ5c3ZNN3FlTEltNzZ5TDlFMWxHa05aUjhRWjB2dmx4US0ybGpIT2JqMjVfWmJKanhYTTJ2UDRhVlpvVTdRcjc4N3lzcE54LXNHam9UQWhBZUROX2lGVUtBazM4MEJ2TzkzMURxSjQ0VnlINF9JUU4tSGpYc293UVZBcjhPc0hyYlpLQXR1MU1vQUN6djN4WC1hc1RCbjJWTjFCRjFPdE9UWlBNYU1iT2ZEOC0zWnAxWWdMZTJyaWpWTVk0R2J2VDhad3dlZm9Z0gHkAUFVX3lxTE5zWjg4QmNqZzY3YmdaLVhlSEp5NmY3VzV6UGVLQ3VMcXdWQWFUeVd4VTFrc1VYbDRKWndsSVNZNVlaVVRzUGhoc2NOY0pOcG5fUE9HNUNYZkFWQmVhQTZkNEktalNfQ0R5WDM3MHh6LXZrbVlRRWYzNVVDOVplQ2FRSjhXZnRtNTNkZHNBcXBQR1VFOXVlaDJHX2hodzBNNmdtRkY2RzN1WUNZaE5FWXNYZ3ZzT20wTTZNSXZVbFB1Z3k5M0dCUmx6c0ViQ2xuZzc2ck5fcHFYcWY2TFBuY1pVSnpqcw?oc=5"
+summary: "RhymeQ has joined the QuEra Quantum Alliance to collaborate on developing circuit‑free workflows that enable fault‑tolerant quantum computing with neutral‑atom hardware. The partnership focuses on str"
+last_verified: "2026-12-13"
+review_by: "2027-03-13"
+stale: false
+---
+
+RhymeQ has joined the QuEra Quantum Alliance to collaborate on developing circuit‑free workflows that enable fault‑tolerant quantum computing with neutral‑atom hardware. The partnership focuses on streamlining algorithm implementation by eliminating explicit gate-level circuits, improving scalability and reliability of qubit operations. This announcement was reported in the Quantum Computing Report.
+
+**Source:** [Google News: error correction](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaEpBdEtrNXVTNXU3LVRyYmJ5c3ZNN3FlTEltNzZ5TDlFMWxHa05aUjhRWjB2dmx4US0ybGpIT2JqMjVfWmJKanhYTTJ2UDRhVlpvVTdRcjc4N3lzcE54LXNHam9UQWhBZUROX2lGVUtBazM4MEJ2TzkzMURxSjQ0VnlINF9JUU4tSGpYc293UVZBcjhPc0hyYlpLQXR1MU1vQUN6djN4WC1hc1RCbjJWTjFCRjFPdE9UWlBNYU1iT2ZEOC0zWnAxWWdMZTJyaWpWTVk0R2J2VDhad3dlZm9Z0gHkAUFVX3lxTE5zWjg4QmNqZzY3YmdaLVhlSEp5NmY3VzV6UGVLQ3VMcXdWQWFUeVd4VTFrc1VYbDRKWndsSVNZNVlaVVRzUGhoc2NOY0pOcG5fUE9HNUNYZkFWQmVhQTZkNEktalNfQ0R5WDM3MHh6LXZrbVlRRWYzNVVDOVplQ2FRSjhXZnRtNTNkZHNBcXBQR1VFOXVlaDJHX2hodzBNNmdtRkY2RzN1WUNZaE5FWXNYZ3ZzT20wTTZNSXZVbFB1Z3k5M0dCUmx6c0ViQ2xuZzc2ck5fcHFYcWY2TFBuY1pVSnpqcw?oc=5) | 2026-12-13
