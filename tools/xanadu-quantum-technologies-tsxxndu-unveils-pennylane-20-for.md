@@ -1,0 +1,17 @@
+---
+title: "Xanadu Quantum Technologies (TSX:XNDU) Unveils PennyLane 2.0 For Fault Tolerant Quantum Computing - Simply Wall St"
+date: "2026-12-16"
+updated: "2026-12-16"
+source: "agent"
+category: "tools"
+tags: [tools, google-news--error-correction]
+url: "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYnl1VkpsUUNOWTgzV3gyLUhhQU56dzZ2ZGVSajQ2dlR5SDZOYXBYdDNwQmxWTmREajcxX0FCVmFuT3N5MU0tMXR5VVRNeEd2ZXZVLUpzcnB0Q1VoYWVVOHAxMFp1R3JPeEpyb0RWQUxnWmZUWUJncDRuS0pEVWZOWmxvOEpXSUw0RFR5WmF0MllEVTlEN0dlc0I1Z2dIOTd4U2tXbjh6YmJxYlRXYjFldEdsZ0V1Ml8wOThMWmNPRktUdF9rOHptT0prUlAxMjhpYzJtUU1fVEZhWnNicWVrU2NKSzjSAeoBQVVfeXFMTjIyeHVSSkFxRGl2SDd2cWlVUm03aGdRcmZmTmstNDFoTmlocjBhT29hTXZmQ0NKT0NON0dQTDhvNHFlQ28xNERoWEUya1RzUjNDbjJPalROWWxNSW9QZm1kbl9HME9IV2tOcGFjaDhwVHNVenVJRl9NWUVpTUxTaENvY29HdldpU2hDMHplTkVWOVNrZUdNeDJrUUpmWjZCM0pmYVBmX0ctS3pJQ2RIaXAwS09aVGtmZGE3ZHRycGJMSnZrTWRSbHRZLXhvZEYxU29PR2RxajZjNWdFc0F4UEp4RHhYYUlwZHFB?oc=5"
+summary: "Xanadu, a Canadian quantum‑technology firm (TSX:XNDU), announced the release of PennyLane 2.0, its updated hybrid‑machine‑learning framework now equipped with tools for fault‑tolerant quantum computin"
+last_verified: "2026-12-16"
+review_by: "2027-03-16"
+stale: false
+---
+
+Xanadu, a Canadian quantum‑technology firm (TSX:XNDU), announced the release of PennyLane 2.0, its updated hybrid‑machine‑learning framework now equipped with tools for fault‑tolerant quantum computing. The new version enhances support for error‑corrected quantum devices and aims to simplify developer workflow in classical‑quantum environments.
+
+**Source:** [Google News: error correction](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYnl1VkpsUUNOWTgzV3gyLUhhQU56dzZ2ZGVSajQ2dlR5SDZOYXBYdDNwQmxWTmREajcxX0FCVmFuT3N5MU0tMXR5VVRNeEd2ZXZVLUpzcnB0Q1VoYWVVOHAxMFp1R3JPeEpyb0RWQUxnWmZUWUJncDRuS0pEVWZOWmxvOEpXSUw0RFR5WmF0MllEVTlEN0dlc0I1Z2dIOTd4U2tXbjh6YmJxYlRXYjFldEdsZ0V1Ml8wOThMWmNPRktUdF9rOHptT0prUlAxMjhpYzJtUU1fVEZhWnNicWVrU2NKSzjSAeoBQVVfeXFMTjIyeHVSSkFxRGl2SDd2cWlVUm03aGdRcmZmTmstNDFoTmlocjBhT29hTXZmQ0NKT0NON0dQTDhvNHFlQ28xNERoWEUya1RzUjNDbjJPalROWWxNSW9QZm1kbl9HME9IV2tOcGFjaDhwVHNVenVJRl9NWUVpTUxTaENvY29HdldpU2hDMHplTkVWOVNrZUdNeDJrUUpmWjZCM0pmYVBmX0ctS3pJQ2RIaXAwS09aVGtmZGE3ZHRycGJMSnZrTWRSbHRZLXhvZEYxU29PR2RxajZjNWdFc0F4UEp4RHhYYUlwZHFB?oc=5) | 2026-12-16
