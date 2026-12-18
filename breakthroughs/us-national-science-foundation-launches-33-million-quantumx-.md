@@ -14,4 +14,9 @@ stale: false
 
 The U.S. National Science Foundation launched the 33 million Quantum+X Grand Research Challenge, a three-year prize competition to accelerate quantum algorithm development across energy, biotechnology, and financial services. Developed in partnership with eight major industry collaborators, the milestone-based challenge is structured in multiple phases to foster practical quantum applications and hardware implementation. The post U.S. National Science Foundation Launches 33 Million Quantum+X Grand Research Challenge With Eight Industry Partners appeared first on Quantum Computing Report.
 
+
+
+## Related
+- [[nsf-launches-33-million-quantumx-research-challenge|NSF Launches $33 Million Quantum+X Research Challenge]]
+
 **Source:** [Quantum Computing Report](https://quantumcomputingreport.com/u-s-national-science-foundation-launches-33-million-quantumx-grand-research-challenge-with-eight-industry-partners/) | 2026-12-10
