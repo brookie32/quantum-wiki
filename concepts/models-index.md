@@ -14,7 +14,7 @@ stale: false
 
 # All Models
 
-Auto-generated index of models extracted from wiki entries. 30 models with 2+ mentions.
+Auto-generated index of models extracted from wiki entries. 33 models with 2+ mentions.
 
 ## Claude
 *Mentioned in 13 entries*
@@ -142,6 +142,12 @@ Auto-generated index of models extracted from wiki entries. 30 models with 2+ me
 - [[four-years-ago-today-xanadu-achieved-quantum-computational-a]]
 - [[read-the-story-behind-a-historic-milestone-in-quantum-comput]]
 
+## IQP
+*Mentioned in 2 entries*
+
+- [[trainability-and-mode-separation-of-mixed-iqp-qcbms]]
+- [[trained-iqp-born-machines-are-classically-sampleable-at-thei]]
+
 ## Kolmogorov-Arnold Networks
 *Mentioned in 2 entries*
 
@@ -159,6 +165,12 @@ Auto-generated index of models extracted from wiki entries. 30 models with 2+ me
 
 - [[quantinuum-and-oracle-launch-oci-quantum-ai-compute-beta-pro]]
 - [[quantinuum-and-oracle-partner-to-bring-helios-quantum-comput]]
+
+## ML-KEM
+*Mentioned in 2 entries*
+
+- [[code-generation-of-faster-formally-verified-ntt-with-plantar]]
+- [[telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-pow]]
 
 ## DeepONet
 *Mentioned in 2 entries*
@@ -183,6 +195,12 @@ Auto-generated index of models extracted from wiki entries. 30 models with 2+ me
 
 - [[large-scale-nmr-simulation-on-a-trapped-ion-quantum-computer]]
 - [[riken-upgrades-reimei-fugaku-hybrid-quantum-platform-with-56]]
+
+## Superion 256
+*Mentioned in 2 entries*
+
+- [[great-meeting-gov-elect-byrondonalds-of-florida-where-we-not]]
+- [[ionq-partners-with-sdt-to-deploy-superion-256-quantum-system]]
 
 ## Gemini 4 Argon
 *Mentioned in 2 entries*

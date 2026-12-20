@@ -1,45 +1,48 @@
 ---
 title: "Synthesis: Error-Correction"
-date: "2026-12-13"
-updated: "2026-12-13"
+date: "2026-12-20"
+updated: "2026-12-20"
 source: "agent"
 category: "syntheses"
 tags: [synthesis, error-correction, auto-generated]
 url: ""
-summary: "Auto-generated synthesis of 1493 entries about error-correction"
-last_verified: "2026-12-13"
-review_by: "2026-12-13"
+summary: "Auto-generated synthesis of 1538 entries about error-correction"
+last_verified: "2026-12-20"
+review_by: "2026-12-20"
 stale: false
 ---
 
 # Error-Correction: AI Knowledge Wiki Overview
 
 ## Current State
-Quantum error correction (QEC) is rapidly maturing from theoretical foundations into large-scale, real-time implementations, driven by advances in decoding algorithms, hardware integration, and AI-assisted techniques. The field is now focused on making fault-tolerant quantum computation practically viable by reducing decoder overhead, improving code performance, and demonstrating scalable architectures. Noise thresholds and logical error rates are reaching milestones that bring near-term fault-tolerant devices into view.
+Quantum error correction (QEC) is rapidly maturing from theoretical foundations into large-scale, real-time implementations, driven by advances in decoder design, novel code architectures, and hardware integration. The field is transitioning from proof-of-concept demonstrations toward fault-tolerant quantum computation capable of running practical algorithms. Achieving low error rates at scale remains the central engineering challenge.
 
 ---
 
 ## Key Developments
-- **Hierarchical QEC schemes** concatenating hypergraph product codes with rotated surface codes are demonstrating improved error suppression
-- **Real-time, large-scale decoding** at megahertz speeds has been demonstrated, addressing a critical performance bottleneck
-- **AI/reinforcement learning** (notably from Google) is being applied to optimize decoding strategies dynamically
-- **Single-CPU decoders** (IonQ) are targeting practical fault-tolerant operation on near-term hardware
-- Researchers achieved **error rates as low as one in ten million** at 8.5% noise levels
-- **Graph states and linear optics** are being integrated into error-corrected frameworks for distributed quantum computing
-- New **CPM-based quantum LDPC code constructions** are expanding the toolbox for efficient error correction
+- **Hierarchical QEC schemes** concatenating hypergraph product codes with rotated surface codes are demonstrating improved performance thresholds
+- **Real-time, large-scale decoding** at megaqubit scale has been demonstrated, addressing a critical speed bottleneck
+- **AI/reinforcement learning** is being applied (notably by Google) to optimize error correction strategies dynamically
+- **Single-CPU decoders** (IonQ) are targeting hardware-efficient error correction to reduce overhead
+- Researchers have achieved error rates as low as **one in ten million** at 8.5% noise levels
+- **Quantum LDPC codes** (including CPM-based and pair-partition constructions) are advancing as scalable alternatives to surface codes
+- **Entanglement distillation** methods are enabling distributed surface code patch connections without postselection
 
 ---
 
-## Key Players & Organizations
-- **Google**, **IBM**, **IonQ**, **QuTech**, **Riverlane**
-- Academic/national labs: **Fermilab**, **University of Maryland**
-- Research teams: Min Ye, Andrii Maksymov, Nicolas Delfosse
-- **NVIDIA** (GPU-accelerated decoding infrastructure)
+## Key Players
+| Organization | Focus Area |
+|---|---|
+| **Google** | AI-driven QEC, surface codes |
+| **Microsoft** | Logical qubit software & error correction |
+| **IonQ** | Hardware-efficient single-CPU decoders |
+| **QuTech** | Open-architecture superconducting systems |
+| **Riverlane** | Dedicated decoding hardware & software |
 
 ---
 
 ## Outlook
-Error correction is converging toward fully integrated, real-time fault-tolerant systems. Near-term priorities include reducing classical decoding latency, scaling to millions of physical qubits, and standardizing open-architecture hardware. As logical qubit fidelity improves, QEC will unlock quantum advantage for high-impact scientific and industrial applications within the next several years.
+Error correction is converging toward **fault-tolerant execution of full quantum algorithms**, with decoder speed and resource overhead as the primary remaining barriers. Hybrid approaches combining classical AI, improved code families, and modular hardware architectures are expected to deliver commercially relevant logical qubit systems within the next several years.
 
 ## Source Entries
 
@@ -51,10 +54,10 @@ Error correction is converging toward fully integrated, real-time fault-tolerant
 - [[pair-partition-constructions-for-cpm-based-quantum-ldpc-code|Pair-Partition Constructions for CPM-Based Quantum LDPC Codes]]
 - [[qutech-launches-quantum-systems-integration-unit-to-build-op|QuTech Launches Quantum Systems Integration Unit to Build Open-Architecture Superconducting Systems]]
 - [[google-uses-ai-reinforcement-learning-for-quantum-error-corr|Google Uses AI Reinforcement Learning For Quantum Error Correction - The Next Platform]]
+- [[microsoft-selected-as-quantum-software-provider-for-new-mexi|Microsoft Selected as Quantum Software Provider for New Mexico Logical Qubit Initiative]]
 - [[researchers-decode-quantum-data-with-error-rate-of-one-in-te|Researchers Decode Quantum Data With Error Rate Of One In Ten Million At 8.5% Noise - Quantum Zeitgeist]]
 - [[connection-of-surface-code-patches-based-on-entanglement-dis|Connection of surface code patches based on entanglement distillation without postselection]]
 - [[bitcoin-security-consortium-says-google-quantum-paper-poses-|Bitcoin Security Consortium says Google quantum paper poses no immediate threat to Bitcoin - TradingView]]
 - [[researchers-limit-decoder-costs-for-faster-fault-tolerant-co|Researchers Limit Decoder Costs For Faster Fault-Tolerant Computation - Quantum Zeitgeist]]
 - [[railpen-invests-in-quantum-computing-technology---investment|Railpen invests in quantum computing technology - Investment & Pensions Europe]]
 - [[ionq-targets-quantum-error-correction-bottleneck-with-single|IonQ Targets Quantum Error-Correction Bottleneck With Single-CPU DecoderIonQ Says Sin - securityweek.com]]
-- [[nvidia-ibm-fermilab-join-hands-to-advance-quantum-computing-|NVIDIA, IBM, Fermilab join hands to advance quantum computing research - https://www.indiagazette.com/]]

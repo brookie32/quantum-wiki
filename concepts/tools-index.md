@@ -14,7 +14,26 @@ stale: false
 
 # All Tools
 
-Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ mentions.
+Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ mentions.
+
+## PennyLane
+*Mentioned in 41 entries*
+
+- [[as-we-gear-up-for-qhack-2026the-premier-quantum-coding-compe]]
+- [[catch-the-session-from-100---230-pm-to-learn-how-pennylane-p]]
+- [[check-out-our-latest-blog-about-our-new-perspective-on-qml-h]]
+- [[daniel-felipe-nino-visited-the-mcmaster-computer-science-soc]]
+- [[eight-years-of-pennylaneai-proud-of-what-weve-built-and-exci]]
+- [[empowering-researchers-worldwide-is-at-the-core-of-what-we-d]]
+- [[exciting-quantum-milestone-from-rbc-rbc-great-to-see-them-ad]]
+- [[fault-tolerant-systems-need-classical-hardware-working-in-lo]]
+- [[from-the-basics-of-pennylaneai-to-the-complexities-of-quantu]]
+- [[great-to-see-the-next-generation-of-quantum-talent-in-action]]
+- [[have-questions-about-pennylane-20-on-january-12th-at-1-pm-es]]
+- [[hear-how-our-continued-collaboration-fuels-high-impact-resea]]
+- [[her-hands-on-session-train-classical-deploy-quantum-with-pen]]
+- [[ieee-quantum-week-ieeequantumweek-2026-is-right-around-the-c]]
+- [[lockheedmartin-will-explore-quantum-concepts-with-xanaduais-]]
 
 ## CUDA-Q
 *Mentioned in 40 entries*
@@ -34,25 +53,6 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 - [[nvidia-expands-open-source-cuda-q-platform]]
 - [[nvidia-expands-open-source-cuda-q-platform---the-quantum-ins]]
 - [[nvidia-expands-open-source-cuda-q-platform-for-fault-toleran]]
-
-## PennyLane
-*Mentioned in 35 entries*
-
-- [[as-we-gear-up-for-qhack-2026the-premier-quantum-coding-compe]]
-- [[catch-the-session-from-100---230-pm-to-learn-how-pennylane-p]]
-- [[check-out-our-latest-blog-about-our-new-perspective-on-qml-h]]
-- [[daniel-felipe-nino-visited-the-mcmaster-computer-science-soc]]
-- [[eight-years-of-pennylaneai-proud-of-what-weve-built-and-exci]]
-- [[empowering-researchers-worldwide-is-at-the-core-of-what-we-d]]
-- [[exciting-quantum-milestone-from-rbc-rbc-great-to-see-them-ad]]
-- [[fault-tolerant-systems-need-classical-hardware-working-in-lo]]
-- [[from-the-basics-of-pennylaneai-to-the-complexities-of-quantu]]
-- [[great-to-see-the-next-generation-of-quantum-talent-in-action]]
-- [[hear-how-our-continued-collaboration-fuels-high-impact-resea]]
-- [[her-hands-on-session-train-classical-deploy-quantum-with-pen]]
-- [[ieee-quantum-week-ieeequantumweek-2026-is-right-around-the-c]]
-- [[lockheedmartin-will-explore-quantum-concepts-with-xanaduais-]]
-- [[next-week-the-global-quantum-community-lands-in-toronto-for-]]
 
 ## Qiskit
 *Mentioned in 26 entries*
@@ -112,7 +112,7 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 - [[quantum-machines-links-quantum-system-opx1000-to-nvidia-plat]]
 
 ## Backline
-*Mentioned in 13 entries*
+*Mentioned in 14 entries*
 
 - [[co-designed-with-amd-backline-is-an-open-platform-for-low-la]]
 - [[fault-tolerant-quantum-computing-requires-real-time-classica]]
@@ -121,12 +121,28 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 - [[join-speakers-from-xanadu-and-amd-at-4-pm-et-on-dec-10th-for]]
 - [[light-moves-at-light-speed-so-photonic-processors-run-at-ext]]
 - [[nvidiaai-s-open-source-holoscan-sensor-bridge-hsb-is-a-power]]
+- [[our-recent-linkedin-live-on-building-backline-is-now-availab]]
 - [[quantum-is-rarely-ever-just-quantum-so-we-built-backline-int]]
 - [[the-october-xanadu-insider-is-here-inside-this-months-issue-]]
 - [[the-september-xanadu-insider-is-here-inside-this-months-issu]]
 - [[to-take-full-advantage-of-todays-quantum-hardware-we-need-to]]
 - [[we-added-support-for-nvidias-open-source-holoscan-sensor-bri]]
 - [[xanadu-and-amd-launch-open-source-backline-extension-for-pen]]
+
+## Helios
+*Mentioned in 11 entries*
+
+- [[mitsui-co-and-mitsubishi-electric-benchmark-approximate-and-]]
+- [[moth-benchmarks-quantum-powered-go-feature-layer-across-quan]]
+- [[qtensor-wins-quantinuum-2026-singapore-grand-challenge-with-]]
+- [[quantinuum-achieves-factor-12-quantum-error-suppression-on-h]]
+- [[quantinuum-and-ge-vernova-target-high-temperature-supercondu]]
+- [[quantinuum-claims-quantum-error-correction-record-on-helios-]]
+- [[quantinuum-demonstrates-999995-logical-memory-fidelity-on-he]]
+- [[quantinuum-reports-tenfold-reduction-in-quantum-error-rates-]]
+- [[quantinuum-uses-real-time-gpu-decoding-to-guide-fault-tolera]]
+- [[quantinuums-three-helios-preprints-signal-shift-from-2d-benc]]
+- [[ten-years-after-alphago-moth-turns-go-into-a-test-for-quantu]]
 
 ## Variational Quantum Eigensolver
 *Mentioned in 9 entries*
@@ -140,18 +156,6 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 - [[probing-the-ground-state-of-the-antiferromagnetic-heisenberg]]
 - [[sok-adversarial-robustness-of-the-variational-quantum-eigens]]
 - [[variational-quantum-eigensolver-vqe-meaning-and-demo---mlqai]]
-
-## Helios
-*Mentioned in 8 entries*
-
-- [[mitsui-co-and-mitsubishi-electric-benchmark-approximate-and-]]
-- [[qtensor-wins-quantinuum-2026-singapore-grand-challenge-with-]]
-- [[quantinuum-achieves-factor-12-quantum-error-suppression-on-h]]
-- [[quantinuum-and-ge-vernova-target-high-temperature-supercondu]]
-- [[quantinuum-claims-quantum-error-correction-record-on-helios-]]
-- [[quantinuum-demonstrates-999995-logical-memory-fidelity-on-he]]
-- [[quantinuum-reports-tenfold-reduction-in-quantum-error-rates-]]
-- [[quantinuum-uses-real-time-gpu-decoding-to-guide-fault-tolera]]
 
 ## Slurm
 *Mentioned in 8 entries*
@@ -197,6 +201,16 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 - [[infleqtion-appoints-dr-joseph-buck-as-senior-vice-president-]]
 - [[infleqtion-to-install-first-neutral-atom-quantum-computer-at]]
 - [[jpmorganchase-and-infleqtion-test-logical-qubits-on-a-mortga]]
+
+## Google News
+*Mentioned in 6 entries*
+
+- [[qmines-limited-stock-price-prediction-today-tomorrow-next-we]]
+- [[quantum-x-labs-launches-quantum-error-correction-program---q]]
+- [[tracking-progress-on-the-path-to-ibm-quantum-starling---ibm-]]
+- [[zapata-election-numbers---kgns]]
+- [[zapata-quantum-inc-sec-filing-aug-11-2026---stock-titan]]
+- [[zapata-widow---kgns]]
 
 ## JUPITER
 *Mentioned in 6 entries*
@@ -244,15 +258,6 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 - [[optimization-landscape-geometry-in-vqe-for-frustrated-quantu]]
 - [[quantum-computing-solution-of-the-bethe-salpeter-equation-fo]]
 
-## Google News
-*Mentioned in 5 entries*
-
-- [[qmines-limited-stock-price-prediction-today-tomorrow-next-we]]
-- [[quantum-x-labs-launches-quantum-error-correction-program---q]]
-- [[tracking-progress-on-the-path-to-ibm-quantum-starling---ibm-]]
-- [[zapata-election-numbers---kgns]]
-- [[zapata-quantum-inc-sec-filing-aug-11-2026---stock-titan]]
-
 ## CUDA-Q Logical
 *Mentioned in 5 entries*
 
@@ -270,6 +275,15 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 - [[zapata-quantum-launches-early-access-quantum-pilot-to-map-en]]
 - [[zapata-quantum-unveils-quantum-pilot-platform-for-automated-]]
 - [[zapata-quantum-zpta-opens-early-access-to-its-quantum-pilot-]]
+
+## TFHE
+*Mentioned in 5 entries*
+
+- [[bolt-fhe-an-efficient-unified-framework-for-gpu-based-tfhe-b]]
+- [[descent-pbs-programmable-bootstrapping-beyond-the-ring-dimen]]
+- [[extsfdyadoche-amortized-fhew-bootstrapping-over-power-of-two]]
+- [[low-noise-multi-value-bootstrapping-via-log-unit-lattice-sea]]
+- [[lutune-automated-lookup-table-optimization-for-efficient-tfh]]
 
 ## Nexus
 *Mentioned in 5 entries*
@@ -314,6 +328,14 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 - [[sample-based-quantum-diagonalization-via-density-matrix-reno]]
 - [[tensor-network-simulation-of-quantum-phase-estimation-in-the]]
 
+## FPGA
+*Mentioned in 4 entries*
+
+- [[hardware-efficient-recurrent-neural-decoders-for-surface-cod]]
+- [[real-time-bp-decoding-of-a-high-rate-qec-code]]
+- [[the-quantum-industry-has-assumed-enterprise-grade-gpus-are-m]]
+- [[tide-an-fpga-quantum-control-processor-for-deterministic-ada]]
+
 ## GPU
 *Mentioned in 4 entries*
 
@@ -338,14 +360,6 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 - [[demonstration-of-subspace-search-variational-quantum-eigenso]]
 - [[on-the-convergence-of-the-variational-quantum-eigensolver-an]]
 
-## TFHE
-*Mentioned in 4 entries*
-
-- [[bolt-fhe-an-efficient-unified-framework-for-gpu-based-tfhe-b]]
-- [[descent-pbs-programmable-bootstrapping-beyond-the-ring-dimen]]
-- [[low-noise-multi-value-bootstrapping-via-log-unit-lattice-sea]]
-- [[lutune-automated-lookup-table-optimization-for-efficient-tfh]]
-
 ## Pelagos
 *Mentioned in 4 entries*
 
@@ -353,6 +367,14 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 - [[ibm-and-amd-launch-open-source-pelagos-for-quantum-error-cor]]
 - [[ibm-and-amd-open-source-pelagos-gpu-decoder-framework-for-la]]
 - [[pelagos-accelerates-error-correction-decoding-at-scale-ibm-q]]
+
+## Q-Day Clock
+*Mentioned in 4 entries*
+
+- [[zapata-computing-holdings-releases-q-day-clock-for-encryptio]]
+- [[zapata-quantum-launches-q-day-clock-for-encryption-risk-plan]]
+- [[zapata-quantum-launches-q-day-clock-to-help-enterprises-plan]]
+- [[zapata-quantums-new-q-day-clock-estimates-when---pluang]]
 
 ## IBM Quantum
 *Mentioned in 3 entries*
@@ -402,13 +424,6 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 - [[riverlane-and-unitary-foundation-launch-deltakit-community-f]]
 - [[riverlane-funds-quantum-features-for-open-source-deltakit-to]]
 - [[riverlane-unitary-foundation-launch-deltakit-for-open-source]]
-
-## FPGA
-*Mentioned in 3 entries*
-
-- [[real-time-bp-decoding-of-a-high-rate-qec-code]]
-- [[the-quantum-industry-has-assumed-enterprise-grade-gpus-are-m]]
-- [[tide-an-fpga-quantum-control-processor-for-deterministic-ada]]
 
 ## Monte Carlo
 *Mentioned in 3 entries*
@@ -501,6 +516,13 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 - [[classiq-introduces-fault-tolerance-engine-to-bridge-quantum-]]
 - [[classiq-launches-fault-tolerance-engine-for-hardware-aware-q]]
 
+## Quantum Approximate Optimization Algorithm
+*Mentioned in 3 entries*
+
+- [[connecting-nonstabilizerness-to-problem-hardness-in-the-quan]]
+- [[parameter-dependent-noise-resilience-in-the-quantum-approxim]]
+- [[transferred-qaoa-parameters-remember-the-penalty-scale-a-lam]]
+
 ## Neutral-Atom Agentic Toolkit
 *Mentioned in 3 entries*
 
@@ -514,6 +536,13 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 - [[project-eleven-and-quantus-plan-integration-for-institutiona]]
 - [[project-eleven-launches-strongpoint-for-post-quantum-digital]]
 - [[project-eleven-launches-strongpoint-post-quantum-custody-pla]]
+
+## FHEW
+*Mentioned in 3 entries*
+
+- [[descent-pbs-programmable-bootstrapping-beyond-the-ring-dimen]]
+- [[extsfdyadoche-amortized-fhew-bootstrapping-over-power-of-two]]
+- [[low-noise-multi-value-bootstrapping-via-log-unit-lattice-sea]]
 
 ## JAX
 *Mentioned in 3 entries*
@@ -577,6 +606,13 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 - [[haiqu-launches-orqid-an-end-to-end-toolkit-for-early-fault-t]]
 - [[haiqu-launches-orqid-toolkit-and-open-qecx-exchange-standard]]
 - [[haiqu-launches-orqid-toolkit-to-speed-up-quantum-error-corre]]
+
+## ColdCloud
+*Mentioned in 3 entries*
+
+- [[photonic-inc-and-maybell-quantum-partner-on-modular-cryogeni]]
+- [[silicon-quantum-computing-and-maybell-quantum-partner-on-mod]]
+- [[sqc-partners-with-maybell-quantum-on-cryogenic-cooling-infra]]
 
 ## Rust
 *Mentioned in 2 entries*
@@ -691,6 +727,18 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 
 - [[sealsq-and-wolfssl-add-wolftpm-support-for-qvault-post-quant]]
 - [[sealsq-integrates-wolftpm-support-into-post-quantum-silicon-]]
+
+## QoolQit
+*Mentioned in 2 entries*
+
+- [[focus-on-your-goals-let-qoolqit-handle-the-hardware-specific]]
+- [[qoolqit-a-python-library-for-algorithm-development-in-the-ry]]
+
+## Quantum Zeitgeist
+*Mentioned in 2 entries*
+
+- [[austin-team-cuts-quantum-error-rates-by-nineteen-per-cent---]]
+- [[zapata-quantum-launches-clock-to-track-quantum-threat-to-enc]]
 
 ## Plaquette
 *Mentioned in 2 entries*
@@ -818,12 +866,6 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 - [[a-quantum-photonic-approach-to-graph-coloring]]
 - [[pathway-resolved-analysis-of-internal-conversion-enabled-by-]]
 
-## Quantum Approximate Optimization Algorithm
-*Mentioned in 2 entries*
-
-- [[parameter-dependent-noise-resilience-in-the-quantum-approxim]]
-- [[transferred-qaoa-parameters-remember-the-penalty-scale-a-lam]]
-
 ## Deltaflow
 *Mentioned in 2 entries*
 
@@ -847,12 +889,6 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 
 - [[classiq-partners-with-carahsoft-to-distribute-quantum-softwa]]
 - [[ntt-docomo-business-partners-with-classiq-to-expand-enterpri]]
-
-## FHEW
-*Mentioned in 2 entries*
-
-- [[descent-pbs-programmable-bootstrapping-beyond-the-ring-dimen]]
-- [[low-noise-multi-value-bootstrapping-via-log-unit-lattice-sea]]
 
 ## Superconducting Quantum Process Design Kit
 *Mentioned in 2 entries*
@@ -895,6 +931,12 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 
 - [[faultscope-a-software-package-for-fast-error-attribution-in-]]
 - [[faultscope-software-pinpoints-errors-in-quantum-error-correc]]
+
+## ProQure
+*Mentioned in 2 entries*
+
+- [[orca-computing-closes-32-409m-usd-million-series-b-appoints-]]
+- [[uk-nqcc-advances-industrial-strategy-with-sparq-access-rollo]]
 
 ## Fugaku
 *Mentioned in 2 entries*
@@ -985,3 +1027,27 @@ Auto-generated index of tools extracted from wiki entries. 130 tools with 2+ men
 
 - [[quantum-machines-launches-quanta-agentic-ai-system-for-auton]]
 - [[quantum-machines-launches-quanta-ai-system-for-autonomous-qu]]
+
+## POLARIS
+*Mentioned in 2 entries*
+
+- [[nvision-deploys-polaris-at-the-university-of-sydney-to-advan]]
+- [[nvision-deploys-polaris-quantum-enhanced-mri-system-in-austr]]
+
+## Nighthawk r2
+*Mentioned in 2 entries*
+
+- [[moth-benchmarks-quantum-powered-go-feature-layer-across-quan]]
+- [[ten-years-after-alphago-moth-turns-go-into-a-test-for-quantu]]
+
+## Clifford Compiler
+*Mentioned in 2 entries*
+
+- [[quantum-art-pairs-reconfigurable-multiqubit-gates-with-new-c]]
+- [[quantum-art-unveils-clifford-compiler-compressing-arbitrary-]]
+
+## HUMAIN Cloud
+*Mentioned in 2 entries*
+
+- [[a-new-step-for-quantum-in-saudi-arabia-pasqal-and-humain-hav]]
+- [[humain-is-partnering-with-pasqalquantum-to-expand-access-to-]]

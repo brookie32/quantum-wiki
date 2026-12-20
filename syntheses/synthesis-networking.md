@@ -1,45 +1,44 @@
 ---
 title: "Synthesis: Networking"
-date: "2026-12-13"
-updated: "2026-12-13"
+date: "2026-12-20"
+updated: "2026-12-20"
 source: "agent"
 category: "syntheses"
 tags: [synthesis, networking, auto-generated]
 url: ""
-summary: "Auto-generated synthesis of 697 entries about networking"
-last_verified: "2026-12-13"
-review_by: "2026-12-13"
+summary: "Auto-generated synthesis of 720 entries about networking"
+last_verified: "2026-12-20"
+review_by: "2026-12-20"
 stale: false
 ---
 
-# Networking (Quantum) – Knowledge Wiki Overview
+# Networking (Quantum)
 
-## Current State
-Quantum networking is transitioning from theoretical research to early-stage physical deployment, with entanglement distribution, quantum key distribution (QKD), and quantum memory serving as the core technical pillars. Academic institutions, startups, and national programs are actively demonstrating proof-of-concept systems across fiber and free-space channels. Significant public and private investment is accelerating the buildout of prototype quantum network infrastructure globally.
+## Overview
+Quantum networking is rapidly transitioning from theoretical research to experimental implementation, with key milestones being achieved in entanglement distribution, quantum key distribution (QKD), and quantum memory integration. Infrastructure investment is accelerating globally, with significant government and private funding enabling prototype quantum internet deployments. The field is converging around solving core challenges in repeater chains, error correction, and practical real-world deployment conditions.
 
 ---
 
 ## Key Developments
-- **Entanglement milestones**: Oxford researchers demonstrated multi-species atom networks (strontium/calcium) with memory storage exceeding 10 seconds; trapped-ion to solid-state entanglement rates surpassed 1 kHz
-- **QKD advances**: NEC demonstrated Japan's first outdoor daytime free-space CV-QKD over 340 meters without fiber
-- **Indefinite causal order**: Experimental QKD leveraging quantum superposition of operation ordering shows novel protocol possibilities
-- **Repeater progress**: Encoded hybrid repeater chains are being developed for scalable long-distance entanglement distribution
-- **Infrastructure funding**: The EU awarded €47.5M to the Quantum Internet Alliance (QIA) for a quantum network prototype
+- **Entanglement milestones**: Oxford researchers demonstrated multi-species atom network entanglement with memory storage exceeding 10 seconds; a 1 kHz entanglement rate achieved between trapped-ion and solid-state qubits
+- **QKD advances**: NEC demonstrated Japan's first outdoor, daytime free-space CV-QKD over 340 meters without fiber infrastructure
+- **Quantum teleportation**: Real-time heralded non-Gaussian teleportation resource-state generation demonstrated as a viable communications primitive
+- **EU infrastructure funding**: €47.5M grant awarded to QIA for a quantum network prototype deployment
+- **Indefinite causal order**: Experimental QKD using quantum superposition of operational order explored as a novel networking primitive
+- **Scalable repeater chains**: New encoded hybrid repeater chain architectures address long-distance entanglement distribution via error correction
 
 ---
 
-## Key Players & Organizations
-- **IonQ** – Deploying Superion 256 systems and SiV quantum memory hubs in South Korea (partnership with SDT)
-- **Infleqtion / Cisco** – Collaborating on distributed quantum network architectures
-- **NEC** – Leading free-space QKD demonstrations in Japan
-- **University of Oxford** – Pioneering multi-species entangled atom networks
-- **Quantum Internet Alliance (QIA)** – EU-backed consortium building quantum internet prototypes
-- **ABQ-Net (New Mexico)** – Regional quantum tech ecosystem emerging with four new member firms
+## Key Players
+- **Academic**: University of Oxford
+- **Hardware/Systems**: IonQ, NEC, Infleqtion
+- **Infrastructure/Networking**: Cisco, QIA (Quantum Internet Alliance)
+- **Regional hubs**: ABQ-Net (New Mexico), SDT (South Korea)
 
 ---
 
 ## Outlook
-Near-term focus will center on improving entanglement rates, extending memory coherence times, and connecting heterogeneous nodes into small testbed networks. Practical quantum repeater chains and standardized protocols remain critical unsolved challenges before wide-area quantum internet becomes viable.
+Quantum networking is moving toward standardized repeater architectures and regional testbed deployments within the next 2–5 years. Collaborations between quantum hardware firms and classical networking giants like Cisco signal near-term integration with existing infrastructure. Practical challenges around decoherence, memory lifetime, and daytime free-space transmission are being incrementally resolved, pointing toward early-stage quantum internet demonstration networks by the late 2020s.
 
 ## Source Entries
 

@@ -1,49 +1,51 @@
 ---
 title: "Synthesis: Cryptography"
-date: "2026-12-13"
-updated: "2026-12-13"
+date: "2026-12-20"
+updated: "2026-12-20"
 source: "agent"
 category: "syntheses"
 tags: [synthesis, cryptography, auto-generated]
 url: ""
-summary: "Auto-generated synthesis of 1757 entries about cryptography"
-last_verified: "2026-12-13"
-review_by: "2026-12-13"
+summary: "Auto-generated synthesis of 1840 entries about cryptography"
+last_verified: "2026-12-20"
+review_by: "2026-12-20"
 stale: false
 ---
 
-# Cryptography: Knowledge Wiki Synthesis
+# Cryptography: Knowledge Wiki Overview
 
-## Overview
-Cryptography is undergoing a fundamental transition driven by the dual pressures of quantum computing threats and expanding use cases in privacy-preserving computation. Post-quantum cryptography (PQC) is rapidly moving from theoretical research to active deployment, while techniques like homomorphic encryption and oblivious RAM are maturing into practical tools. The field spans classical hardness assumptions, quantum-resistant primitives, and hardware-level security concerns.
+## Current State
+Cryptography is undergoing a fundamental transition driven by the looming threat of quantum computing, pushing the field toward post-quantum cryptographic standards while simultaneously advancing privacy-preserving techniques like homomorphic encryption and oblivious RAM. Classical cryptographic systems, including elliptic-curve cryptography (ECC), face increasing scrutiny as quantum hardware matures. Meanwhile, the field continues to address side-channel vulnerabilities, lightweight cipher design for constrained devices, and scalable threshold signing protocols.
 
 ---
 
 ## Key Developments
-- **Post-quantum migration** is accelerating, with Ethereum phasing out elliptic-curve cryptography (ECC) in favor of hash-based signature schemes
-- **New PQC hardness assumptions** are being explored, including quantum stabilizer decoding, to diversify the foundation beneath post-quantum standards
-- **Homomorphic encryption** (e.g., CKKS) is advancing with improved precision and reduced modulus consumption for practical deployment
-- **Oblivious RAM (ORAM)** and its quantum extension (OQRAM) are maturing as tools for protecting memory access patterns in untrusted environments
-- **Threshold cryptography** (e.g., robust ECDSA at scale) is enabling decentralized signing for blockchain and distributed systems
-- **Side-channel attacks** on SHA-2 and HMAC highlight persistent implementation vulnerabilities beyond algorithmic security
-- **DNS and Wi-Fi infrastructure attacks** demonstrate that cryptographic weaknesses extend to real-world network exploitation
+- **Post-quantum migration**: Ethereum and enterprise platforms are actively phasing out ECC in favor of hash-based and stabilizer-decoding-based signatures
+- **Homomorphic encryption advances**: CKKS scheme optimizations are improving precision and modulus efficiency for practical encrypted computation
+- **Oblivious RAM (ORAM)**: Continued refinement of ORAM and emerging quantum variants (OQRAM) for protecting memory access patterns in untrusted environments
+- **Private Information Retrieval (PIR)**: New protocols leveraging modular forms achieve sublinear server-time performance
+- **Side-channel attacks**: SASCA techniques now targeting SHA-256 and HMAC, exposing vulnerabilities in widely deployed primitives
+- **Threshold cryptography**: Robust ECDSA threshold signing protocols scaling to large participant sets are becoming production-ready
+- **Lightweight cryptography**: Ultra-lightweight stream ciphers for IoT devices face active cryptanalytic scrutiny
 
 ---
 
 ## Key Players & Organizations
-- **Ethereum / core developers** — PQC blockchain migration
-- **Keyfactor** — Enterprise PQC certificate management ($200M+ ARR)
-- **NSA / NIST** — Historical and ongoing cryptographic standardization
-- **IBM** — Historical cryptanalysis hardware (Harvest); ongoing research
+- **Ethereum Foundation** (post-quantum signature migration)
+- **NSA / NIST** (standards development, historical cryptanalysis programs)
+- **Keyfactor** (enterprise PKI and post-quantum certificate management)
+- **IBM Research** (historical and ongoing cryptographic hardware)
+- Academic research groups contributing arXiv preprints across all subfields
 
 ---
 
 ## Outlook
-The near-term priority is completing the migration to NIST-standardized post-quantum algorithms before quantum adversaries become viable. Simultaneously, privacy-preserving computation (FHE, PIR, ORAM) will move from research into production infrastructure, reshaping how sensitive data is processed in cloud and distributed environments.
+Post-quantum standardization will dominate near-term deployment priorities across blockchain, enterprise, and government sectors. Privacy-preserving computation—particularly FHE and ORAM—will mature toward practical deployment. Side-channel attack sophistication will accelerate demand for formally verified, hardened implementations.
 
 ## Source Entries
 
 - [[a-tutorial-on-oblivious-random-access-memory|A Tutorial on Oblivious Random Access Memory]]
+- [[conditional-parameter-recovery-of-tanh-recurrent-networks-fr|Conditional Parameter Recovery of tanh Recurrent Networks from Fixed-Length Scalar Queries]]
 - [[how-candidates-could-use-ai-for-good|How Candidates Could Use AI for Good]]
 - [[hacking-public-wi-fi-dns-to-steal-credentials|Hacking Public Wi-Fi DNS to Steal Credentials]]
 - [[ethereum-plans-shift-to-hash-based-signatures-for-post-quant|Ethereum Plans Shift to Hash-Based Signatures for Post-Quantum Security]]
@@ -57,4 +59,3 @@ The near-term priority is completing the migration to NIST-standardized post-qua
 - [[soft-analytical-side-channel-attacks-on-sha-2-and-hmac|Soft Analytical Side-Channel Attacks on SHA-2 and HMAC]]
 - [[robust-ecdsa-threshold-signing-at-scale|Robust ECDSA Threshold Signing at Scale]]
 - [[doubly-efficient-private-information-retrieval-from-modular-|Doubly-Efficient Private Information Retrieval from Modular Forms]]
-- [[the-breakdown-of-classical-minicrypt-equivalences-in-the-qua|The Breakdown of Classical Minicrypt Equivalences in the Quantum-Computation Classical-Communication Model]]

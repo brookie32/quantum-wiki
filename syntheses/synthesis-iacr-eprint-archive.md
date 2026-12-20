@@ -1,43 +1,37 @@
 ---
 title: "Synthesis: Iacr-Eprint-Archive"
-date: "2026-12-13"
-updated: "2026-12-13"
+date: "2026-12-20"
+updated: "2026-12-20"
 source: "agent"
 category: "syntheses"
 tags: [synthesis, iacr-eprint-archive, auto-generated]
 url: ""
-summary: "Auto-generated synthesis of 1122 entries about iacr-eprint-archive"
-last_verified: "2026-12-13"
-review_by: "2026-12-13"
+summary: "Auto-generated synthesis of 1172 entries about iacr-eprint-archive"
+last_verified: "2026-12-20"
+review_by: "2026-12-20"
 stale: false
 ---
 
 # IACR ePrint Archive: Knowledge Wiki Overview
 
 ## Current State
-The IACR (International Association for Cryptologic Research) ePrint Archive serves as the primary preprint repository for cryptography and information security research, enabling rapid dissemination of findings before formal peer review. The archive reflects an extraordinarily active research community spanning theoretical foundations, applied cryptography, and emerging technologies. Current output spans zero-knowledge proofs, multiparty computation, blockchain security, and privacy-preserving systems.
-
----
+The IACR (International Association for Cryptologic Research) ePrint Archive serves as the primary preprint repository for cutting-edge cryptography and security research, hosting thousands of papers across theoretical and applied domains. It functions as the field's essential early-disclosure platform, enabling rapid dissemination of findings before formal peer review. Current activity reflects intense focus on privacy-preserving computation, zero-knowledge proofs, and blockchain security.
 
 ## Key Developments
-
-- **ZK-Friendly Cryptography**: New hash function designs (e.g., Reinforced Concrete) are being analyzed and attacked, driving rapid iteration in ZKP-optimized primitives
-- **Secure Multi-Party Computation (MPC)**: Advances in maliciously secure protocols, sublinear verification, and efficient shuffles (e.g., Truffle, DISCO*) are closing the gap between theoretical and practical MPC
-- **Privacy-Preserving ML**: Protocols like HERMES target private inference on large language models, addressing real-world deployment barriers
-- **Lattice & Coding Theory**: New NP-hardness results for CVP on cyclotomic ideals and Gabidulin codes reinforce lattice-based cryptography's theoretical grounding
-- **Blockchain & Incentives**: Formal analyses of selfish mining and temporal composability are maturing economic security frameworks for proof-of-work systems
-- **Side-Channel & Fault Attacks**: Practical attacks on GPRS ciphers (GEA-1/2) and CNN extraction highlight ongoing vulnerabilities in deployed systems
-- **Elliptic Curve Efficiency**: Faster complete formulas for curves like secp256k1, BN, and BLS improve real-world performance of digital signatures and pairings
-
----
+- **Zero-Knowledge Proofs (ZKP):** Surge in ZK-friendly cryptographic primitives, hash function design, and sublinear verification systems for multiparty computation
+- **Secure Multiparty Computation (MPC):** Advances in maliciously secure protocols, oblivious primitives, and distributed shuffles for real-world deployment
+- **Privacy-Preserving ML:** Emerging work on private LLM inference (e.g., HERMES) and cryptanalytic neural network extraction attacks
+- **Blockchain & MEV Research:** Formal analysis of selfish mining economics, sandwich attacks on Solana, and incentive compatibility in proof-of-work systems
+- **Classical Cryptanalysis:** Continued refinement of lattice attacks (Coppersmith bounds), fault attacks on GPRS ciphers, and Reed-Solomon list decoding bounds
+- **Efficient Elliptic Curve Arithmetic:** Optimized scalar multiplication for widely-deployed curves including secp256k1, BN, and BLS families
 
 ## Key Players
-Academic institutions (MIT, ETH Zürich, CWI, Stanford), industrial research labs (Google, Meta, Ethereum Foundation, NTT), and independent cryptographers contributing openly to the archive.
-
----
+- **Academic institutions:** MIT, ETH Zurich, Stanford, CWI Amsterdam, and numerous European universities
+- **Industry research labs:** Ethereum Foundation, Protocol Labs, NTT Research, Google Security
+- **Cryptography consortia:** IACR itself, standardization bodies (NIST, ISO)
 
 ## Outlook
-The archive will increasingly bridge academic cryptography and production systems, particularly as ZKPs, homomorphic encryption, and privacy-preserving AI move toward standard
+The archive is increasingly central to rapid-cycle cryptographic standardization, particularly post-quantum cryptography and ZK infrastructure for Web3. Expect growing intersections with AI/ML security, trusted hardware (TEEs), and regulatory-driven privacy engineering as applied cryptography expands into mainstream systems.
 
 ## Source Entries
 
@@ -45,6 +39,7 @@ The archive will increasingly bridge academic cryptography and production system
 - [[mind-small-integers-in-mds-matrix-collision-attacks-on-round|Mind Small Integers in MDS Matrix: Collision Attacks on Round-Reduced Reinforced Concrete]]
 - [[finding-optimal-small-root-bounds-for-the-bivariate-coppersm|Finding Optimal Small-Root Bounds for the Bivariate Coppersmith Method]]
 - [[when-does-being-selfish-pay-off-temporal-composability-and-p|When Does Being Selfish Pay Off? Temporal Composability and Profitability in Selfish Mining]]
+- [[into-a-darker-forest-unveiling-and-quantifying-sandwich-atta|Into a Darker Forest: Unveiling and Quantifying Sandwich Attacks on Solana]]
 - [[on-secure-sorting-and-its-application-to-privacy-preserving-|On Secure Sorting and Its Application to Privacy-Preserving Graph Pattern Matching]]
 - [[one-proof-to-rule-them-all-practical-sublinear-verification-|One Proof to Rule Them All: Practical, Sublinear Verification for Actively Secure MPC on Z_{2^k} with Dishonest Majority and a Dealer (Full Version)]]
 - [[on-aborts-in-differential-privacy|On Aborts in Differential Privacy]]
@@ -55,4 +50,3 @@ The archive will increasingly bridge academic cryptography and production system
 - [[linear-list-size-bounds-for-reed-solomon-beyond-the-johnson-|Linear list size bounds for Reed-Solomon beyond the Johnson bound]]
 - [[practical-differential-fault-attacks-on-the-gprs-standard-ci|Practical Differential Fault Attacks on the GPRS Standard Ciphers]]
 - [[exact-cvp-is-np-complete-for-principal-cyclotomic-ideals|Exact CVP Is NP-Complete for Principal Cyclotomic Ideals]]
-- [[maximum-likelihood-decoding-of-gabidulin-codes-is-np-hard-ev|Maximum-Likelihood Decoding of Gabidulin Codes Is NP-Hard Even in Dimension One]]
