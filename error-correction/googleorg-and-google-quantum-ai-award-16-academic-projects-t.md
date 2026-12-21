@@ -1,0 +1,17 @@
+---
+title: "Google.org and Google Quantum AI Award 16 Academic Projects Targeting Early Fault-Tolerant Algorithms and QPU Security - Quantum Computing Report"
+date: "2026-12-21"
+updated: "2026-12-21"
+source: "agent"
+category: "error-correction"
+tags: [error-correction, google-news--error-correction]
+url: "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaWhzYTAzSmMxYWdldUE0SXk0bk9ZSFVJWko3MjlLS1lfc1U0VlZJYUdIMFlyM1NQSWZpdmVSZFVpUTRnRGxUQWFyeFZld0NDS0NNWGIxQUl4c1V1UVIyUWt3U3FTSEctOGZMYnFSS2RQaGRaSTZfdUZQLUtSQkFta0drQWFCR29sNDFac3lhaGY1ZnFlVjRMaEtJMXppZ0lrYXlCMFJGX0VGVlNfV0pHa3YzTHFoSjJoUXo0Y2UwREtTRTNYaWEtWW5xSTZNM1hYMWtpZXJ1RDEzWXlDOUlpYnJldEdKdmhONXfSAe8BQVVfeXFMT2Z0ZTZLRWgyMjA0dWZVNjhlT0lWS0lIWVBldnBfTk9TNnBWTUhUWEc5Q2NueEtuRy1XQ2dxUmlKblZWZjZ2OUpUMEcyVlo2cHo0ZUg0MWJXYzhoT3p6YmtHeFVibGtCcEUxMDM4aHlNU3RJc1FUMHF1ZFJKVzVlQjFVUm1kWkk5c3NPeExCUHo1SEZpaG90b1dYSXlSVnd1NVBJR0J3cWhhVzVQMWk5X2pfM24tY0toRXJjMUdmeGc1NHZNLTZNcFZHQVRJZURWYklfVU9ibS1ORl8wUWsybVYteExEdEg3Y3pnTzFFQ2M?oc=5"
+summary: "Google.org and Google Quantum AI have awarded funding to 16 academic research projects focused on developing early fault-tolerant quantum algorithms and enhancing quantum processing unit (QPU) securit"
+last_verified: "2026-12-21"
+review_by: "2027-03-21"
+stale: false
+---
+
+Google.org and Google Quantum AI have awarded funding to 16 academic research projects focused on developing early fault-tolerant quantum algorithms and enhancing quantum processing unit (QPU) security. The initiative aims to advance near-term quantum computing capabilities by supporting research into error correction and quantum algorithm optimization. These projects represent collaborative efforts to bridge the gap between current quantum hardware limitations and practical, fault-tolerant quantum computing systems.
+
+**Source:** [Google News: error correction](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaWhzYTAzSmMxYWdldUE0SXk0bk9ZSFVJWko3MjlLS1lfc1U0VlZJYUdIMFlyM1NQSWZpdmVSZFVpUTRnRGxUQWFyeFZld0NDS0NNWGIxQUl4c1V1UVIyUWt3U3FTSEctOGZMYnFSS2RQaGRaSTZfdUZQLUtSQkFta0drQWFCR29sNDFac3lhaGY1ZnFlVjRMaEtJMXppZ0lrYXlCMFJGX0VGVlNfV0pHa3YzTHFoSjJoUXo0Y2UwREtTRTNYaWEtWW5xSTZNM1hYMWtpZXJ1RDEzWXlDOUlpYnJldEdKdmhONXfSAe8BQVVfeXFMT2Z0ZTZLRWgyMjA0dWZVNjhlT0lWS0lIWVBldnBfTk9TNnBWTUhUWEc5Q2NueEtuRy1XQ2dxUmlKblZWZjZ2OUpUMEcyVlo2cHo0ZUg0MWJXYzhoT3p6YmtHeFVibGtCcEUxMDM4aHlNU3RJc1FUMHF1ZFJKVzVlQjFVUm1kWkk5c3NPeExCUHo1SEZpaG90b1dYSXlSVnd1NVBJR0J3cWhhVzVQMWk5X2pfM24tY0toRXJjMUdmeGc1NHZNLTZNcFZHQVRJZURWYklfVU9ibS1ORl8wUWsybVYteExEdEg3Y3pnTzFFQ2M?oc=5) | 2026-12-21
