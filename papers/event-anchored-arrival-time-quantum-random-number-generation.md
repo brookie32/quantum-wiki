@@ -1,0 +1,17 @@
+---
+title: "Event-Anchored Arrival-Time Quantum Random Number Generation Using Correlated Photon Pairs"
+date: "2026-12-22"
+updated: "2026-12-23"
+source: "agent"
+category: "papers"
+tags: [papers, arxiv-quant-ph]
+url: "https://arxiv.org/abs/2612.35235"
+summary: "arXiv:2612.35235v1 Announce Type: new Abstract: Quantum random number generators (QRNGs) based on photon arrival times can reach high generation rates, but most existing schemes measure each arrival a"
+last_verified: "2026-12-23"
+review_by: "2027-03-23"
+stale: false
+---
+
+arXiv:2612.35235v1 Announce Type: new Abstract: Quantum random number generators (QRNGs) based on photon arrival times can reach high generation rates, but most existing schemes measure each arrival against an external periodic time base. Here, an event-anchored arrival-time QRNG is proposed in which the temporal reference is a random photon-pair detection from a spontaneous parametric down-conversion (SPDC) source; the arrival time of a later pair, taken modulo a fixed period from this anchor, forms the random output. A statistical model of dead-time-limited pair detection and temporal conditioning intervals derived from it suppress the distortion of the relative arrival times, so that raw 10-bit words are produced without a randomness extractor. With a continuous-wave-pumped periodically poled potassium titanyl phosphate crystal, the generator delivers 3.809 Mbps over 1 h of accumulated data, and its raw output passes the NIST SP 800-22 and Dieharder test suites except for one borderline result each. Under a trusted-device model, the min-entropy is at least 9.99 bits per word at 99% confidence. At a pump power of 3.2 mW the rate is 8.281 Mbps, and a loss-corrected Monte Carlo projection gives about 15 Mbps. The coincidence-to-accidental ratio, obtained from the same time tags, allows in-line monitoring of the photon-pair source without additional hardware.
+
+**Source:** [arXiv quant-ph](https://arxiv.org/abs/2612.35235) | 2026-12-22
