@@ -1,37 +1,39 @@
 ---
 title: "Synthesis: Iacr-Eprint-Archive"
-date: "2026-12-20"
-updated: "2026-12-20"
+date: "2026-12-27"
+updated: "2026-12-27"
 source: "agent"
 category: "syntheses"
 tags: [synthesis, iacr-eprint-archive, auto-generated]
 url: ""
-summary: "Auto-generated synthesis of 1172 entries about iacr-eprint-archive"
-last_verified: "2026-12-20"
-review_by: "2026-12-20"
+summary: "Auto-generated synthesis of 1335 entries about iacr-eprint-archive"
+last_verified: "2026-12-27"
+review_by: "2026-12-27"
 stale: false
 ---
 
 # IACR ePrint Archive: Knowledge Wiki Overview
 
 ## Current State
-The IACR (International Association for Cryptologic Research) ePrint Archive serves as the primary preprint repository for cutting-edge cryptography and security research, hosting thousands of papers across theoretical and applied domains. It functions as the field's essential early-disclosure platform, enabling rapid dissemination of findings before formal peer review. Current activity reflects intense focus on privacy-preserving computation, zero-knowledge proofs, and blockchain security.
+The IACR (International Association for Cryptologic Research) ePrint Archive serves as the primary preprint repository for cryptographic research, enabling rapid dissemination of findings before formal peer review. The archive spans foundational mathematics through applied systems security, reflecting a field accelerating under pressure from post-quantum threats, privacy-preserving computation, and blockchain ecosystems. Recent submissions demonstrate increasing convergence between theoretical cryptography and real-world engineering demands.
 
 ## Key Developments
-- **Zero-Knowledge Proofs (ZKP):** Surge in ZK-friendly cryptographic primitives, hash function design, and sublinear verification systems for multiparty computation
-- **Secure Multiparty Computation (MPC):** Advances in maliciously secure protocols, oblivious primitives, and distributed shuffles for real-world deployment
-- **Privacy-Preserving ML:** Emerging work on private LLM inference (e.g., HERMES) and cryptanalytic neural network extraction attacks
-- **Blockchain & MEV Research:** Formal analysis of selfish mining economics, sandwich attacks on Solana, and incentive compatibility in proof-of-work systems
-- **Classical Cryptanalysis:** Continued refinement of lattice attacks (Coppersmith bounds), fault attacks on GPRS ciphers, and Reed-Solomon list decoding bounds
-- **Efficient Elliptic Curve Arithmetic:** Optimized scalar multiplication for widely-deployed curves including secp256k1, BN, and BLS families
+- **ZK-friendly cryptography**: New hash function designs (e.g., Reinforced Concrete) and attacks revealing vulnerabilities in ZKP-optimized primitives
+- **Secure Multi-Party Computation (MPC)**: Advances in maliciously secure protocols, shuffles, and sublinear verification reducing computational overhead
+- **Privacy-preserving ML**: Protocols like HERMES enabling private LLM inference, alongside cryptanalytic attacks on neural network extraction
+- **Blockchain & MEV research**: Formal analysis of selfish mining profitability and sandwich attack quantification on platforms like Solana
+- **Lattice-based cryptography**: Progress on Coppersmith small-root bounds and NP-completeness results for cyclotomic ideal lattices
+- **Oblivious computation**: Scalable TEE-based oblivious joins (DISCO*) addressing side-channel leakage in cloud environments
+- **Efficient elliptic curve arithmetic**: Faster complete formulas for secp256k1, BN, and BLS curves used in deployed systems
 
-## Key Players
-- **Academic institutions:** MIT, ETH Zurich, Stanford, CWI Amsterdam, and numerous European universities
-- **Industry research labs:** Ethereum Foundation, Protocol Labs, NTT Research, Google Security
-- **Cryptography consortia:** IACR itself, standardization bodies (NIST, ISO)
+## Key Players/Organizations
+- Academic institutions (MIT, ETH Zurich, Stanford, CWI, various European universities)
+- IACR as organizing body
+- Industry research labs (Ethereum Foundation, Protocol Labs, NTT Research)
+- National labs and standardization bodies (NIST-adjacent researchers)
 
 ## Outlook
-The archive is increasingly central to rapid-cycle cryptographic standardization, particularly post-quantum cryptography and ZK infrastructure for Web3. Expect growing intersections with AI/ML security, trusted hardware (TEEs), and regulatory-driven privacy engineering as applied cryptography expands into mainstream systems.
+Research trajectories point toward **post-quantum migration**, tighter integration of **formal verification** with cryptographic proofs, and **practical deployment** of MPC/ZK systems at scale. The archive will likely reflect growing focus on AI-cryptography intersections and regulatory-driven privacy engineering.
 
 ## Source Entries
 

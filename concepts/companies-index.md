@@ -14,7 +14,7 @@ stale: false
 
 # All Companies
 
-Auto-generated index of companies extracted from wiki entries. 680 companies with 2+ mentions.
+Auto-generated index of companies extracted from wiki entries. 690 companies with 2+ mentions.
 
 ## IonQ
 *Mentioned in 277 entries*
@@ -36,9 +36,10 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[celebrating-250-years-of-american-breakthroughs-that-propel-]]
 
 ## IBM
-*Mentioned in 254 entries*
+*Mentioned in 259 entries*
 
 - [[250-organizations-in-the-ibm-quantum-network-signal-a-shift-]]
+- [[448th-supply-chain-management-wing-quantum-research-sciences]]
 - [[96-qubit-structured-output-benchmark-on-ibm-hardware]]
 - [[ab-benchmark-ibm-level-3-compiler-vs-custom-on-ibm-fez]]
 - [[all-nine-award-winners-in-japans-nedo-quantum-challenge-leve]]
@@ -52,10 +53,9 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[better-together-ibm-researchers-cut-sampling-demands-63-fold]]
 - [[bluequbit-launches-150000-quantum-flywheel-compute-grant-pro]]
 - [[bluequbit-launches-quantum-flywheel-research-grant-program]]
-- [[bluequbit-selects-eight-research-teams-for-150000-quantum-fl]]
 
 ## Xanadu
-*Mentioned in 235 entries*
+*Mentioned in 241 entries*
 
 - [[10-years-in-the-making-we-recently-celebrated-a-decade-of-qu]]
 - [[4x-cumulative-cost-reduction-in-under-a-year-lower-overhead-]]
@@ -74,7 +74,7 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[can-quantum-data-centers-exist-in-space-why-do-we-believe-ph]]
 
 ## NVIDIA
-*Mentioned in 174 entries*
+*Mentioned in 177 entries*
 
 - [[a-quantum-approach-needs-90-fewer-building-blocks-than-earli]]
 - [[accelerating-auxiliary-field-quantum-monte-carlo-with-mixed-]]
@@ -93,7 +93,7 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[bluequbit-launches-150000-quantum-flywheel-compute-grant-pro]]
 
 ## Google
-*Mentioned in 141 entries*
+*Mentioned in 144 entries*
 
 - [[259955-miguel-zapata-ovando---reflectorcom]]
 - [[61-year-old-man-dies-after-zapata-highway-crash-victim-ident]]
@@ -112,7 +112,7 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[ask-a-scientist-how-can-ai-help-doctors-spend-more-time-on-c]]
 
 ## Riverlane
-*Mentioned in 127 entries*
+*Mentioned in 128 entries*
 
 - [[altera-and-riverlane-partner-on-qec-interfaces-for-agilex-fp]]
 - [[altera-and-riverlane-partner-to-bring-quantum-error-correcti]]
@@ -150,7 +150,7 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[large-scale-nmr-simulation-on-a-trapped-ion-quantum-computer]]
 
 ## Pasqal
-*Mentioned in 93 entries*
+*Mentioned in 97 entries*
 
 - [[a-first-milestone-with-true-nexus-the-successful-encoding-of]]
 - [[a-new-step-for-quantum-in-saudi-arabia-pasqal-and-humain-hav]]
@@ -164,12 +164,31 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[focus-on-your-goals-let-qoolqit-handle-the-hardware-specific]]
 - [[french-national-quantum-update-august-2026]]
 - [[happy-bastille-day-to-our-french-team-and-community-on-july-]]
+- [[happy-holidays-from-all-of-us-at-pasqal-thank-you-to-our-tea]]
 - [[last-night-stphane-rougeot-represented-pasqal-at-the-lyse-fo]]
 - [[le-franais-pasqal-entre-en-bourse-new-york-la-start-up-spcia]]
-- [[learn-more-about-the-toolkit-and-the-technical-story-httpsww]]
+
+## Infleqtion
+*Mentioned in 89 entries*
+
+- [[as-infleqtion-teams-up-with-cisco-heres-how-you-should-play-]]
+- [[cisco-csco-partners-with-infleqtion-to-develop-revolutionary]]
+- [[cisco-expands-quantum-network-research-with-hardware-develop]]
+- [[cisco-infleqtion-target-quantum-breakthrough-with-new-networ]]
+- [[could-cisco-cscos-networking-power-give-infleqtion-infq-a-ma]]
+- [[demonstration-of-30-logical-qubits-on-sqale]]
+- [[four-quantum-firms-join-abq-net-to-validate-defense-and-secu]]
+- [[how-neutral-atoms-became-a-frontrunner-in-the-quantum-race]]
+- [[how-will-infleqtions-sqale-and-nvidia-gpus-work-together-at-]]
+- [[infleqtion-achieves-30-entangled-logical-qubits-on-its-sqale]]
+- [[infleqtion-advances-fault-tolerant-quantum-computing-softwar]]
+- [[infleqtion-agrees-to-acquire-rydberg-technologies-to-expand-]]
+- [[infleqtion-and-cisco-announce-collaboration-to-advance-netwo]]
+- [[infleqtion-and-cisco-collaborate-on-quantum-networking-resea]]
+- [[infleqtion-and-cisco-link-quantum-computers-into-early-netwo]]
 
 ## PsiQuantum
-*Mentioned in 88 entries*
+*Mentioned in 89 entries*
 
 - [[a-great-friend-to-psiquantum-since-the-early-days-of-the-com]]
 - [[advancing-american-quantum-computing-psiquantum-has-received]]
@@ -186,25 +205,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[can-psiquantums-construct-unlock-faster-quantum-innovation--]]
 - [[exclusive-inside-psiquantum-the-7b-startup-backed-by-nvidia-]]
 - [[from-blueprint-to-building-psiquantum-co-founder-and-chief-s]]
-
-## Infleqtion
-*Mentioned in 87 entries*
-
-- [[as-infleqtion-teams-up-with-cisco-heres-how-you-should-play-]]
-- [[cisco-csco-partners-with-infleqtion-to-develop-revolutionary]]
-- [[cisco-expands-quantum-network-research-with-hardware-develop]]
-- [[cisco-infleqtion-target-quantum-breakthrough-with-new-networ]]
-- [[could-cisco-cscos-networking-power-give-infleqtion-infq-a-ma]]
-- [[demonstration-of-30-logical-qubits-on-sqale]]
-- [[four-quantum-firms-join-abq-net-to-validate-defense-and-secu]]
-- [[how-neutral-atoms-became-a-frontrunner-in-the-quantum-race]]
-- [[how-will-infleqtions-sqale-and-nvidia-gpus-work-together-at-]]
-- [[infleqtion-achieves-30-entangled-logical-qubits-on-its-sqale]]
-- [[infleqtion-advances-fault-tolerant-quantum-computing-softwar]]
-- [[infleqtion-and-cisco-announce-collaboration-to-advance-netwo]]
-- [[infleqtion-and-cisco-collaborate-on-quantum-networking-resea]]
-- [[infleqtion-and-cisco-link-quantum-computers-into-early-netwo]]
-- [[infleqtion-and-cisco-partner-on-quantum-networking-research-]]
 
 ## Multiverse Computing
 *Mentioned in 67 entries*
@@ -263,6 +263,25 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[zapata-quantum-adds-peter-shor-and-3-scientists-to-advisory-]]
 - [[zapata-quantum-adds-peter-shor-and-three-scientists-to-advis]]
 
+## NIST
+*Mentioned in 55 entries*
+
+- [[a-qrom-security-proof-of-a-variant-of-sqisign]]
+- [[adams-bridge-is-falling-down-a-new-chosen-ciphertext-side-ch]]
+- [[airlock-maliciously-secure-two-party-decapsulation-for-unmod]]
+- [[algorithmic-optimization-of-the-gaussian-sampler-in-the-fn-d]]
+- [[breaking-low-depth-linear-layer-and-isoiec-s-box-circuit-rec]]
+- [[confidencial-launches-pqc-accelerator-package-and-practical-]]
+- [[cryptoctbench-can-llms-write-correct-constant-time-cryptogra]]
+- [[dovetail-efficient-aggregation-of-ml-dsa-signatures]]
+- [[enhancing-sat-solving-to-find-near-collisions-in-6-round-sha]]
+- [[epb-secures-42-million-nist-grant-to-expand-quantum-computin]]
+- [[exact-post-quantum-security-analysis-of-ascon-authenticated-]]
+- [[excellent-to-see-the-white-house-continue-to-support-the-adv]]
+- [[falcon-punch-a-practical-electromagnetic-fault-attack-on-fal]]
+- [[falcons-efficient-cousin-optimal-trapdoor-quality-with-linea]]
+- [[fau-receives-200000-nist-award-for-quantum-cybersecurity-wor]]
+
 ## Cisco
 *Mentioned in 49 entries*
 
@@ -281,25 +300,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[cisco-csco-unveils-quantum-networking-push-with-new-distribu]]
 - [[cisco-develops-software-control-layer-for-larger-quantum-net]]
 - [[cisco-expands-ai-driven-network-management-and-offers-new-pa]]
-
-## NIST
-*Mentioned in 48 entries*
-
-- [[adams-bridge-is-falling-down-a-new-chosen-ciphertext-side-ch]]
-- [[algorithmic-optimization-of-the-gaussian-sampler-in-the-fn-d]]
-- [[breaking-low-depth-linear-layer-and-isoiec-s-box-circuit-rec]]
-- [[confidencial-launches-pqc-accelerator-package-and-practical-]]
-- [[enhancing-sat-solving-to-find-near-collisions-in-6-round-sha]]
-- [[epb-secures-42-million-nist-grant-to-expand-quantum-computin]]
-- [[exact-post-quantum-security-analysis-of-ascon-authenticated-]]
-- [[excellent-to-see-the-white-house-continue-to-support-the-adv]]
-- [[falcon-punch-a-practical-electromagnetic-fault-attack-on-fal]]
-- [[falcons-efficient-cousin-optimal-trapdoor-quality-with-linea]]
-- [[fau-receives-200000-nist-award-for-quantum-cybersecurity-wor]]
-- [[faulting-the-proof-key-recovery-attacks-on-mqom-sdith-and-fa]]
-- [[flipping-crystals-generic-key-recovery-via-rowhammer-in-kybe]]
-- [[florida-atlantic-university-receives-nist-grant-to-build-sou]]
-- [[florida-state-university-launches-21-million-multi-node-quan]]
 
 ## DARPA
 *Mentioned in 46 entries*
@@ -472,6 +472,44 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[classiq-generalizes-integration-amplitude-loading-as-a-reusa]]
 - [[classiq-has-unveiled-a-fault-tolerance-engine---quantumzeitg]]
 
+## Anthropic
+*Mentioned in 30 entries*
+
+- [[an-ai-agent-now-tunes-our-lasers-claude-working-with-anthrop]]
+- [[an-ai-model-found-quantum-circuits-that-beat-the-best-known-]]
+- [[anthropic-finds-theoretical-quantum-attack-on-math-behind-us]]
+- [[anthropic-publishes-ai-discovered-quasi-polynomial-quantum-a]]
+- [[anthropic-secures-34-billion-deal-for-data-center-power-supp]]
+- [[anthropics-222-cryptography-research-results]]
+- [[anthropics-claude-designs-leaner-quantum-circuits-reducing-r]]
+- [[anthropics-offer-to-fund-biology-research]]
+- [[anthropics-opus-5-is-better-at-resisting-prompt-injection]]
+- [[are-ais-still-struggling-with-captchas]]
+- [[at-ieee-quantum-week-sept-1318-toronto-our-focus-is-software]]
+- [[at-quantumweek-today-queras-misha-and-luke-mcevoy-share-resu]]
+- [[bloatware-in-aftermarket-auto-parts]]
+- [[designing-more-efficient-quantum-circuits-with-claude]]
+- [[eigenorbit-reruns-quantum-resource-estimates-for-rsa-2048-an]]
+
+## U.S. Department of Energy
+*Mentioned in 30 entries*
+
+- [[are-we-getting-fault-tolerant-quantum-computing-in-2028-or-2]]
+- [[berkeley-lab-led-project-secures-funding-to-develop-a-transp]]
+- [[bluequbit-and-partners-awarded-15m-in-doe-genesis-mission-gr]]
+- [[bluequbit-and-partners-receive-15-million-in-doe-grants-for-]]
+- [[doe-announces-science-applications-for-quantum-computing]]
+- [[doe-announces-science-applications-for-quantum-computing---t]]
+- [[doe-arpa-e-launches-37-million-qc3-program-across-ten-quantu]]
+- [[doe-just-committed-to-fault-tolerant-quantum-by-2028-researc]]
+- [[doe-launches-215-million-quantum-genesis-q-competition]]
+- [[doe-launches-215m-quantum-genesis-q-competition-and-45m-vv-l]]
+- [[doe-launches-215m-quantum-genesis-q-competition-to-build-fau]]
+- [[doe-launches-competition-to-accelerate-development-of-worlds]]
+- [[doe-opens-215m-quantum-genesis-competition-for-fault-toleran]]
+- [[doe-prepares-for-quantum-computers-with-10000-100000-logical]]
+- [[doe-puts-up-215-million-competition-to-build-fault-tolerant-]]
+
 ## Rigetti Computing
 *Mentioned in 30 entries*
 
@@ -491,27 +529,8 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[rigetti-computing-reports-q2-2026-financial-results-revenue-]]
 - [[rigetti-computing-reports-second-quarter-2026-financial-resu]]
 
-## U.S. Department of Energy
-*Mentioned in 29 entries*
-
-- [[are-we-getting-fault-tolerant-quantum-computing-in-2028-or-2]]
-- [[berkeley-lab-led-project-secures-funding-to-develop-a-transp]]
-- [[bluequbit-and-partners-awarded-15m-in-doe-genesis-mission-gr]]
-- [[bluequbit-and-partners-receive-15-million-in-doe-grants-for-]]
-- [[doe-announces-science-applications-for-quantum-computing]]
-- [[doe-announces-science-applications-for-quantum-computing---t]]
-- [[doe-arpa-e-launches-37-million-qc3-program-across-ten-quantu]]
-- [[doe-just-committed-to-fault-tolerant-quantum-by-2028-researc]]
-- [[doe-launches-215-million-quantum-genesis-q-competition]]
-- [[doe-launches-215m-quantum-genesis-q-competition-and-45m-vv-l]]
-- [[doe-launches-215m-quantum-genesis-q-competition-to-build-fau]]
-- [[doe-launches-competition-to-accelerate-development-of-worlds]]
-- [[doe-opens-215m-quantum-genesis-competition-for-fault-toleran]]
-- [[doe-prepares-for-quantum-computers-with-10000-100000-logical]]
-- [[doe-puts-up-215-million-competition-to-build-fault-tolerant-]]
-
 ## MIT
-*Mentioned in 28 entries*
+*Mentioned in 29 entries*
 
 - [[a-first-for-both-google-quantum-ai-and-mit-a-commercial-agre]]
 - [[ai-helped-produce-two-proofs-for-the-same-cryptography-probl]]
@@ -528,25 +547,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[method-cuts-quantum-error-rate-more-than-100-fold-in-simulat]]
 - [[mit-and-google-quantum-ai-have-announced-that-mits-quantum-s]]
 - [[mit-and-northeastern-improve-quantum-error-correction-with-s]]
-
-## Anthropic
-*Mentioned in 27 entries*
-
-- [[an-ai-agent-now-tunes-our-lasers-claude-working-with-anthrop]]
-- [[an-ai-model-found-quantum-circuits-that-beat-the-best-known-]]
-- [[anthropic-finds-theoretical-quantum-attack-on-math-behind-us]]
-- [[anthropic-publishes-ai-discovered-quasi-polynomial-quantum-a]]
-- [[anthropic-secures-34-billion-deal-for-data-center-power-supp]]
-- [[anthropics-claude-designs-leaner-quantum-circuits-reducing-r]]
-- [[anthropics-opus-5-is-better-at-resisting-prompt-injection]]
-- [[are-ais-still-struggling-with-captchas]]
-- [[at-ieee-quantum-week-sept-1318-toronto-our-focus-is-software]]
-- [[at-quantumweek-today-queras-misha-and-luke-mcevoy-share-resu]]
-- [[bloatware-in-aftermarket-auto-parts]]
-- [[designing-more-efficient-quantum-circuits-with-claude]]
-- [[eigenorbit-reruns-quantum-resource-estimates-for-rsa-2048-an]]
-- [[guest-post-could-anthropics-lattice-research-be-the-start-of]]
-- [[harvard-anthropic-and-quera-use-llms-to-discover-quantum-cir]]
 
 ## Diraq
 *Mentioned in 27 entries*
@@ -566,6 +566,25 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[diraq-expands-us-footprint-with-new-mexico-quantum-rd-labora]]
 - [[diraq-finalizes-38-million-chips-rd-award-with-us-department]]
 - [[diraq-installs-silicon-spin-quantum-computer-in-equinix-comm]]
+
+## Google Quantum AI
+*Mentioned in 26 entries*
+
+- [[3d-explainer-of-magic-state-cultivation-on-willow-made-for-n]]
+- [[a-first-for-both-google-quantum-ai-and-mit-a-commercial-agre]]
+- [[author-correction-quantum-error-correction-below-the-surface]]
+- [[bringing-a-google-quantum-computer-to-mits-campus]]
+- [[could-we-get-more-from-a-quantum-computer-by-asking-it-to-do]]
+- [[google-deepmind-and-google-quantum-ai-use-lean-4-to-discover]]
+- [[google-launches-150000-ai-competition-to-reduce-quantum-comp]]
+- [[google-quantum-ai-and-googleorg-select-seven-projects-and-ad]]
+- [[google-quantum-ai-and-kth-estimate-parallelized-quantum-flee]]
+- [[google-quantum-ai-and-mit-announce-first-commercial-on-premi]]
+- [[google-quantum-ai-deepmind-demonstrate-modular-hyperbolic-co]]
+- [[google-quantum-ai-demonstrates-magic-state-cultivation-on-wi]]
+- [[google-quantum-ai-demonstrates-measurement-contextuality-acr]]
+- [[google-quantum-ai-introduces-virtual-error-cancellation-for-]]
+- [[google-quantum-ai-launches-150k-kaggle-competition-to-compre]]
 
 ## Oak Ridge National Laboratory
 *Mentioned in 26 entries*
@@ -643,24 +662,43 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[sealsq-presents-research-on-side-channel-attacks-against-ml-]]
 - [[sealsq-provides-update-regarding-its-loi-to-acquire-quintess]]
 
-## Google Quantum AI
+## RIKEN
+*Mentioned in 24 entries*
+
+- [[bluequbit-supports-qedma-ibm-and-riken-study-on-error-mitiga]]
+- [[cleveland-clinic-riken-and-ibm-cross-12000-atom-barrier-in-h]]
+- [[ibm-cleveland-clinic-and-riken-simulate-massive-12635-atom-p]]
+- [[ibm-riken-and-nvidia-achieve-79x-accuracy-gain-in-quantum-cl]]
+- [[is-quantum-magic-becoming-a-promising-idea-in-particle-physi]]
+- [[one-way-phonon-synchronization-could-survive-noise-and-defec]]
+- [[q-ctrl-highlights-quantum-error-management-research-in-colla]]
+- [[qedma-ibm-riken-and-bluequbit-resolve-prethermal-floquet-dyn]]
+- [[quantinuum-and-riken-execute-end-to-end-hybrid-quantum-hpc-c]]
+- [[quantinuum-and-riken-expand-partnership-to-accelerate-the-co]]
+- [[quantinuum-and-riken-expand-quantum-computing-partnership-in]]
+- [[quantinuum-riken-and-softbank-partner-to-advance-quantum-ai-]]
+- [[quantum-dark-modes-no-longer-block-phonon-control-opening-ne]]
+- [[researchers-connect-more-than-100-atoms-to-a-single-optical-]]
+- [[riken-activates-roquo-supercomputer-integrating-quantinuums-]]
+
+## Microsoft
 *Mentioned in 23 entries*
 
-- [[3d-explainer-of-magic-state-cultivation-on-willow-made-for-n]]
-- [[a-first-for-both-google-quantum-ai-and-mit-a-commercial-agre]]
-- [[author-correction-quantum-error-correction-below-the-surface]]
-- [[bringing-a-google-quantum-computer-to-mits-campus]]
-- [[could-we-get-more-from-a-quantum-computer-by-asking-it-to-do]]
-- [[google-deepmind-and-google-quantum-ai-use-lean-4-to-discover]]
-- [[google-launches-150000-ai-competition-to-reduce-quantum-comp]]
-- [[google-quantum-ai-and-kth-estimate-parallelized-quantum-flee]]
-- [[google-quantum-ai-and-mit-announce-first-commercial-on-premi]]
-- [[google-quantum-ai-deepmind-demonstrate-modular-hyperbolic-co]]
-- [[google-quantum-ai-demonstrates-magic-state-cultivation-on-wi]]
-- [[google-quantum-ai-demonstrates-measurement-contextuality-acr]]
-- [[google-quantum-ai-introduces-virtual-error-cancellation-for-]]
-- [[google-quantum-ai-launches-150k-kaggle-competition-to-compre]]
-- [[google-wants-to-use-quantum-computing-and-ai-to-understand-h]]
+- [[any-experience-with-microsoft-azure-or-quantinuum-nexus]]
+- [[big-critique-of-microsofts-majorana-approach]]
+- [[demval-detects-six-flaws-in-nvidia-riverlane-and-microsoft-e]]
+- [[helion-energy-is-building-a-fusion-power-plant-can-its-techn]]
+- [[is-quantum-potential-undervalued-by-investors-when-it-comes-]]
+- [[its-time-to-stop-sleeping-on-quantum-computing-48-experts-on]]
+- [[long-lived-vulnerability-in-microsoft-secure-boot]]
+- [[majorana-qubits-explained-the-quantum-kid-goes-inside-micros]]
+- [[microsoft-accelerates-post-quantum-cryptography-transition-t]]
+- [[microsoft-builds-israeli-team-to-help-companies-prepare-for-]]
+- [[microsoft-gives-darpa-access-to-majorana-system-opens-maryla]]
+- [[microsoft-is-introducing-the-majorana-2-chip]]
+- [[microsoft-selected-as-quantum-software-provider-for-new-mexi]]
+- [[microsoft-upgrades-controversial-quantum-chip-researchers-ar]]
+- [[microsofts-patching]]
 
 ## Atom Computing
 *Mentioned in 23 entries*
@@ -681,44 +719,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[atom-computing-raises-355m-at-59bn-valuation-for-fault-toler]]
 - [[atom-computing-raises-355m-to-bring-capable-fault-tolerant-q]]
 
-## RIKEN
-*Mentioned in 22 entries*
-
-- [[bluequbit-supports-qedma-ibm-and-riken-study-on-error-mitiga]]
-- [[cleveland-clinic-riken-and-ibm-cross-12000-atom-barrier-in-h]]
-- [[ibm-cleveland-clinic-and-riken-simulate-massive-12635-atom-p]]
-- [[ibm-riken-and-nvidia-achieve-79x-accuracy-gain-in-quantum-cl]]
-- [[is-quantum-magic-becoming-a-promising-idea-in-particle-physi]]
-- [[one-way-phonon-synchronization-could-survive-noise-and-defec]]
-- [[q-ctrl-highlights-quantum-error-management-research-in-colla]]
-- [[qedma-ibm-riken-and-bluequbit-resolve-prethermal-floquet-dyn]]
-- [[quantinuum-and-riken-execute-end-to-end-hybrid-quantum-hpc-c]]
-- [[quantinuum-and-riken-expand-partnership-to-accelerate-the-co]]
-- [[quantinuum-and-riken-expand-quantum-computing-partnership-in]]
-- [[quantinuum-riken-and-softbank-partner-to-advance-quantum-ai-]]
-- [[quantum-dark-modes-no-longer-block-phonon-control-opening-ne]]
-- [[riken-activates-roquo-supercomputer-integrating-quantinuums-]]
-- [[riken-adopts-qunasys-quri-sdk-for-quantum-hpc-hybrid-computi]]
-
-## Microsoft
-*Mentioned in 22 entries*
-
-- [[any-experience-with-microsoft-azure-or-quantinuum-nexus]]
-- [[big-critique-of-microsofts-majorana-approach]]
-- [[demval-detects-six-flaws-in-nvidia-riverlane-and-microsoft-e]]
-- [[helion-energy-is-building-a-fusion-power-plant-can-its-techn]]
-- [[is-quantum-potential-undervalued-by-investors-when-it-comes-]]
-- [[its-time-to-stop-sleeping-on-quantum-computing-48-experts-on]]
-- [[long-lived-vulnerability-in-microsoft-secure-boot]]
-- [[majorana-qubits-explained-the-quantum-kid-goes-inside-micros]]
-- [[microsoft-accelerates-post-quantum-cryptography-transition-t]]
-- [[microsoft-builds-israeli-team-to-help-companies-prepare-for-]]
-- [[microsoft-gives-darpa-access-to-majorana-system-opens-maryla]]
-- [[microsoft-is-introducing-the-majorana-2-chip]]
-- [[microsoft-selected-as-quantum-software-provider-for-new-mexi]]
-- [[microsoft-upgrades-controversial-quantum-chip-researchers-ar]]
-- [[microsofts-patching]]
-
 ## QuEra Computing
 *Mentioned in 22 entries*
 
@@ -737,6 +737,25 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[quera-computing-joins-wellcome-leaps-40-million-quantum-for-]]
 - [[quera-computing-zapata-partner-to-prove-business-value-of-qu]]
 - [[quera-harvard-and-anthropic-use-ai-to-reduce-quantum-circuit]]
+
+## IQM
+*Mentioned in 21 entries*
+
+- [[bechtle-expands-dlr-quantum-computing-resources-with-iqm-tec]]
+- [[espoo-based-iqm-raises-825-million-to-accelerate-its-path-to]]
+- [[german-aerospace-center-dlr-researchers-demonstrate-low-cost]]
+- [[investors-wanted-multiple-times-as-many-shares-as-iqm-put-up]]
+- [[iqm-and-amd-demonstrate-hybrid-quantum-selected-configuratio]]
+- [[iqm-and-zurich-instruments-launch-real-time-quantum-error-co]]
+- [[iqm-plans-logical-qubit-system-for-finlands-lumi-ai-factory-]]
+- [[iqm-qmatter-ucl-lrz-and-nvidia-run-52-qubit-iterative-qsci-i]]
+- [[iqm-raises-825m-on-nasdaq-helsinki-as-ilmarinen-takes-55m-to]]
+- [[iqm-researchers-benchmark-projected-quantum-kernels-across-4]]
+- [[iqm-researchers-prove-how-the-gross-codes-protection-grows-w]]
+- [[iqm-selected-to-lead-gbp-14-million-quantum-computing-consor]]
+- [[iqm-tests-quantum-machine-learning-on-its-emerald-and-garnet]]
+- [[iqms-radiance-superconducting-transmon-quantum-system]]
+- [[jlich-supercomputing-centre-benchmark-evaluates-quantum-erro]]
 
 ## OpenAI
 *Mentioned in 18 entries*
@@ -757,24 +776,24 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[openai-computing-claim-faces-review-raising-questions-about-]]
 - [[openai-says-next-generation-model-solved-10-major-open-probl]]
 
-## IQM
+## Quobly
 *Mentioned in 18 entries*
 
-- [[bechtle-expands-dlr-quantum-computing-resources-with-iqm-tec]]
-- [[espoo-based-iqm-raises-825-million-to-accelerate-its-path-to]]
-- [[german-aerospace-center-dlr-researchers-demonstrate-low-cost]]
-- [[investors-wanted-multiple-times-as-many-shares-as-iqm-put-up]]
-- [[iqm-and-amd-demonstrate-hybrid-quantum-selected-configuratio]]
-- [[iqm-and-zurich-instruments-launch-real-time-quantum-error-co]]
-- [[iqm-plans-logical-qubit-system-for-finlands-lumi-ai-factory-]]
-- [[iqm-raises-825m-on-nasdaq-helsinki-as-ilmarinen-takes-55m-to]]
-- [[iqm-researchers-benchmark-projected-quantum-kernels-across-4]]
-- [[iqm-selected-to-lead-gbp-14-million-quantum-computing-consor]]
-- [[iqm-tests-quantum-machine-learning-on-its-emerald-and-garnet]]
-- [[iqms-radiance-superconducting-transmon-quantum-system]]
-- [[jlich-supercomputing-centre-benchmark-evaluates-quantum-erro]]
-- [[lagrange-operating-italys-first-publicly-accessible-quantum-]]
-- [[open-quantum-launches-native-qrisp-integration-for-high-leve]]
+- [[alice-bob-quandela-and-quobly-advance-to-phase-2-of-frances-]]
+- [[cea-leti-and-quobly-strengthen-their-collaboration-to-accele]]
+- [[quobly-and-absolut-system-execute-industrial-cryogenic-roadm]]
+- [[quobly-and-absolut-system-partner-on-cryogenic-infrastructur]]
+- [[quobly-and-cea-leti-strengthen-collaboration-via-fames-pilot]]
+- [[quobly-and-orange-quantum-systems-partner-on-silicon-spin-qu]]
+- [[quobly-and-sipearl-form-partnership-to-integrate-european-ar]]
+- [[quobly-and-sipearl-partner-to-explore-european-cpu-qpu-integ]]
+- [[quobly-and-stmicroelectronics-detail-28nm-fd-soi-cmos-archit]]
+- [[quobly-and-tno-partner-on-silicon-spin-qubit-development]]
+- [[quobly-brings-alloy-forge-to-qbraid-for-silicon-quantum-deve]]
+- [[quobly-demonstrates-key-quantum-operations-on-300-mm-silicon]]
+- [[quobly-demonstrates-single-chip-readout-and-gates-on-300mm-i]]
+- [[quobly-details-a-full-cmos-platform-for-silicon-quantum-proc]]
+- [[quobly-expands-series-a-financing-to-140-million-152-million]]
 
 ## Caltech
 *Mentioned in 17 entries*
@@ -813,25 +832,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[nsf-selects-three-quantum-sensing-and-single-photon-imaging-]]
 - [[princeton-to-lead-279m-nsf-institute-for-quantum-processor-m]]
 - [[ucla-led-consortium-secures-4-million-nsf-grant-for-60-logic]]
-
-## Quobly
-*Mentioned in 17 entries*
-
-- [[alice-bob-quandela-and-quobly-advance-to-phase-2-of-frances-]]
-- [[cea-leti-and-quobly-strengthen-their-collaboration-to-accele]]
-- [[quobly-and-absolut-system-execute-industrial-cryogenic-roadm]]
-- [[quobly-and-absolut-system-partner-on-cryogenic-infrastructur]]
-- [[quobly-and-cea-leti-strengthen-collaboration-via-fames-pilot]]
-- [[quobly-and-orange-quantum-systems-partner-on-silicon-spin-qu]]
-- [[quobly-and-sipearl-form-partnership-to-integrate-european-ar]]
-- [[quobly-and-sipearl-partner-to-explore-european-cpu-qpu-integ]]
-- [[quobly-and-tno-partner-on-silicon-spin-qubit-development]]
-- [[quobly-brings-alloy-forge-to-qbraid-for-silicon-quantum-deve]]
-- [[quobly-demonstrates-key-quantum-operations-on-300-mm-silicon]]
-- [[quobly-demonstrates-single-chip-readout-and-gates-on-300mm-i]]
-- [[quobly-details-a-full-cmos-platform-for-silicon-quantum-proc]]
-- [[quobly-expands-series-a-financing-to-140-million-152-million]]
-- [[quobly-raises-additional-25-million-expands-series-a-to-140-]]
 
 ## SkyWater Technology
 *Mentioned in 16 entries*
@@ -1047,6 +1047,22 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[oratomic-reaches-775m-in-total-funding-to-build-utility-scal]]
 - [[oratomic-says-it-secures-775-million-to-build-fault-tolerant]]
 
+## Quantum Zeitgeist
+*Mentioned in 12 entries*
+
+- [[algorithms-fail-beyond-linear-objectives-gradients-vanish-ra]]
+- [[gain-predicts-hardware-error-with-86-reliability---quantum-z]]
+- [[large-public-keys-slow-post-quantum-network-tls-handshakes-s]]
+- [[new-testing-method-finds-six-defects-in-quantum-error-correc]]
+- [[optimized-qubit-assignment-improves-quantum-network-reach---]]
+- [[patch-optimizes-quantum-codes-for-gains-up-to-90-times-with-]]
+- [[qoreo-language-guarantees-deadlock-free-quantum-network-prog]]
+- [[quantum-machine-learning-could-assess-prediction-reliability]]
+- [[researchers-bound-quantum-error-rates-using-relative-entropy]]
+- [[researchers-cut-logical-errors-by-3700x-with-neural-networks]]
+- [[single-factorization-speeds-quantum-network-steady-state-tra]]
+- [[small-neural-network-takes-on-over-90-of-quantum-error-decod]]
+
 ## Google Research
 *Mentioned in 12 entries*
 
@@ -1214,19 +1230,20 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[quera-computing-and-hpe-partner-to-integrate-fault-tolerant-]]
 - [[rigetti-hpe-and-pittsburgh-supercomputing-center-partner-to-]]
 
-## Quantum Zeitgeist
-*Mentioned in 10 entries*
+## GlobalFoundries
+*Mentioned in 11 entries*
 
-- [[algorithms-fail-beyond-linear-objectives-gradients-vanish-ra]]
-- [[gain-predicts-hardware-error-with-86-reliability---quantum-z]]
-- [[large-public-keys-slow-post-quantum-network-tls-handshakes-s]]
-- [[new-testing-method-finds-six-defects-in-quantum-error-correc]]
-- [[optimized-qubit-assignment-improves-quantum-network-reach---]]
-- [[patch-optimizes-quantum-codes-for-gains-up-to-90-times-with-]]
-- [[qoreo-language-guarantees-deadlock-free-quantum-network-prog]]
-- [[quantum-machine-learning-could-assess-prediction-reliability]]
-- [[researchers-bound-quantum-error-rates-using-relative-entropy]]
-- [[researchers-cut-logical-errors-by-3700x-with-neural-networks]]
+- [[bringing-together-the-state-of-the-art-in-quantum-computing-]]
+- [[globalfoundries-finalizes-375-million-chips-act-award-for-on]]
+- [[globalfoundries-finalizes-375m-chips-award-for-quantum-techn]]
+- [[learn-more-about-psiquantums-expanding-partnership-with-glob]]
+- [[podcast-with-nicholas-sergeant-vice-president-general-manage]]
+- [[psiquantum-and-globalfoundries-expand-silicon-photonics-part]]
+- [[psiquantum-and-globalfoundries-extend-silicon-photonics-part]]
+- [[to-transition-quantum-technology-from-the-research-environme]]
+- [[xanadu-and-globalfoundries-partner-on-photonic-quantum-manuf]]
+- [[xanadu-has-entered-into-a-multi-year-strategic-partnership-w]]
+- [[xanadu-partners-with-globalfoundries-to-scale-photonic-quant]]
 
 ## Apple
 *Mentioned in 10 entries*
@@ -1326,20 +1343,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[universal-quantum-unveils-the-iqpu-foundry-fabricated-trappe]]
 - [[university-of-sussex-and-universal-quantum-demonstrate-laser]]
 
-## GlobalFoundries
-*Mentioned in 10 entries*
-
-- [[bringing-together-the-state-of-the-art-in-quantum-computing-]]
-- [[globalfoundries-finalizes-375-million-chips-act-award-for-on]]
-- [[globalfoundries-finalizes-375m-chips-award-for-quantum-techn]]
-- [[learn-more-about-psiquantums-expanding-partnership-with-glob]]
-- [[psiquantum-and-globalfoundries-expand-silicon-photonics-part]]
-- [[psiquantum-and-globalfoundries-extend-silicon-photonics-part]]
-- [[to-transition-quantum-technology-from-the-research-environme]]
-- [[xanadu-and-globalfoundries-partner-on-photonic-quantum-manuf]]
-- [[xanadu-has-entered-into-a-multi-year-strategic-partnership-w]]
-- [[xanadu-partners-with-globalfoundries-to-scale-photonic-quant]]
-
 ## Phasecraft
 *Mentioned in 10 entries*
 
@@ -1353,6 +1356,19 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[planqc-uk-leads-nearly-14-million-179m-usd-proqure-consortiu]]
 - [[uk-nqcc-partners-with-phasecraft-to-expand-access-to-quantum]]
 - [[uk-quantum-computing-oqc-riverlane-phasecraft-team-up---tech]]
+
+## Quantum Art
+*Mentioned in 9 entries*
+
+- [[quantum-art-and-megazonecloud-partner-to-bring-trapped-ion-q]]
+- [[quantum-art-appoints-mark-solomon-and-tal-inbar-to-business-]]
+- [[quantum-art-develops-compiler-to-reduce-clifford-operations-]]
+- [[quantum-art-extends-series-a-to-140m-to-scale-trapped-ion-ar]]
+- [[quantum-art-pairs-reconfigurable-multiqubit-gates-with-new-c]]
+- [[quantum-art-research-outlines-more-efficient-quantum-approac]]
+- [[quantum-art-unveils-clifford-compiler-compressing-arbitrary-]]
+- [[quantum-art-unveils-geometric-quantum-algorithm-for-wave-pro]]
+- [[whos-news-strategic-appointments-at-ionq-and-quantum-art]]
 
 ## ETH Zurich
 *Mentioned in 9 entries*
@@ -1481,18 +1497,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[nvidia-ibm-fermilab-join-hands-to-advance-quantum-computing-]]
 - [[quantum-algorithm-development-took-five-months-fermilab-did-]]
 
-## Quantum Art
-*Mentioned in 8 entries*
-
-- [[quantum-art-appoints-mark-solomon-and-tal-inbar-to-business-]]
-- [[quantum-art-develops-compiler-to-reduce-clifford-operations-]]
-- [[quantum-art-extends-series-a-to-140m-to-scale-trapped-ion-ar]]
-- [[quantum-art-pairs-reconfigurable-multiqubit-gates-with-new-c]]
-- [[quantum-art-research-outlines-more-efficient-quantum-approac]]
-- [[quantum-art-unveils-clifford-compiler-compressing-arbitrary-]]
-- [[quantum-art-unveils-geometric-quantum-algorithm-for-wave-pro]]
-- [[whos-news-strategic-appointments-at-ionq-and-quantum-art]]
-
 ## NASA
 *Mentioned in 8 entries*
 
@@ -1504,6 +1508,18 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[nasa-awards-infleqtion-20-million-as-worlds-first-quantum-gr]]
 - [[nasa-awards-infleqtion-20m-contract-for-quantum-gravity-sens]]
 - [[new-instrument-used-antarctic-ice-sheet-to-probe-extreme-uni]]
+
+## HRL Laboratories
+*Mentioned in 8 entries*
+
+- [[comments-on-ibms-acquisition-of-the-hrl-laboratories]]
+- [[hrl-laboratories-demonstrates-self-running-silicon-qpu-in-na]]
+- [[ibm-company-hrl-laboratories-tests-three-error-correction-co]]
+- [[ibm-completes-acquisition-of-hrl-laboratories]]
+- [[ibm-completes-acquisition-of-hrl-laboratories-to-expand-mult]]
+- [[ibm-to-acquire-hrl-laboratories-to-expand-quantum-computing-]]
+- [[ibm-to-acquire-hrl-laboratories-to-expand-quantum-roadmap-wi]]
+- [[ibm-to-acquire-hrl-laboratories-to-power-the-future-of-quant]]
 
 ## BTQ Technologies
 *Mentioned in 8 entries*
@@ -1800,17 +1816,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[rice-researchers-improve-trapped-ion-quantum-simulation-with]]
 - [[rice-university-joins-doe-quantum-science-center-to-advance-]]
 
-## HRL Laboratories
-*Mentioned in 7 entries*
-
-- [[comments-on-ibms-acquisition-of-the-hrl-laboratories]]
-- [[hrl-laboratories-demonstrates-self-running-silicon-qpu-in-na]]
-- [[ibm-completes-acquisition-of-hrl-laboratories]]
-- [[ibm-completes-acquisition-of-hrl-laboratories-to-expand-mult]]
-- [[ibm-to-acquire-hrl-laboratories-to-expand-quantum-computing-]]
-- [[ibm-to-acquire-hrl-laboratories-to-expand-quantum-roadmap-wi]]
-- [[ibm-to-acquire-hrl-laboratories-to-power-the-future-of-quant]]
-
 ## CERN
 *Mentioned in 7 entries*
 
@@ -1998,6 +2003,17 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[university-of-innsbruck-parityqc-and-quera-turn-rydberg-arra]]
 - [[university-of-innsbruck-wins-3-million-32-million-usd-erc-gr]]
 
+## VTT
+*Mentioned in 7 entries*
+
+- [[finlands-sqlab-receives-9-million-96-million-usd-to-develop-]]
+- [[semiqon-licenses-exclusive-rights-from-vtt-to-commercialize-]]
+- [[semiqon-secures-exclusive-rights-to-vtts-chip-scale-cooling-]]
+- [[vtt-appoints-jani-kivioja-to-lead-quantum-technologies-resea]]
+- [[vtt-is-building-a-500-million-chip-and-quantum-hub-in-finlan]]
+- [[vtt-launches-500-million-5414-million-usd-kvanttinova-chip-a]]
+- [[whos-news-strategic-appointments-at-pqshield-vtt-quantware-a]]
+
 ## OQC
 *Mentioned in 7 entries*
 
@@ -2018,6 +2034,16 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[photonic-chip-generates-milliwatt-level-uv-light-100-times-b]]
 - [[quantum-systems-never-quite-forget-where-they-came-from]]
 - [[quera-harvard-and-anthropic-use-ai-to-reduce-quantum-circuit]]
+
+## Nature
+*Mentioned in 6 entries*
+
+- [[for-those-looking-to-dive-deeper-into-the-research-sacha-hig]]
+- [[i-found-fabricated-results-in-a-1k-citation-nature-quantum-m]]
+- [[learning-parallel-decoding-for-real-time-quantum-error-corre]]
+- [[nepali-researchers-prepare-quantum-network-blueprint-for-kat]]
+- [[our-work-on-agentic-workflows-for-quantum-computing-just-got]]
+- [[whats-going-on-with-ai-and-internet-encryption]]
 
 ## University of Oxford
 *Mentioned in 6 entries*
@@ -2099,6 +2125,16 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[quera-joins-a-12-million-doe-project-to-design-quantum-error]]
 - [[rice-joins-department-of-energys-quantum-science-center-to-a]]
 
+## D-Wave Quantum
+*Mentioned in 6 entries*
+
+- [[d-wave-announces-seven-investor-and-industry-events-for-q1-2]]
+- [[d-wave-quantum-to-report-second-quarter-2026-financial-resul]]
+- [[d-wave-reports-bookings-surge-as-quarterly-revenue-holds-ste]]
+- [[d-wave-revenue-rises-21-as-customer-deployments-expand-and-c]]
+- [[tqi-linking-test-v15-delete-me]]
+- [[whos-news-strategic-appointments-at-d-wave-quantum-oxford-qu]]
+
 ## Horizon Quantum Holdings Ltd.
 *Mentioned in 6 entries*
 
@@ -2118,6 +2154,16 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[nsf-selects-three-quantum-sensing-and-single-photon-imaging-]]
 - [[quantumct-enters-15-million-purchase-agreement-for-d-wave-du]]
 - [[yale-wins-375m-nsf-grant-for-practical-quantum-error-correct]]
+
+## Northeastern University
+*Mentioned in 6 entries*
+
+- [[connected-cars-are-a-surveillance-platform]]
+- [[method-cuts-quantum-error-rate-more-than-100-fold-in-simulat]]
+- [[mit-and-northeastern-improve-quantum-error-correction-with-s]]
+- [[mit-and-northeastern-researchers-speed-up-quantum-error-corr]]
+- [[qtrex-advances-compact-microwave-optical-transducers-followi]]
+- [[qtrex-and-northeastern-university-launch-quantum-interconnec]]
 
 ## Florida Atlantic University
 *Mentioned in 6 entries*
@@ -2208,6 +2254,16 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[european-quantum-community-reacts-to-new-quantum-strategy]]
 - [[nowhere-man-device-binding-for-post-quantum-anonymous-creden]]
 - [[qutech-coordinates-475-million-52-million-usd-european-quant]]
+
+## FPT Corporation
+*Mentioned in 6 entries*
+
+- [[fpt-and-niels-bohr-institute-sign-quantum-research-partnersh]]
+- [[fpt-corporation-and-niels-bohr-institute-partner-to-advance-]]
+- [[pasqal-and-fpt-corporation-sign-seven-year-agreement-to-depl]]
+- [[pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietn]]
+- [[quandela-expands-global-partnerships-with-kribb-for-quantum-]]
+- [[vietnams-first-100-qubit-quantum-computer-will-be-a-pasqal-s]]
 
 ## NVision
 *Mentioned in 6 entries*
@@ -2303,15 +2359,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[uk-nqcc-advances-industrial-strategy-with-sparq-access-rollo]]
 - [[uk-nqcc-partners-with-phasecraft-to-expand-access-to-quantum]]
 
-## D-Wave Quantum
-*Mentioned in 5 entries*
-
-- [[d-wave-quantum-to-report-second-quarter-2026-financial-resul]]
-- [[d-wave-reports-bookings-surge-as-quarterly-revenue-holds-ste]]
-- [[d-wave-revenue-rises-21-as-customer-deployments-expand-and-c]]
-- [[tqi-linking-test-v15-delete-me]]
-- [[whos-news-strategic-appointments-at-d-wave-quantum-oxford-qu]]
-
 ## AFRL
 *Mentioned in 5 entries*
 
@@ -2321,6 +2368,24 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[ionq-secures-75m-afrl-award-for-quantum-network-expansion---]]
 - [[looking-forward-to-the-quantum-for-international-q4i-worksho]]
 
+## QTREX Quantum
+*Mentioned in 5 entries*
+
+- [[qtrex-advances-compact-microwave-optical-transducers-followi]]
+- [[qtrex-interconnect-independently-tested-at-20-mk-by-a-leadin]]
+- [[qtrex-quantum-appoints-dr-shlomit-chappel-ram-as-independent]]
+- [[qtrex-quantum-closes-16m-gis-acquisition-launches-monolith-p]]
+- [[qtrex-quantum-reports-first-half-2026-financial-results]]
+
+## Keyfactor
+*Mentioned in 5 entries*
+
+- [[keyfactor-revamps-global-partner-program-to-accelerate-enter]]
+- [[keyfactor-surpasses-200-million-arr-amid-enterprise-post-qua]]
+- [[keyfactor-surpasses-200-million-in-annual-recurring-revenue]]
+- [[merlin-cyber-and-keyfactor-partner-on-federal-pqc-readiness]]
+- [[merlin-cyber-and-keyfactor-partner-to-bring-automated-crypto]]
+
 ## Qedma Quantum Computing
 *Mentioned in 5 entries*
 
@@ -2329,15 +2394,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[qedma-and-hqc-demonstrate-3050-error-mitigation-advantage-in]]
 - [[qedma-brings-quantum-error-mitigation-to-nvidia-cuda-q]]
 - [[qedma-quantum-computing-integrates-advanced-quantum-error-mi]]
-
-## Northeastern University
-*Mentioned in 5 entries*
-
-- [[connected-cars-are-a-surveillance-platform]]
-- [[method-cuts-quantum-error-rate-more-than-100-fold-in-simulat]]
-- [[mit-and-northeastern-improve-quantum-error-correction-with-s]]
-- [[mit-and-northeastern-researchers-speed-up-quantum-error-corr]]
-- [[qtrex-and-northeastern-university-launch-quantum-interconnec]]
 
 ## UC Santa Barbara
 *Mentioned in 5 entries*
@@ -2447,6 +2503,15 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[diraq-to-deploy-eight-qubit-silicon-quantum-computer-at-equi]]
 - [[from-lab-to-live-inside-the-practical-realities-of-deploying]]
 
+## The Quantum Insider
+*Mentioned in 5 entries*
+
+- [[2026s-10-most-popular-quantum-tech-stories-on-tqi]]
+- [[guest-post-six-layers-six-gaps-where-quantum-computing-stand]]
+- [[qunnect-publishes-research-on-quantum-security-beyond-qkd---]]
+- [[the-quantum-insider-launches-tqi-20-a-comprehensive-intellig]]
+- [[tqi-and-tesseract-quantum-partner-for-the-quantum-kid]]
+
 ## Arqit Quantum Inc.
 *Mentioned in 5 entries*
 
@@ -2519,15 +2584,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[quantumct-opens-new-haven-innovation-hub-to-build-connecticu]]
 - [[quantumct-purchases-a-d-wave-gate-model-quantum-computer-for]]
 
-## VTT
-*Mentioned in 5 entries*
-
-- [[semiqon-secures-exclusive-rights-to-vtts-chip-scale-cooling-]]
-- [[vtt-appoints-jani-kivioja-to-lead-quantum-technologies-resea]]
-- [[vtt-is-building-a-500-million-chip-and-quantum-hub-in-finlan]]
-- [[vtt-launches-500-million-5414-million-usd-kvanttinova-chip-a]]
-- [[whos-news-strategic-appointments-at-pqshield-vtt-quantware-a]]
-
 ## ORCA Computing
 *Mentioned in 5 entries*
 
@@ -2554,6 +2610,15 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[navantia-multiverse-computing-join-hands-on-ai-for-naval-def]]
 - [[navantia-multiverse-computing-sign-agreement-to-develop-ai-f]]
 - [[navantia-multiverse-computing-target-ai-integration-in-warsh]]
+
+## STMicroelectronics
+*Mentioned in 5 entries*
+
+- [[quobly-and-stmicroelectronics-detail-28nm-fd-soi-cmos-archit]]
+- [[quobly-details-a-full-cmos-platform-for-silicon-quantum-proc]]
+- [[stmicroelectronics-broadens-space-grade-communications-range]]
+- [[stmicroelectronics-expands-space-grade-portfolio-with-qml-v-]]
+- [[stmicroelectronics-launches-rhflvds42-quad-lvds-receiver-wit]]
 
 ## Niels Bohr Institute
 *Mentioned in 5 entries*
@@ -2599,14 +2664,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[quera-joins-wellcome-leaps-40-million-quantum-for-bio-20-pro]]
 - [[wellcome-leap-launches-40-million-quantum-computing-program-]]
 - [[wellcome-leap-launches-40-million-quantum-for-bio-20-program]]
-
-## Nature
-*Mentioned in 4 entries*
-
-- [[for-those-looking-to-dive-deeper-into-the-research-sacha-hig]]
-- [[i-found-fabricated-results-in-a-1k-citation-nature-quantum-m]]
-- [[our-work-on-agentic-workflows-for-quantum-computing-just-got]]
-- [[whats-going-on-with-ai-and-internet-encryption]]
 
 ## Elevate Quantum
 *Mentioned in 4 entries*
@@ -2672,6 +2729,14 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[fujitsu-monash-university-and-csiro-form-australiajapan-quan]]
 - [[scientists-are-using-google-ai-to-help-restore-giant-kelp-fo]]
 
+## Los Alamos National Laboratory
+*Mentioned in 4 entries*
+
+- [[los-alamos-and-qc-ware-model-correlated-iron-oxides-using-sa]]
+- [[quantum-computers-keep-breaking-records-so-why-does-a-los-al]]
+- [[thats-hot-and-mobile-magnetic-dopants-help-hot-electrons-tra]]
+- [[the-los-alamos-national-laboratory-losalamosnatlab-lanl-quan]]
+
 ## Flock
 *Mentioned in 4 entries*
 
@@ -2679,14 +2744,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[kyle-city-council-rejects-bid-to-cancel-flock-camera-contrac]]
 - [[on-flock-license-plate-tracking-cameras]]
 - [[police-are-hiding-their-use-of-flock-surveillance-cameras]]
-
-## Keyfactor
-*Mentioned in 4 entries*
-
-- [[keyfactor-revamps-global-partner-program-to-accelerate-enter]]
-- [[keyfactor-surpasses-200-million-arr-amid-enterprise-post-qua]]
-- [[keyfactor-surpasses-200-million-in-annual-recurring-revenue]]
-- [[merlin-cyber-and-keyfactor-partner-to-bring-automated-crypto]]
 
 ## Northwestern University
 *Mentioned in 4 entries*
@@ -2840,6 +2897,14 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[from-qubit-control-to-error-correction-building-an-open-sour]]
 - [[quera-computing-and-berkeley-lab-publish-nature-study-of-qua]]
 
+## Coalition for Content Provenance and Authenticity
+*Mentioned in 4 entries*
+
+- [[commit-once-prove-every-edit-post-quantum-image-provenance-f]]
+- [[verbatim-zero-knowledge-proofs-of-photo-edits-for-cameras-al]]
+- [[verifiable-compression-of-images]]
+- [[zk-cinema-proving-video-provenance-in-zero-knowledge]]
+
 ## Carahsoft
 *Mentioned in 4 entries*
 
@@ -2887,14 +2952,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[nec-and-quera-computing-sign-mou-to-explore-industrial-quant]]
 - [[nec-discontinues-superconducting-quantum-computer-developmen]]
 - [[quantumgate-and-nec-gcc-partner-on-post-quantum-security-in-]]
-
-## The Quantum Insider
-*Mentioned in 4 entries*
-
-- [[guest-post-six-layers-six-gaps-where-quantum-computing-stand]]
-- [[qunnect-publishes-research-on-quantum-security-beyond-qkd---]]
-- [[the-quantum-insider-launches-tqi-20-a-comprehensive-intellig]]
-- [[tqi-and-tesseract-quantum-partner-for-the-quantum-kid]]
 
 ## Classiq Technologies
 *Mentioned in 4 entries*
@@ -2992,6 +3049,14 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[ionq-and-honeywell-aerospace-expand-quantum-inertial-navigat]]
 - [[ionq-and-honeywell-aerospace-expand-quantum-navigation-colla]]
 
+## Quantum Chain
+*Mentioned in 4 entries*
+
+- [[audc-and-quantum-chain-sign-mou-to-explore-quantum-secure-st]]
+- [[zumo-and-quantum-chain-partner-on-quantum-resilient-finance]]
+- [[zumo-and-quantum-chain-partner-on-quantum-secure-financial-i]]
+- [[zumo-and-quantum-chain-partner-to-deploy-quantum-secure-fina]]
+
 ## QuantumGate
 *Mentioned in 4 entries*
 
@@ -3015,14 +3080,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[eigenorbit-introduces-outcome-conditioned-tilted-resets-to-i]]
 - [[eigenorbit-releases-open-source-eigenkit-quantum-computing-l]]
 - [[eigenorbit-researchers-develop-tunable-measurement-protocol-]]
-
-## STMicroelectronics
-*Mentioned in 4 entries*
-
-- [[quobly-details-a-full-cmos-platform-for-silicon-quantum-proc]]
-- [[stmicroelectronics-broadens-space-grade-communications-range]]
-- [[stmicroelectronics-expands-space-grade-portfolio-with-qml-v-]]
-- [[stmicroelectronics-launches-rhflvds42-quad-lvds-receiver-wit]]
 
 ## Plurilock Security Inc.
 *Mentioned in 4 entries*
@@ -3063,6 +3120,14 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[light-matter-hybrids-form-supersolid-quantum-state-at-room-t]]
 - [[quandela-and-nvidia-benchmark-photonic-quantum-simulability-]]
 - [[what-happens-when-a-quantum-company-and-its-founding-researc]]
+
+## SemiQon
+*Mentioned in 4 entries*
+
+- [[semiqon-licenses-exclusive-rights-from-vtt-to-commercialize-]]
+- [[semiqon-secures-exclusive-rights-to-vtts-chip-scale-cooling-]]
+- [[thierry-botter-joins-semiqon-as-chief-commercial-officer]]
+- [[whos-news-strategic-appointments-at-semiqon-orangeqs-ionq-ha]]
 
 ## Qubit Pharmaceuticals
 *Mentioned in 4 entries*
@@ -3154,12 +3219,26 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[learn-more-httpswwwnewswirecanews-releasesxanadu-and-ev-grou]]
 - [[multiple-functional-materials-on-a-single-unified-photonic-c]]
 
+## Google.org
+*Mentioned in 3 entries*
+
+- [[google-quantum-ai-and-googleorg-select-seven-projects-and-ad]]
+- [[googleorg-and-google-quantum-ai-award-16-academic-projects-t]]
+- [[were-launching-repliqa-a-10m-research-initiative-with-google]]
+
 ## BetaKit
 *Mentioned in 3 entries*
 
 - [[kicking-off-toronto-tech-week-totechweek-on-monday-christian]]
 - [[scaling-the-quantum-industry-requires-alignment-across-borde]]
 - [[we-are-thrilled-to-share-that-christian-weedbrook-cweedbrook]]
+
+## Griffith University
+*Mentioned in 3 entries*
+
+- [[detector-that-misses-almost-half-its-photons-is-all-it-takes]]
+- [[midpoint-amplifier-could-overcome-a-key-barrier-to-long-dist]]
+- [[this-week-marks-an-exciting-milestone-for-psiquantum-in-aust]]
 
 ## Rolls-Royce
 *Mentioned in 3 entries*
@@ -3237,20 +3316,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[explore-the-full-program-details-and-schedule-here-httpssite]]
 - [[proud-to-see-xanaduai-named-in-todays-federal-budget-alongsi]]
 - [[we-love-connecting-with-the-future-stem-leaders-across-the-c]]
-
-## Los Alamos National Laboratory
-*Mentioned in 3 entries*
-
-- [[los-alamos-and-qc-ware-model-correlated-iron-oxides-using-sa]]
-- [[thats-hot-and-mobile-magnetic-dopants-help-hot-electrons-tra]]
-- [[the-los-alamos-national-laboratory-losalamosnatlab-lanl-quan]]
-
-## QTREX Quantum
-*Mentioned in 3 entries*
-
-- [[qtrex-interconnect-independently-tested-at-20-mk-by-a-leadin]]
-- [[qtrex-quantum-appoints-dr-shlomit-chappel-ram-as-independent]]
-- [[qtrex-quantum-reports-first-half-2026-financial-results]]
 
 ## pQCee
 *Mentioned in 3 entries*
@@ -3658,6 +3723,13 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[mesa-quantum-raises-118m-to-scale-chip-scale-quantum-sensors]]
 - [[mesa-quantum-receives-21-million-award-to-develop-quantum-op]]
 
+## Zurich Instruments
+*Mentioned in 3 entries*
+
+- [[iqm-and-zurich-instruments-launch-real-time-quantum-error-co]]
+- [[zurich-instruments-to-supply-quantum-control-system-for-uks-]]
+- [[zurich-instruments-to-supply-zqcs-control-system-with-real-t]]
+
 ## Tohoku University
 *Mentioned in 3 entries*
 
@@ -3694,13 +3766,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[memq-picks-infleqtion-neutral-atoms-for-quantum-network-test]]
 
 ## Zumo
-*Mentioned in 3 entries*
-
-- [[zumo-and-quantum-chain-partner-on-quantum-resilient-finance]]
-- [[zumo-and-quantum-chain-partner-on-quantum-secure-financial-i]]
-- [[zumo-and-quantum-chain-partner-to-deploy-quantum-secure-fina]]
-
-## Quantum Chain
 *Mentioned in 3 entries*
 
 - [[zumo-and-quantum-chain-partner-on-quantum-resilient-finance]]
@@ -3769,13 +3834,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[rhonexum-launches-cryo-cmos-switch-matrix-for-quantum-comput]]
 - [[zuriq-and-rhonexum-form-multi-year-partnership-to-integrate-]]
 - [[zuriq-and-rhonexum-partner-on-cryogenic-electronics-for-quan]]
-
-## FPT Corporation
-*Mentioned in 3 entries*
-
-- [[fpt-and-niels-bohr-institute-sign-quantum-research-partnersh]]
-- [[fpt-corporation-and-niels-bohr-institute-partner-to-advance-]]
-- [[quandela-expands-global-partnerships-with-kribb-for-quantum-]]
 
 ## BIRD Foundation
 *Mentioned in 3 entries*
@@ -3847,13 +3905,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[nqcc-releases-qcti-phase-1-report-as-seven-quantum-testbeds-]]
 - [[quantum-motion-wins-14-million-182-million-usd-uk-proqure-co]]
 
-## SemiQon
-*Mentioned in 3 entries*
-
-- [[semiqon-secures-exclusive-rights-to-vtts-chip-scale-cooling-]]
-- [[thierry-botter-joins-semiqon-as-chief-commercial-officer]]
-- [[whos-news-strategic-appointments-at-semiqon-orangeqs-ionq-ha]]
-
 ## Sorbonne Université
 *Mentioned in 3 entries*
 
@@ -3910,6 +3961,13 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[bt-telefnica-germany-and-vodafone-explore-quantum-computing-]]
 - [[toshiba-wins-uk-quantum-network-contract-with-bt-and-colt---]]
 
+## PhiWorks
+*Mentioned in 3 entries*
+
+- [[phiworks-raises-2-million-pre-seed-round-to-commercialize-ro]]
+- [[phiworks-raises-2-million-to-develop-fault-tolerant-quantum-]]
+- [[phiworks-raises-2-million-usd-in-pre-seed-round]]
+
 ## EDHEC
 *Mentioned in 2 entries*
 
@@ -3933,6 +3991,12 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 
 - [[archer-materials-advances-qubit-qml-and-biochip-programs-in-]]
 - [[archer-materials-asxaxe-where-its-12cq-quantum-chip-biochip-]]
+
+## JPMorgan
+*Mentioned in 2 entries*
+
+- [[inder-singh-our-coo-and-cfo-spoke-this-week-at-jpmorgans-202]]
+- [[jpmorgan-researcher-proposes-a-quantum-error-test-for-signs-]]
 
 ## QuantX Labs
 *Mentioned in 2 entries*
@@ -3993,12 +4057,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 
 - [[the-unitaryfdn-quantum-open-source-survey-helps-shape-the-fu]]
 - [[were-proud-to-sponsor-unitaryhack26-lets-help-build-the-futu]]
-
-## Griffith University
-*Mentioned in 2 entries*
-
-- [[midpoint-amplifier-could-overcome-a-key-barrier-to-long-dist]]
-- [[this-week-marks-an-exciting-milestone-for-psiquantum-in-aust]]
 
 ## Shopify
 *Mentioned in 2 entries*
@@ -4467,12 +4525,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 
 - [[fbi-arrests-suspect-in-fbi-hacking-case]]
 - [[ice-collecting-dna-samples]]
-
-## Coalition for Content Provenance and Authenticity
-*Mentioned in 2 entries*
-
-- [[verifiable-compression-of-images]]
-- [[zk-cinema-proving-video-provenance-in-zero-knowledge]]
 
 ## Crypto4A Technologies Inc.
 *Mentioned in 2 entries*
@@ -5242,6 +5294,12 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[coherence-quantum-launches-with-278-million-31-million-usd-s]]
 - [[coherence-quantum-raises-278-million-in-seed-round]]
 
+## Aalto University
+*Mentioned in 2 entries*
+
+- [[coherence-quantum-raises-278-million-in-seed-round]]
+- [[finlands-sqlab-receives-9-million-96-million-usd-to-develop-]]
+
 ## Bechtle
 *Mentioned in 2 entries*
 
@@ -5494,6 +5552,12 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-pow]]
 - [[telia-nokia-and-qmill-demonstrate-quantum-powered-encryption]]
 
+## Open Quantum Institute
+*Mentioned in 2 entries*
+
+- [[new-oqi-impact-tool-supports-the-responsible-design-of-quant]]
+- [[open-quantum-institute-google-quantum-ai-microsoft-and-nvidi]]
+
 ## Graphiant
 *Mentioned in 2 entries*
 
@@ -5668,6 +5732,12 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 - [[classiq-and-inserimex-partner-to-support-vietnams-national-q]]
 - [[classiq-and-inserimex-partner-with-vietnam-government-and-ac]]
 
+## QCWare
+*Mentioned in 2 entries*
+
+- [[xanadu-is-in-chicago-this-week-for-q2b-qcware-whether-youre-]]
+- [[xanadu-senior-staff-quantum-scientist-josh-izaac-delivered-h]]
+
 ## Team8
 *Mentioned in 2 entries*
 
@@ -5691,12 +5761,6 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 
 - [[moth-benchmarks-quantum-powered-go-feature-layer-across-quan]]
 - [[ten-years-after-alphago-moth-turns-go-into-a-test-for-quantu]]
-
-## PhiWorks
-*Mentioned in 2 entries*
-
-- [[phiworks-raises-2-million-pre-seed-round-to-commercialize-ro]]
-- [[phiworks-raises-2-million-usd-in-pre-seed-round]]
 
 ## QuamCore
 *Mentioned in 2 entries*
@@ -5751,3 +5815,27 @@ Auto-generated index of companies extracted from wiki entries. 680 companies wit
 
 - [[a-new-step-for-quantum-in-saudi-arabia-pasqal-and-humain-hav]]
 - [[humain-is-partnering-with-pasqalquantum-to-expand-access-to-]]
+
+## Merlin Cyber
+*Mentioned in 2 entries*
+
+- [[merlin-cyber-and-keyfactor-partner-on-federal-pqc-readiness]]
+- [[merlin-cyber-and-keyfactor-partner-to-bring-automated-crypto]]
+
+## Rydberg Technologies
+*Mentioned in 2 entries*
+
+- [[infleqtion-agrees-to-acquire-rydberg-technologies-to-expand-]]
+- [[infleqtion-to-acquire-rydberg-technologies-and-its-berlin-ph]]
+
+## Rydberg Photonics
+*Mentioned in 2 entries*
+
+- [[infleqtion-agrees-to-acquire-rydberg-technologies-to-expand-]]
+- [[infleqtion-to-acquire-rydberg-technologies-and-its-berlin-ph]]
+
+## Waseda University
+*Mentioned in 2 entries*
+
+- [[researchers-connect-more-than-100-atoms-to-a-single-optical-]]
+- [[waseda-riken-and-nict-couple-over-100-individually-addressab]]

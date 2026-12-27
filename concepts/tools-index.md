@@ -14,7 +14,7 @@ stale: false
 
 # All Tools
 
-Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ mentions.
+Auto-generated index of tools extracted from wiki entries. 143 tools with 2+ mentions.
 
 ## PennyLane
 *Mentioned in 41 entries*
@@ -55,7 +55,7 @@ Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ men
 - [[nvidia-expands-open-source-cuda-q-platform-for-fault-toleran]]
 
 ## Qiskit
-*Mentioned in 26 entries*
+*Mentioned in 27 entries*
 
 - [[chatgpt-solves-all-tested-qiskit-homework-assignments]]
 - [[exploring-observability-options-for-quantum-sdk-workflows-ru]]
@@ -74,7 +74,7 @@ Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ men
 - [[qevolve-bench-a-seed-benchmark-for-quantum-sdk-evolution-and]]
 
 ## QAOA
-*Mentioned in 17 entries*
+*Mentioned in 18 entries*
 
 - [[a-swap-free-framework-for-qaoa]]
 - [[adaptive-differential-evolution-and-multistart-search-for-no]]
@@ -87,10 +87,10 @@ Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ men
 - [[landscape-compression-in-constrained-qaoa-tracks-feasibility]]
 - [[landscape-similarity-guided-optimization-in-divide-and-conqu]]
 - [[m-qam-mimo-maximum-likelihood-detection-with-qaoa-ml-rate-of]]
+- [[parameter-design-and-endpoint-control-in-qaoa-for-dense-rand]]
 - [[pauli-sparse-regularised-counterdiabatic-shortcuts-for-linea]]
 - [[qaspa-maxcut-on-unweighted-graphs-edge-encoding-and-qaoa-res]]
 - [[saqc-a-sat-aware-compilation-framework-for-qaoa-based-quantu]]
-- [[setting-angles-in-quantum-approximate-optimization-at-utilit]]
 
 ## NVQLink
 *Mentioned in 17 entries*
@@ -202,6 +202,16 @@ Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ men
 - [[infleqtion-to-install-first-neutral-atom-quantum-computer-at]]
 - [[jpmorganchase-and-infleqtion-test-logical-qubits-on-a-mortga]]
 
+## Python
+*Mentioned in 6 entries*
+
+- [[gpu-infrastructure-for-variational-monte-carlo-of-tensor-net]]
+- [[i-built-an-n-body-orbital-simulator-in-python-and-id-like-so]]
+- [[made-a-quantum-mathematics-package-in-python]]
+- [[open-source-rustpython-anyon-braiding-surface-code-simulatio]]
+- [[python-now-has-a-post-quantum-encryption-library]]
+- [[symqups-symbolic-quantum-phase-space-algebra-in-python]]
+
 ## Google News
 *Mentioned in 6 entries*
 
@@ -211,6 +221,16 @@ Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ men
 - [[zapata-election-numbers---kgns]]
 - [[zapata-quantum-inc-sec-filing-aug-11-2026---stock-titan]]
 - [[zapata-widow---kgns]]
+
+## TFHE
+*Mentioned in 6 entries*
+
+- [[bolt-fhe-an-efficient-unified-framework-for-gpu-based-tfhe-b]]
+- [[descent-pbs-programmable-bootstrapping-beyond-the-ring-dimen]]
+- [[extsfdyadoche-amortized-fhew-bootstrapping-over-power-of-two]]
+- [[high-precision-programmable-bootstrapping-for-multiparty-tfh]]
+- [[low-noise-multi-value-bootstrapping-via-log-unit-lattice-sea]]
+- [[lutune-automated-lookup-table-optimization-for-efficient-tfh]]
 
 ## JUPITER
 *Mentioned in 6 entries*
@@ -231,15 +251,6 @@ Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ men
 - [[our-team-ran-a-verifiable-quantum-algorithm-that-probes-how-]]
 - [[published-today-in-nature-weve-unified-calibration-with-comp]]
 
-## Python
-*Mentioned in 5 entries*
-
-- [[i-built-an-n-body-orbital-simulator-in-python-and-id-like-so]]
-- [[made-a-quantum-mathematics-package-in-python]]
-- [[open-source-rustpython-anyon-braiding-surface-code-simulatio]]
-- [[python-now-has-a-post-quantum-encryption-library]]
-- [[symqups-symbolic-quantum-phase-space-algebra-in-python]]
-
 ## Construct
 *Mentioned in 5 entries*
 
@@ -258,6 +269,24 @@ Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ men
 - [[optimization-landscape-geometry-in-vqe-for-frustrated-quantu]]
 - [[quantum-computing-solution-of-the-bethe-salpeter-equation-fo]]
 
+## DMRG
+*Mentioned in 5 entries*
+
+- [[exa-dmrg-toward-exascale-quantum-chemistry-with-open-source-]]
+- [[newton-standing-on-the-shoulders-of-dmrg-quadratically-conve]]
+- [[quantum-tensor-network-learning-with-dmrg]]
+- [[sample-based-quantum-diagonalization-via-density-matrix-reno]]
+- [[tensor-network-simulation-of-quantum-phase-estimation-in-the]]
+
+## FPGA
+*Mentioned in 5 entries*
+
+- [[hardware-efficient-recurrent-neural-decoders-for-surface-cod]]
+- [[low-latency-surface-code-decoding-on-an-fpga-with-local-spar]]
+- [[real-time-bp-decoding-of-a-high-rate-qec-code]]
+- [[the-quantum-industry-has-assumed-enterprise-grade-gpus-are-m]]
+- [[tide-an-fpga-quantum-control-processor-for-deterministic-ada]]
+
 ## CUDA-Q Logical
 *Mentioned in 5 entries*
 
@@ -275,15 +304,6 @@ Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ men
 - [[zapata-quantum-launches-early-access-quantum-pilot-to-map-en]]
 - [[zapata-quantum-unveils-quantum-pilot-platform-for-automated-]]
 - [[zapata-quantum-zpta-opens-early-access-to-its-quantum-pilot-]]
-
-## TFHE
-*Mentioned in 5 entries*
-
-- [[bolt-fhe-an-efficient-unified-framework-for-gpu-based-tfhe-b]]
-- [[descent-pbs-programmable-bootstrapping-beyond-the-ring-dimen]]
-- [[extsfdyadoche-amortized-fhew-bootstrapping-over-power-of-two]]
-- [[low-noise-multi-value-bootstrapping-via-log-unit-lattice-sea]]
-- [[lutune-automated-lookup-table-optimization-for-efficient-tfh]]
 
 ## Nexus
 *Mentioned in 5 entries*
@@ -320,22 +340,6 @@ Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ men
 - [[solving-np-hard-portfolio-constraints-with-simulated-quantum]]
 - [[torchspin-differentiable-electron-paramagnetic-resonance-sim]]
 
-## DMRG
-*Mentioned in 4 entries*
-
-- [[exa-dmrg-toward-exascale-quantum-chemistry-with-open-source-]]
-- [[quantum-tensor-network-learning-with-dmrg]]
-- [[sample-based-quantum-diagonalization-via-density-matrix-reno]]
-- [[tensor-network-simulation-of-quantum-phase-estimation-in-the]]
-
-## FPGA
-*Mentioned in 4 entries*
-
-- [[hardware-efficient-recurrent-neural-decoders-for-surface-cod]]
-- [[real-time-bp-decoding-of-a-high-rate-qec-code]]
-- [[the-quantum-industry-has-assumed-enterprise-grade-gpus-are-m]]
-- [[tide-an-fpga-quantum-control-processor-for-deterministic-ada]]
-
 ## GPU
 *Mentioned in 4 entries*
 
@@ -359,6 +363,14 @@ Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ men
 - [[connectivity-controls-variational-accessibility-in-symmetry-]]
 - [[demonstration-of-subspace-search-variational-quantum-eigenso]]
 - [[on-the-convergence-of-the-variational-quantum-eigensolver-an]]
+
+## MLIR
+*Mentioned in 4 entries*
+
+- [[agentic-mlir-to-qir-translation-with-dual-backend-testing-a-]]
+- [[mlir-pipeline-lowers-quantum-internet-code-to-executable-for]]
+- [[mqss-selector-rl-guided-pass-selection-for-an-mlir-compilati]]
+- [[qweaver-quantum-circuit-cut-workflow-with-mlir-based-compile]]
 
 ## Pelagos
 *Mentioned in 4 entries*
@@ -501,13 +513,6 @@ Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ men
 - [[qtonic-quantum-corp-launches-qshield-for-immediate-software-]]
 - [[qtonic-quantum-launches-qshield-for-post-quantum-network-enc]]
 - [[qtonic-quantum-launches-qshield-for-post-quantum-network-pro]]
-
-## MLIR
-*Mentioned in 3 entries*
-
-- [[agentic-mlir-to-qir-translation-with-dual-backend-testing-a-]]
-- [[mqss-selector-rl-guided-pass-selection-for-an-mlir-compilati]]
-- [[qweaver-quantum-circuit-cut-workflow-with-mlir-based-compile]]
 
 ## Fault Tolerance Engine
 *Mentioned in 3 entries*
@@ -734,6 +739,12 @@ Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ men
 - [[focus-on-your-goals-let-qoolqit-handle-the-hardware-specific]]
 - [[qoolqit-a-python-library-for-algorithm-development-in-the-ry]]
 
+## Jolt
+*Mentioned in 2 entries*
+
+- [[a16z-crypto-rebuilds-jolt-proof-system-with-post-quantum-sec]]
+- [[whiteout-low-overhead-statistical-zero-knowledge-for-lattice]]
+
 ## Quantum Zeitgeist
 *Mentioned in 2 entries*
 
@@ -890,6 +901,12 @@ Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ men
 - [[classiq-partners-with-carahsoft-to-distribute-quantum-softwa]]
 - [[ntt-docomo-business-partners-with-classiq-to-expand-enterpri]]
 
+## EasyCrypt
+*Mentioned in 2 entries*
+
+- [[mechanized-proofs-of-oram-correctness-security-and-failure-b]]
+- [[swap-then-count-machine-checking-black-box-separations-in-ea]]
+
 ## Superconducting Quantum Process Design Kit
 *Mentioned in 2 entries*
 
@@ -938,6 +955,12 @@ Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ men
 - [[orca-computing-closes-32-409m-usd-million-series-b-appoints-]]
 - [[uk-nqcc-advances-industrial-strategy-with-sparq-access-rollo]]
 
+## ML-KEM
+*Mentioned in 2 entries*
+
+- [[airlock-maliciously-secure-two-party-decapsulation-for-unmod]]
+- [[keyber-recovering-the-signal-by-amplifying-the-noise-in-ml-k]]
+
 ## Fugaku
 *Mentioned in 2 entries*
 
@@ -985,6 +1008,12 @@ Auto-generated index of tools extracted from wiki entries. 139 tools with 2+ men
 
 - [[classiq-collaborations-with-shionogi-kddi-research-and-softb]]
 - [[classiq-updates-qmod-compiler-to-synthesize-2048-bit-shors-a]]
+
+## tensor networks
+*Mentioned in 2 entries*
+
+- [[parton-structure-of-mesonic-states-with-tensor-networks]]
+- [[prethermal-floquet-dynamics-of-ising-magnets-with-drift-corr]]
 
 ## Starling
 *Mentioned in 2 entries*

@@ -1,43 +1,42 @@
 ---
 title: "Synthesis: Quantum-Computing-Report"
-date: "2026-12-20"
-updated: "2026-12-20"
+date: "2026-12-27"
+updated: "2026-12-27"
 source: "agent"
 category: "syntheses"
 tags: [synthesis, quantum-computing-report, auto-generated]
 url: ""
-summary: "Auto-generated synthesis of 919 entries about quantum-computing-report"
-last_verified: "2026-12-20"
-review_by: "2026-12-20"
+summary: "Auto-generated synthesis of 943 entries about quantum-computing-report"
+last_verified: "2026-12-27"
+review_by: "2026-12-27"
 stale: false
 ---
 
-# Quantum Computing: Knowledge Wiki Synthesis
+# Quantum Computing: Synthesis Overview
 
 ## Current State
-Quantum computing is advancing rapidly across multiple hardware modalities—superconducting qubits, trapped ions, neutral atoms, and photonics—with leading institutions and companies achieving progressively larger, more coherent systems. The field is transitioning from proof-of-concept demonstrations toward fault-tolerant architectures and early practical applications, supported by significant government and private investment globally. Benchmarking efforts and real-world pilot programs are beginning to test the boundary between quantum and classical computational advantage.
+Quantum computing is advancing rapidly across multiple hardware modalities—superconducting qubits, trapped ions, neutral atoms, and photonics—with demonstrable progress in qubit counts, fidelity, and real-world application benchmarking. Major research institutions and private companies are moving beyond proof-of-concept toward fault-tolerant architectures and early commercial utility. Government investment, particularly in Europe, is accelerating infrastructure buildout at scale.
 
 ---
 
 ## Key Developments
-- **Hardware scale & fidelity**: IQM verified full-chip entanglement across 54 qubits; IBM demonstrated meter-scale L-couplers connecting dual 120-qubit processors at 99% state transfer fidelity
-- **Simulation milestones**: D-Wave simulated higher-order topological insulators using 728 qubits; Xanadu/Rolls-Royce/AMD ran 40-qubit aerospace fluid dynamics on a supercomputer
-- **Novel modalities**: Pasqal achieved on-chip neutral-atom trapping via photonic integrated circuits; Penn demonstrated room-temperature diamond quantum registers
-- **Control & error reduction**: Chalmers developed TRIO pulses for robust single-qubit gates; MIT/Quantum Machines demonstrated real-time RL atom cooling in 7.3 microseconds
-- **Applied pilots**: FirstQFM used quantum reservoir computing on Rigetti's 108-qubit processor to outperform classical financial benchmarks
-- **Benchmarking**: IBM-led consortium launched QOBLIB to standardize quantum optimization performance tracking
+- **Hardware milestones**: IQM verified full-chip entanglement across 54 qubits; D-Wave simulated topological insulators using 728 qubits; IBM achieved 99% state transfer fidelity with meter-scale superconducting couplers
+- **Novel modalities**: Pasqal demonstrated on-chip neutral-atom trapping via photonic integrated circuits; Cornell achieved standing-wave EIT cooling for trapped ions
+- **AI/ML integration**: MIT and Quantum Machines ran real-time reinforcement learning atom cooling in 7.3 microseconds on FPGA hardware
+- **Application benchmarking**: FirstQFM outperformed classical financial benchmarks using quantum reservoir computing on Rigetti's 108-qubit processor; QOBLIB launched to standardize quantum optimization benchmarking
+- **Government investment**: Germany committed €122M to the NFQC-1k trapped-ion project; EuroHPC JU selected 13 European QPU startups for its Quantum Grand Challenge
 
 ---
 
 ## Key Players
-**Industry**: IBM, D-Wave, Rigetti, Pasqal, IQM, Xanadu, Quantum Machines
-**Research**: MIT, Cornell, Harvard, Chalmers, Forschungszentrum Jülich, University of Pennsylvania
-**Government/Consortia**: EuroHPC Joint Undertaking, German Federal Government, QUDORA consortium
+**Industry**: IBM, D-Wave, Rigetti, IQM, Pasqal, Xanadu, Quantum Machines
+**Research**: MIT, Cornell, Harvard, Chalmers University, Forschungszentrum Jülich, University of Pennsylvania
+**Government/Consortia**: EuroHPC JU, German Federal Government, NTT
 
 ---
 
 ## Outlook
-Near-term focus will center on fault-tolerant architectures, cross-platform interconnects, and domain-specific advantage demonstrations
+The field is converging on **fault-tolerant, large-scale systems** with increasing cross-sector collaboration between hardware developers, national labs, and industry verticals. Near-term priorities include demonstrating verifiable quantum advantage in optimization and simulation, standardizing benchmarks
 
 ## Source Entries
 

@@ -14,7 +14,7 @@ stale: false
 
 # All People
 
-Auto-generated index of people extracted from wiki entries. 327 people with 2+ mentions.
+Auto-generated index of people extracted from wiki entries. 340 people with 2+ mentions.
 
 ## Christian Weedbrook
 *Mentioned in 44 entries*
@@ -36,9 +36,11 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[how-can-photonics-be-used-to-achieve-fault-tolerant-quantum-]]
 
 ## Kitaev
-*Mentioned in 37 entries*
+*Mentioned in 39 entries*
 
 - [[a-physical-and-universal-model-of-bosonic-computations-with-]]
+- [[a-twisted-analogue-of-kitaevs-quantum-double-model-from-stri]]
+- [[achieving-coherent-information-rates-for-gaussian-dilatable-]]
 - [[achieving-perfect-completeness-for-one--and-two-message-quan]]
 - [[breaking-the-cubic-barrier-for-the-inverse-free-solovay-kita]]
 - [[characterizing-fermionic-non-gaussianity-in-the-sachdev-ye-k]]
@@ -51,12 +53,11 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[fault-tolerant-non-clifford-gkp-gates-using-polynomial-phase]]
 - [[fine-grained-complexity-for-quantum-problems-from-size-prese]]
 - [[finite-energy-gottesman-kitaev-preskill-state-enhanced-optic]]
-- [[generation-of-large-amplitude-squeezed-cat-states-with-near-]]
-- [[gottesman-kitaev-preskill-error-correction-with-decohered-re]]
 
 ## Preskill
-*Mentioned in 25 entries*
+*Mentioned in 26 entries*
 
+- [[achieving-coherent-information-rates-for-gaussian-dilatable-]]
 - [[composable-logical-gate-error-in-approximate-quantum-error-c]]
 - [[deterministic-universal-logical-gates-for-finite-energy-gkp-]]
 - [[fault-tolerant-non-clifford-gkp-gates-using-polynomial-phase]]
@@ -71,11 +72,11 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[near-optimal-bell-nonlocality-with-gkp-and-entangled-cat-sta]]
 - [[our-ongoing-work-with-integrated-photonic-sources-for-gottes]]
 - [[preskill-kubica-hebrew-university-explore-quantum-error-reco]]
-- [[probabilistic-error-cancellation-for-single-mode-gottesman-k]]
 
 ## Gottesman
-*Mentioned in 22 entries*
+*Mentioned in 23 entries*
 
+- [[achieving-coherent-information-rates-for-gaussian-dilatable-]]
 - [[causal-inequalities-witness-non-stabilizerness]]
 - [[composable-logical-gate-error-in-approximate-quantum-error-c]]
 - [[continuous-variable-designs-and-design-based-shadow-tomograp]]
@@ -90,7 +91,6 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[near-optimal-bell-nonlocality-with-gkp-and-entangled-cat-sta]]
 - [[our-ongoing-work-with-integrated-photonic-sources-for-gottes]]
 - [[probabilistic-error-cancellation-for-single-mode-gottesman-k]]
-- [[quantum-decision-theory-for-displacement-detection-with-fini]]
 
 ## Yuval Boger
 *Mentioned in 21 entries*
@@ -150,8 +150,9 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[shors-conjecture-is-true-projective-measurements-suffice-for]]
 
 ## Horne
-*Mentioned in 15 entries*
+*Mentioned in 17 entries*
 
+- [[a-journey-through-the-bell--chsh-inequality-in-quantum-field]]
 - [[a-measure-for-genuine-tripartite-entanglement]]
 - [[a-multi-affine-geometric-framework-for-quantum-nonlocality-u]]
 - [[a-resource--and-computationally-efficient-protocol-for-multi]]
@@ -165,8 +166,7 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[from-bell-products-to-greenberger-horne-zeilinger-states-qua]]
 - [[ghz-preserving-gates-and-optimized-distillation-circuits]]
 - [[optimal-ghz-extraction-from-mabk-violations]]
-- [[symmetric-multipartite-bell-inequalities-via-frank-wolfe-alg]]
-- [[unconditional-quantum-advantage-from-a-two-round-chsh-proble]]
+- [[superconducting-ghz-states-beyond-100-qubits-without-post-se]]
 
 ## Niccolò De Masi
 *Mentioned in 15 entries*
@@ -204,6 +204,22 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[were-keeping-the-momentum-going-at-chicago-quantum-exchange-]]
 - [[xanadu-is-happy-to-help-inspire-the-next-generation-of-stem-]]
 
+## Greenberger
+*Mentioned in 12 entries*
+
+- [[a-measure-for-genuine-tripartite-entanglement]]
+- [[a-resource--and-computationally-efficient-protocol-for-multi]]
+- [[connectivity-bounds-for-ghz-graphs]]
+- [[deterministic-interconversion-of-the-greenberger-horne-zeili]]
+- [[entanglement-drives-common-noise-into-the-strong-coupling-re]]
+- [[fast-ghz-encoding-with-1-o1-fidelity]]
+- [[from-bell-products-to-greenberger-horne-zeilinger-states-qua]]
+- [[ghz-preserving-gates-and-optimized-distillation-circuits]]
+- [[induced-coherence-in-quantum-and-classical-interferometry-or]]
+- [[optimal-ghz-extraction-from-mabk-violations]]
+- [[superconducting-ghz-states-beyond-100-qubits-without-post-se]]
+- [[symmetric-multipartite-bell-inequalities-via-frank-wolfe-alg]]
+
 ## Sachdev
 *Mentioned in 12 entries*
 
@@ -219,21 +235,6 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[sharp-bounds-on-ground-state-energy-of-the-syk-model]]
 - [[single-instance-observables-in-the-sachdev-ye-kitaev-model]]
 - [[size-operator-and-spectral-clustering-in-the-two-coupled-syk]]
-
-## Greenberger
-*Mentioned in 11 entries*
-
-- [[a-measure-for-genuine-tripartite-entanglement]]
-- [[a-resource--and-computationally-efficient-protocol-for-multi]]
-- [[connectivity-bounds-for-ghz-graphs]]
-- [[deterministic-interconversion-of-the-greenberger-horne-zeili]]
-- [[entanglement-drives-common-noise-into-the-strong-coupling-re]]
-- [[fast-ghz-encoding-with-1-o1-fidelity]]
-- [[from-bell-products-to-greenberger-horne-zeilinger-states-qua]]
-- [[ghz-preserving-gates-and-optimized-distillation-circuits]]
-- [[induced-coherence-in-quantum-and-classical-interferometry-or]]
-- [[optimal-ghz-extraction-from-mabk-violations]]
-- [[symmetric-multipartite-bell-inequalities-via-frank-wolfe-alg]]
 
 ## Niccolo De Masi
 *Mentioned in 11 entries*
@@ -280,6 +281,20 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[topological-quantum-color-code-model-on-infinite-lattice]]
 - [[toric-codes-all-the-way-down-decoupling-translation-invarian]]
 
+## Zeilinger
+*Mentioned in 10 entries*
+
+- [[a-resource--and-computationally-efficient-protocol-for-multi]]
+- [[connectivity-bounds-for-ghz-graphs]]
+- [[deterministic-interconversion-of-the-greenberger-horne-zeili]]
+- [[entanglement-drives-common-noise-into-the-strong-coupling-re]]
+- [[fast-ghz-encoding-with-1-o1-fidelity]]
+- [[from-bell-products-to-greenberger-horne-zeilinger-states-qua]]
+- [[ghz-preserving-gates-and-optimized-distillation-circuits]]
+- [[optimal-ghz-extraction-from-mabk-violations]]
+- [[superconducting-ghz-states-beyond-100-qubits-without-post-se]]
+- [[symmetric-multipartite-bell-inequalities-via-frank-wolfe-alg]]
+
 ## Calderbank
 *Mentioned in 10 entries*
 
@@ -294,18 +309,18 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[topological-quantum-color-code-model-on-infinite-lattice]]
 - [[toric-codes-all-the-way-down-decoupling-translation-invarian]]
 
-## Zeilinger
+## Josh Izaac
 *Mentioned in 9 entries*
 
-- [[a-resource--and-computationally-efficient-protocol-for-multi]]
-- [[connectivity-bounds-for-ghz-graphs]]
-- [[deterministic-interconversion-of-the-greenberger-horne-zeili]]
-- [[entanglement-drives-common-noise-into-the-strong-coupling-re]]
-- [[fast-ghz-encoding-with-1-o1-fidelity]]
-- [[from-bell-products-to-greenberger-horne-zeilinger-states-qua]]
-- [[ghz-preserving-gates-and-optimized-distillation-circuits]]
-- [[optimal-ghz-extraction-from-mabk-violations]]
-- [[symmetric-multipartite-bell-inequalities-via-frank-wolfe-alg]]
+- [[create-meaningful-quantum-algorithms-from-inspiration-to-imp]]
+- [[fault-tolerant-quantum-computing-requires-real-time-classica]]
+- [[hardware-is-scaling-is-your-quantum-software-keeping-up-xana]]
+- [[heading-to-supercomputing-november-15-20-dont-miss-the-xanad]]
+- [[heading-to-the-munich-quantum-software-forum-october-1415-do]]
+- [[keeping-low-latency-on-the-frontline-is-one-of-the-defining-]]
+- [[software-enables-research-josh-izaac-sr-staff-scientist-spok]]
+- [[the-countdown-is-on-to-register-for-the-munich-quantum-softw]]
+- [[xanadu-senior-staff-quantum-scientist-josh-izaac-delivered-h]]
 
 ## Niccolo DeMasi
 *Mentioned in 8 entries*
@@ -319,17 +334,29 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[on-behalf-of-niccolodemasi-inder-singh-and-all-of-us-here-at]]
 - [[recent-ai-driven-cryptography-research-didnt-break-post-quan]]
 
-## Josh Izaac
+## Zhandry
 *Mentioned in 8 entries*
 
-- [[create-meaningful-quantum-algorithms-from-inspiration-to-imp]]
-- [[fault-tolerant-quantum-computing-requires-real-time-classica]]
-- [[hardware-is-scaling-is-your-quantum-software-keeping-up-xana]]
-- [[heading-to-supercomputing-november-15-20-dont-miss-the-xanad]]
-- [[heading-to-the-munich-quantum-software-forum-october-1415-do]]
-- [[keeping-low-latency-on-the-frontline-is-one-of-the-defining-]]
-- [[software-enables-research-josh-izaac-sr-staff-scientist-spok]]
-- [[the-countdown-is-on-to-register-for-the-munich-quantum-softw]]
+- [[certified-randomness-without-structure-against-shallow-query]]
+- [[efficient-sisinfty-algorithms-with-fewer-columns]]
+- [[exponential-quantum-space-advantage-in-random-data-streams]]
+- [[full-domain-trapdoor-one-way-permutations-from-indistinguish]]
+- [[hessian-attacks-on-the-mazhandry-multilinear-map]]
+- [[on-the-power-of-indistinguishability-obfuscation-one-way-fun]]
+- [[simple-extremely-lossy-functions-from-small-exponent-hashing]]
+- [[the-power-of-permutable-prps-towards-trapdoor-permutations-w]]
+
+## Liu
+*Mentioned in 8 entries*
+
+- [[adaptive-input-secure-updatable-private-set-union]]
+- [[automated-search-for-periodic-functions-in-quantum-attacks-d]]
+- [[comment-on-quantum-public-key-encryption-scheme-with-four-st]]
+- [[efficient-sisinfty-algorithms-with-fewer-columns]]
+- [[infinite-dimensional-extension-of-the-linear-combination-of-]]
+- [[quantum-query-advantage-requires-space]]
+- [[statistical-inference-from-noisy-randomness-leakage-for-ml-d]]
+- [[the-geometry-of-lee-yang-tensors]]
 
 ## Inder Singh
 *Mentioned in 7 entries*
@@ -386,6 +413,17 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[the-power-of-unentanglement-without-destructive-interference]]
 - [[unconditional-quantum-advantage-for-sampling-with-shallow-ci]]
 
+## Gorini
+*Mentioned in 7 entries*
+
+- [[another-legacy-of-andrzej-kossakowski-a-self-contained-deriv]]
+- [[egorov-type-semiclassical-limits-for-open-quantum-systems-wi]]
+- [[fast-forward-and-backward-creation-of-non-equilibrium-gibbs-]]
+- [[fifty-years-of-the-gkls-master-equation-foundations-and-earl]]
+- [[gaussian-and-qubit-semigroup-dynamics-beyond-gksl]]
+- [[quantum-dynamics-of-dynamics]]
+- [[quantum-like-models-of-cognition-and-decision-making-open-sy]]
+
 ## Huang
 *Mentioned in 7 entries*
 
@@ -397,16 +435,38 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[real-classical-shadows-with-noise]]
 - [[the-role-of-electron-nuclear-coupling-on-chemical-and-physic]]
 
-## Liu
+## Regev
 *Mentioned in 7 entries*
 
-- [[adaptive-input-secure-updatable-private-set-union]]
-- [[automated-search-for-periodic-functions-in-quantum-attacks-d]]
-- [[comment-on-quantum-public-key-encryption-scheme-with-four-st]]
-- [[efficient-sisinfty-algorithms-with-fewer-columns]]
-- [[quantum-query-advantage-requires-space]]
-- [[statistical-inference-from-noisy-randomness-leakage-for-ml-d]]
-- [[the-geometry-of-lee-yang-tensors]]
+- [[a-locality-sensitive-hashing-framework-for-reducing-bounded-]]
+- [[a-polynomial-time-quantum-algorithm-for-the-dihedral-coset-p]]
+- [[cyclotomic-cosets-hidden-subgroup-and-quantum-sieving-algori]]
+- [[quantum-algorithms-for-opi-variants-beyond-locality-and-clas]]
+- [[regevs-reduction-as-a-candidate-quantum-algorithm-for-the-di]]
+- [[unconditional-correctness-of-recent-quantum-algorithms-for-f]]
+- [[when-delsarte-meets-regev-a-quantum-algorithm-for-sampling-d]]
+
+## Li
+*Mentioned in 7 entries*
+
+- [[a-practical-semi-free-start-collision-for-40-step-sha-256]]
+- [[chiral-gapped-states-are-universally-non-topological]]
+- [[collision-attacks-on-sha-2-39-step-sha-256-below-the-birthda]]
+- [[fully-anonymous-perfect-threshold-secret-sharing-explicit-on]]
+- [[noisy-subset-product]]
+- [[the-lovasz-number-is-not-alone-a-continuum-of-renyi-points-i]]
+- [[unravelling-the-li-haldane-conjecture-with-the-projected-ens]]
+
+## Wang
+*Mentioned in 7 entries*
+
+- [[density-and-hidden-structure-in-exact-code-weight-enumeratio]]
+- [[floquet-dressing-and-bath-spectral-effects-on-the-geometric-]]
+- [[into-the-graph-verse-2n3-bit-preimage-resistance-of-the-xor-]]
+- [[inverse-current-in-coupled-transport-a-quantum-thermodynamic]]
+- [[on-secure-sorting-and-its-application-to-privacy-preserving-]]
+- [[single-letter-formulas-for-bipartite-state-assisted-classica]]
+- [[three-dimensional-qca-that-are-not-stably-circuits]]
 
 ## Peter Shor
 *Mentioned in 7 entries*
@@ -429,6 +489,16 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[circuit-depth-optimization-of-quantum-partial-search-algorit]]
 - [[efficient-quantum-modular-reduction-crandall-reduction-and-i]]
 
+## Einstein
+*Mentioned in 6 entries*
+
+- [[correlated-true-randomness-and-the-epr-criterion-of-reality-]]
+- [[detector-that-misses-almost-half-its-photons-is-all-it-takes]]
+- [[einsteins-theory-of-brownian-motion-the-non-fickian-normal-d]]
+- [[minimal-spin-rotor-model-for-barnett-and-einstein--de-haas-p]]
+- [[new-research-shows-quantum-contextuality-on-large-scale]]
+- [[what-does-it-mean-to-be-quantum-a-physicist-explains-the-bas]]
+
 ## Lieb
 *Mentioned in 6 entries*
 
@@ -448,6 +518,16 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[now-available-mihir-bhaskar-our-svp-global-rd-presents-our-c]]
 - [[watch-on-tuesday-where-well-also-hear-from-jordan-shapiro-pr]]
 - [[were-building-the-connective-tissue-of-a-full-stack-quantum-]]
+
+## Bell
+*Mentioned in 6 entries*
+
+- [[a-journey-through-the-bell--chsh-inequality-in-quantum-field]]
+- [[anomalies-and-the-berry-phase-from-pi0ogammagamma-to-the-geo]]
+- [[another-triumph-of-locality-colliding-histories-skew-handsha]]
+- [[bell-inequality-violation-with-momentum-entangled-massive-pa]]
+- [[physical-probability-in-the-everett-interpretation-and-bell-]]
+- [[spurious-quantum-correlations]]
 
 ## Kohn
 *Mentioned in 6 entries*
@@ -499,14 +579,24 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[rewiring-democracy-series-on-the-renovator]]
 - [[separating-ais-technological-problems-from-its-capitalism-pr]]
 
-## Gorini
+## Ambainis
 *Mentioned in 6 entries*
 
+- [[a-proof-of-the-aaronson-ambainis-conjecture]]
+- [[a-proof-of-the-aaronson-ambainis-conjecture---physics-is-acc]]
+- [[parallel-quantum-advantage-with-limited-adaptivity-requires-]]
+- [[quantum-search-with-generalized-wildcards]]
+- [[quantum-time-space-tradeoffs-for-exponential-dynamic-program]]
+- [[reading-superconducting-qubits-while-suppressing-unwanted-st]]
+
+## Sudarshan
+*Mentioned in 6 entries*
+
+- [[a-sensitive-nonclassicality-certification-functional-for-con]]
 - [[another-legacy-of-andrzej-kossakowski-a-self-contained-deriv]]
-- [[egorov-type-semiclassical-limits-for-open-quantum-systems-wi]]
-- [[fast-forward-and-backward-creation-of-non-equilibrium-gibbs-]]
 - [[fifty-years-of-the-gkls-master-equation-foundations-and-earl]]
 - [[gaussian-and-qubit-semigroup-dynamics-beyond-gksl]]
+- [[quantum-dynamics-of-dynamics]]
 - [[quantum-like-models-of-cognition-and-decision-making-open-sy]]
 
 ## Ishai
@@ -519,16 +609,6 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[improving-gijs-key-recovery-for-classic-mceliece]]
 - [[quadratic-statistical-randomized-encoding-for-all-functions]]
 
-## Regev
-*Mentioned in 6 entries*
-
-- [[a-locality-sensitive-hashing-framework-for-reducing-bounded-]]
-- [[a-polynomial-time-quantum-algorithm-for-the-dihedral-coset-p]]
-- [[cyclotomic-cosets-hidden-subgroup-and-quantum-sieving-algori]]
-- [[quantum-algorithms-for-opi-variants-beyond-locality-and-clas]]
-- [[regevs-reduction-as-a-candidate-quantum-algorithm-for-the-di]]
-- [[unconditional-correctness-of-recent-quantum-algorithms-for-f]]
-
 ## Lee
 *Mentioned in 6 entries*
 
@@ -539,15 +619,25 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[pairswitch-efficient-galois-paired-key-switching-for-gentryl]]
 - [[trace-factored-bigswitch-for-matrix-friendly-fhe]]
 
-## Li
+## Kossakowski
 *Mentioned in 6 entries*
 
-- [[chiral-gapped-states-are-universally-non-topological]]
-- [[collision-attacks-on-sha-2-39-step-sha-256-below-the-birthda]]
-- [[fully-anonymous-perfect-threshold-secret-sharing-explicit-on]]
-- [[noisy-subset-product]]
-- [[the-lovasz-number-is-not-alone-a-continuum-of-renyi-points-i]]
-- [[unravelling-the-li-haldane-conjecture-with-the-projected-ens]]
+- [[egorov-type-semiclassical-limits-for-open-quantum-systems-wi]]
+- [[fast-forward-and-backward-creation-of-non-equilibrium-gibbs-]]
+- [[fifty-years-of-the-gkls-master-equation-foundations-and-earl]]
+- [[gaussian-and-qubit-semigroup-dynamics-beyond-gksl]]
+- [[quantum-dynamics-of-dynamics]]
+- [[quantum-like-models-of-cognition-and-decision-making-open-sy]]
+
+## Clauser
+*Mentioned in 6 entries*
+
+- [[a-journey-through-the-bell--chsh-inequality-in-quantum-field]]
+- [[a-multi-affine-geometric-framework-for-quantum-nonlocality-u]]
+- [[approaching-tsirelsons-bound-on-ising-half-chains-near-criti]]
+- [[entanglement-preservation-and-clauser-horne-nonlocality-in-e]]
+- [[exact-information-energy-cost-of-chsh-nonlocality-and-kcbs-c]]
+- [[unconditional-quantum-advantage-from-a-two-round-chsh-proble]]
 
 ## Xiuzhe Luo
 *Mentioned in 6 entries*
@@ -577,15 +667,6 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[quantum-physics-beyond-the-standard-model---animation-inspir]]
 - [[the-uncertainty-principle-uncertainty-relations-and-underlyi]]
 
-## Bell
-*Mentioned in 5 entries*
-
-- [[anomalies-and-the-berry-phase-from-pi0ogammagamma-to-the-geo]]
-- [[another-triumph-of-locality-colliding-histories-skew-handsha]]
-- [[bell-inequality-violation-with-momentum-entangled-massive-pa]]
-- [[physical-probability-in-the-everett-interpretation-and-bell-]]
-- [[spurious-quantum-correlations]]
-
 ## Sham
 *Mentioned in 5 entries*
 
@@ -595,22 +676,13 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[exchange-correlation-potentials-and-energies-from-inverse-ge]]
 - [[vertical-ionization-energies-from-inverse-generalized-kohn-s]]
 
-## Ambainis
+## Lindblad
 *Mentioned in 5 entries*
 
-- [[a-proof-of-the-aaronson-ambainis-conjecture]]
-- [[a-proof-of-the-aaronson-ambainis-conjecture---physics-is-acc]]
-- [[parallel-quantum-advantage-with-limited-adaptivity-requires-]]
-- [[quantum-time-space-tradeoffs-for-exponential-dynamic-program]]
-- [[reading-superconducting-qubits-while-suppressing-unwanted-st]]
-
-## Sudarshan
-*Mentioned in 5 entries*
-
-- [[a-sensitive-nonclassicality-certification-functional-for-con]]
 - [[another-legacy-of-andrzej-kossakowski-a-self-contained-deriv]]
 - [[fifty-years-of-the-gkls-master-equation-foundations-and-earl]]
 - [[gaussian-and-qubit-semigroup-dynamics-beyond-gksl]]
+- [[quantum-dynamics-of-dynamics]]
 - [[quantum-like-models-of-cognition-and-decision-making-open-sy]]
 
 ## Yang
@@ -622,6 +694,15 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[three-dimensional-qca-that-are-not-stably-circuits]]
 - [[tomonaga-luttinger-liquid-theory-for-one-dimensional-attract]]
 
+## Jain
+*Mentioned in 5 entries*
+
+- [[an-algebraic-geometry-lower-bound-against-the-eprint20261747]]
+- [[cryptanalysis-of-a-candidate-witness-encryption-scheme-for-a]]
+- [[extending-distinguishing-to-key-recovery-for-subfield-subcod]]
+- [[improving-gijs-key-recovery-for-classic-mceliece]]
+- [[refuting-the-noisy-k-lin-conjecture]]
+
 ## Knill
 *Mentioned in 5 entries*
 
@@ -630,24 +711,6 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[deterministic-interconversion-of-the-greenberger-horne-zeili]]
 - [[geometry-of-knill-laflamme-coefficients-for-pauli-error-dete]]
 - [[we-were-in-aspen-in-june-2000-for-a-quantum-computing-progra]]
-
-## Zhandry
-*Mentioned in 5 entries*
-
-- [[certified-randomness-without-structure-against-shallow-query]]
-- [[efficient-sisinfty-algorithms-with-fewer-columns]]
-- [[exponential-quantum-space-advantage-in-random-data-streams]]
-- [[simple-extremely-lossy-functions-from-small-exponent-hashing]]
-- [[the-power-of-permutable-prps-towards-trapdoor-permutations-w]]
-
-## Kossakowski
-*Mentioned in 5 entries*
-
-- [[egorov-type-semiclassical-limits-for-open-quantum-systems-wi]]
-- [[fast-forward-and-backward-creation-of-non-equilibrium-gibbs-]]
-- [[fifty-years-of-the-gkls-master-equation-foundations-and-earl]]
-- [[gaussian-and-qubit-semigroup-dynamics-beyond-gksl]]
-- [[quantum-like-models-of-cognition-and-decision-making-open-sy]]
 
 ## Su
 *Mentioned in 5 entries*
@@ -694,21 +757,12 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[scalable-tests-of-quantum-contextuality-from-stabilizer-test]]
 - [[the-mermin-peres-magic-square-game-with-three-or-more-player]]
 
-## Wang
+## Shimony
 *Mentioned in 5 entries*
 
-- [[density-and-hidden-structure-in-exact-code-weight-enumeratio]]
-- [[floquet-dressing-and-bath-spectral-effects-on-the-geometric-]]
-- [[inverse-current-in-coupled-transport-a-quantum-thermodynamic]]
-- [[on-secure-sorting-and-its-application-to-privacy-preserving-]]
-- [[three-dimensional-qca-that-are-not-stably-circuits]]
-
-## Clauser
-*Mentioned in 5 entries*
-
+- [[a-journey-through-the-bell--chsh-inequality-in-quantum-field]]
 - [[a-multi-affine-geometric-framework-for-quantum-nonlocality-u]]
 - [[approaching-tsirelsons-bound-on-ising-half-chains-near-criti]]
-- [[entanglement-preservation-and-clauser-horne-nonlocality-in-e]]
 - [[exact-information-energy-cost-of-chsh-nonlocality-and-kcbs-c]]
 - [[unconditional-quantum-advantage-from-a-two-round-chsh-proble]]
 
@@ -736,14 +790,6 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[bohmian-trajectories-in-a-bistable-potential-well]]
 - [[the-uncertainty-principle-uncertainty-relations-and-underlyi]]
 - [[water-simulation-of-famous-quantum-effect-reveals-unexpected]]
-
-## Einstein
-*Mentioned in 4 entries*
-
-- [[einsteins-theory-of-brownian-motion-the-non-fickian-normal-d]]
-- [[minimal-spin-rotor-model-for-barnett-and-einstein--de-haas-p]]
-- [[new-research-shows-quantum-contextuality-on-large-scale]]
-- [[what-does-it-mean-to-be-quantum-a-physicist-explains-the-bas]]
 
 ## Dylan Mahler
 *Mentioned in 4 entries*
@@ -801,13 +847,13 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[thank-you-to-our-customers-colleagues-partners-in-academia-a]]
 - [[the-quantum-age-is-not-next-it-is-already-here-our-ceo-nicco]]
 
-## Lindblad
+## Barath Raghavan
 *Mentioned in 4 entries*
 
-- [[another-legacy-of-andrzej-kossakowski-a-self-contained-deriv]]
-- [[fifty-years-of-the-gkls-master-equation-foundations-and-earl]]
-- [[gaussian-and-qubit-semigroup-dynamics-beyond-gksl]]
-- [[quantum-like-models-of-cognition-and-decision-making-open-sy]]
+- [[ais-as-modern-genies]]
+- [[anthropics-offer-to-fund-biology-research]]
+- [[measuring-the-tendency-of-ai-agents-to-go-rogue]]
+- [[why-ai-needs-a-genie-coefficient]]
 
 ## Goldreich
 *Mentioned in 4 entries*
@@ -833,13 +879,13 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[reducing-spatial-and-temporal-dimensionality-in-the-multidim]]
 - [[scaled-caldeira-leggett-dynamics-deterministic-trajectories-]]
 
-## Jain
+## Montanaro
 *Mentioned in 4 entries*
 
-- [[an-algebraic-geometry-lower-bound-against-the-eprint20261747]]
-- [[cryptanalysis-of-a-candidate-witness-encryption-scheme-for-a]]
-- [[extending-distinguishing-to-key-recovery-for-subfield-subcod]]
-- [[improving-gijs-key-recovery-for-classic-mceliece]]
+- [[exact-certification-of-a-positive-order-renyi-additivity-vio]]
+- [[fault-tolerant-cost-of-shallow-qaoa-on-near-symmetric-optimi]]
+- [[quantum-search-with-generalized-wildcards]]
+- [[the-quantum-kkl-inequality]]
 
 ## Zhang
 *Mentioned in 4 entries*
@@ -873,6 +919,14 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[improving-gijs-key-recovery-for-classic-mceliece]]
 - [[three-dimensional-qca-that-are-not-stably-circuits]]
 
+## Spekkens
+*Mentioned in 4 entries*
+
+- [[classical-limit-dissipation-of-spekkens-generalised-contextu]]
+- [[no-generalised-contextuality-from-the-vacuum]]
+- [[testing-the-classicality-of-spin-at-particle-colliders]]
+- [[warring-contextualities---provably-classical-vs-provably-non]]
+
 ## Canetti
 *Mentioned in 4 entries*
 
@@ -905,14 +959,6 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[quantum-geometric-fingerprint-of-superconducting-lifshitz-tr]]
 - [[unravelling-the-li-haldane-conjecture-with-the-projected-ens]]
 
-## Shimony
-*Mentioned in 4 entries*
-
-- [[a-multi-affine-geometric-framework-for-quantum-nonlocality-u]]
-- [[approaching-tsirelsons-bound-on-ising-half-chains-near-criti]]
-- [[exact-information-energy-cost-of-chsh-nonlocality-and-kcbs-c]]
-- [[unconditional-quantum-advantage-from-a-two-round-chsh-proble]]
-
 ## Holt
 *Mentioned in 4 entries*
 
@@ -944,6 +990,22 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[poisoned-cryptography-solving-direct-sum-lip-in-half-the-dim]]
 - [[subexponential-algorithms-for-lwe-via-rejection-sampling-on-]]
 - [[when-algebraic-structure-meets-too-many-hints]]
+
+## Hair
+*Mentioned in 4 entries*
+
+- [[a-note-on-extractable-witness-encryption-in-generic-groups]]
+- [[improved-ggm-witness-encryption-bypassing-rank-gap]]
+- [[public-coin-differing-input-obfuscation-from-koala-and-io]]
+- [[refuting-the-noisy-k-lin-conjecture]]
+
+## Sahai
+*Mentioned in 4 entries*
+
+- [[a-note-on-extractable-witness-encryption-in-generic-groups]]
+- [[improved-ggm-witness-encryption-bypassing-rank-gap]]
+- [[public-coin-differing-input-obfuscation-from-koala-and-io]]
+- [[refuting-the-noisy-k-lin-conjecture]]
 
 ## Loïc Henriet
 *Mentioned in 4 entries*
@@ -1045,13 +1107,6 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[ai-coding-assistants-are-getting-smarter]]
 - [[comments-on-ibms-acquisition-of-the-hrl-laboratories]]
 
-## Barath Raghavan
-*Mentioned in 3 entries*
-
-- [[ais-as-modern-genies]]
-- [[measuring-the-tendency-of-ai-agents-to-go-rogue]]
-- [[why-ai-needs-a-genie-coefficient]]
-
 ## Hohenberg
 *Mentioned in 3 entries*
 
@@ -1072,6 +1127,13 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[diameter-growth-of-u2n-under-cliff-metrics]]
 - [[group-theoretical-analysis-of-quantum-complexity-the-oscilla]]
 - [[the-geometry-of-quantum-complexity-in-open-systems]]
+
+## Deutsch
+*Mentioned in 3 entries*
+
+- [[closed-timelike-curve-decoding-on-quantum-hardware]]
+- [[noise-thresholds-for-quantum-advantage-in-the-bernstein-vazi]]
+- [[segment-lengths-in-query-optimal-exact-quantum-algorithms]]
 
 ## Ryu
 *Mentioned in 3 entries*
@@ -1094,19 +1156,19 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[triple-cryptanalysis-of-isogeny-based-vrfs-from-asiacrypt-20]]
 - [[unclonable-encryption-from-bb84-states-a-simultaneous-goldre]]
 
+## Ma
+*Mentioned in 3 entries*
+
+- [[cryptanalysis-of-a-candidate-witness-encryption-scheme-for-a]]
+- [[hessian-attacks-on-the-mazhandry-multilinear-map]]
+- [[parallel-kacs-walk-generates-pru]]
+
 ## Abrikosov
 *Mentioned in 3 entries*
 
 - [[approximate-vortex-lattices-of-atomic-fermi-superfluid-on-a-]]
 - [[embedding-paired-free-fermion-gaussian-states-into-gutzwille]]
 - [[observation-of-individual-vortex-penetration-in-a-coplanar-s]]
-
-## Montanaro
-*Mentioned in 3 entries*
-
-- [[exact-certification-of-a-positive-order-renyi-additivity-vio]]
-- [[fault-tolerant-cost-of-shallow-qaoa-on-near-symmetric-optimi]]
-- [[the-quantum-kkl-inequality]]
 
 ## Laflamme
 *Mentioned in 3 entries*
@@ -1164,13 +1226,6 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[extending-distinguishing-to-key-recovery-for-subfield-subcod]]
 - [[improving-gijs-key-recovery-for-classic-mceliece]]
 
-## Spekkens
-*Mentioned in 3 entries*
-
-- [[classical-limit-dissipation-of-spekkens-generalised-contextu]]
-- [[no-generalised-contextuality-from-the-vacuum]]
-- [[warring-contextualities---provably-classical-vs-provably-non]]
-
 ## Brakerski
 *Mentioned in 3 entries*
 
@@ -1191,6 +1246,13 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[jonah-force-hill-is-speaking-this-afternoon-at-the-rice-quan]]
 - [[today-marks-the-final-day-of-quantum-world-congress-2026-to-]]
 - [[xanadu-director-of-government-relations-jonah-force-hill-wil]]
+
+## Maldacena
+*Mentioned in 3 entries*
+
+- [[finite-cutoff-geometry-from-double-scaled-syk]]
+- [[the-jlms-formula-in-a-large-code-with-approximate-error-corr]]
+- [[toward-quantum-simulation-of-holographic-ground-states-costs]]
 
 ## Sumit Kapur
 *Mentioned in 3 entries*
@@ -1269,19 +1331,12 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[bell-scenarios-encode-classical-non-causality]]
 - [[moment-optimization-in-the-navascues-pironio-acin-hierarchy]]
 
-## Hair
+## Shmueli
 *Mentioned in 3 entries*
 
-- [[a-note-on-extractable-witness-encryption-in-generic-groups]]
-- [[improved-ggm-witness-encryption-bypassing-rank-gap]]
-- [[public-coin-differing-input-obfuscation-from-koala-and-io]]
-
-## Sahai
-*Mentioned in 3 entries*
-
-- [[a-note-on-extractable-witness-encryption-in-generic-groups]]
-- [[improved-ggm-witness-encryption-bypassing-rank-gap]]
-- [[public-coin-differing-input-obfuscation-from-koala-and-io]]
+- [[full-domain-trapdoor-one-way-permutations-from-indistinguish]]
+- [[on-the-power-of-indistinguishability-obfuscation-one-way-fun]]
+- [[the-power-of-permutable-prps-towards-trapdoor-permutations-w]]
 
 ## Bernstein
 *Mentioned in 3 entries*
@@ -1504,12 +1559,6 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[clifford-hierarchy-stabilizer-formalism-with-applications-to]]
 - [[unconditional-quantum-advantage-for-sampling-with-shallow-ci]]
 
-## Deutsch
-*Mentioned in 2 entries*
-
-- [[closed-timelike-curve-decoding-on-quantum-hardware]]
-- [[noise-thresholds-for-quantum-advantage-in-the-bernstein-vazi]]
-
 ## Robert Huang
 *Mentioned in 2 entries*
 
@@ -1600,11 +1649,11 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[comment-on-the-axiom-of-choice-and-the-no-signalling-princip]]
 - [[tracing-the-loop-non-causal-computation-partial-traces-posts]]
 
-## Ma
+## Erwin Schrodinger
 *Mentioned in 2 entries*
 
-- [[cryptanalysis-of-a-candidate-witness-encryption-scheme-for-a]]
-- [[parallel-kacs-walk-generates-pru]]
+- [[a-quantum-gravity-in-the-schrodinger-picture]]
+- [[was-schrodinger-ever-a-determinist]]
 
 ## Altland
 *Mentioned in 2 entries*
@@ -1629,6 +1678,12 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 
 - [[monotonicity-of-the-von-neumann-entropy-under-quantum-convol]]
 - [[the-clifford-hierarchy-from-clifford-stabilizers-in-2d]]
+
+## Fendley
+*Mentioned in 2 entries*
+
+- [[exact-matching-polynomial-solution-of-the-periodic-baxter-fe]]
+- [[on-the-quantum-complexity-of-free-fermions-in-disguise]]
 
 ## Leung
 *Mentioned in 2 entries*
@@ -1791,6 +1846,24 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 
 - [[a-non-robust-quantum-correlation-self-test]]
 - [[quantum-annealing-for-lattice-models-with-competing-long-ran]]
+
+## Raussendorf
+*Mentioned in 2 entries*
+
+- [[circuit-level-loss-performance-of-ffcc-and-rhg-codes-in-a-co]]
+- [[hierarchical-post-selection-of-resource-states-for-the-rhg-l]]
+
+## Harrington
+*Mentioned in 2 entries*
+
+- [[circuit-level-loss-performance-of-ffcc-and-rhg-codes-in-a-co]]
+- [[hierarchical-post-selection-of-resource-states-for-the-rhg-l]]
+
+## Goyal
+*Mentioned in 2 entries*
+
+- [[circuit-level-loss-performance-of-ffcc-and-rhg-codes-in-a-co]]
+- [[hierarchical-post-selection-of-resource-states-for-the-rhg-l]]
 
 ## Erwin Schrödinger
 *Mentioned in 2 entries*
@@ -1972,12 +2045,6 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[finite-degree-quantum-ldpc-codes-reaching-the-gilbert-varsha]]
 - [[spatially-coupled-mackay-nealhsu-anastasopoulos-css-codes-ac]]
 
-## Maldacena
-*Mentioned in 2 entries*
-
-- [[finite-cutoff-geometry-from-double-scaled-syk]]
-- [[the-jlms-formula-in-a-large-code-with-approximate-error-corr]]
-
 ## Don Garrison
 *Mentioned in 2 entries*
 
@@ -2013,6 +2080,12 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 
 - [[on-quantum-functionals-for-higher-order-tensors]]
 - [[the-lovasz-number-is-not-alone-a-continuum-of-renyi-points-i]]
+
+## Carcassi
+*Mentioned in 2 entries*
+
+- [[entropy-and-covariance-at-a-fixed-action-law-in-classical-me]]
+- [[unbounded-operators-physicality-and-modality-in-quantum-theo]]
 
 ## Mancinska
 *Mentioned in 2 entries*
@@ -2097,6 +2170,12 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 
 - [[oxford-quantum-circuits-appoints-simon-phillips-as-chief-pro]]
 - [[whos-news-strategic-appointments-at-d-wave-quantum-oxford-qu]]
+
+## Valiant
+*Mentioned in 2 entries*
+
+- [[incrementally-verifiable-computation-in-the-random-oracle-mo]]
+- [[incrementally-verifiable-computation-without-extraction]]
 
 ## Lobillo
 *Mentioned in 2 entries*
@@ -2296,6 +2375,12 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[one-bit-per-gate-distributed-garbling-and-constant-round-mal]]
 - [[tight-post-quantum-multi-key-security-of-the-fx-construction]]
 
+## Lin
+*Mentioned in 2 entries*
+
+- [[evasive-inner-product-functional-encryption-is-broken-too]]
+- [[infinite-dimensional-extension-of-the-linear-combination-of-]]
+
 ## Zhu
 *Mentioned in 2 entries*
 
@@ -2355,6 +2440,12 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 
 - [[optimal-learning-of-quantum-channels-in-diamond-distance]]
 - [[upper-and-lower-bounds-for-few-copy-gaussian-tomography-and-]]
+
+## Hayashi
+*Mentioned in 2 entries*
+
+- [[saturating-the-bayesian-nagaoka-hayashi-bound-within-numeric]]
+- [[single-letter-formulas-for-bipartite-state-assisted-classica]]
 
 ## John Martinis
 *Mentioned in 2 entries*
@@ -2434,8 +2525,26 @@ Auto-generated index of people extracted from wiki entries. 327 people with 2+ m
 - [[accelerating-computing-with-light]]
 - [[quantum-ingenuity-can-sidestep-limits-of-conventional-chipsw]]
 
+## den Boer
+*Mentioned in 2 entries*
+
+- [[oblivious-transfer-via-interventional-four-card-cyclic-shuff]]
+- [[separating-the-discrete-logarithm-and-computational-diffiehe]]
+
 ## Chris Weedbrook
 *Mentioned in 2 entries*
 
 - [[change-in-plans-new-date-coming-soon-stay-tuned]]
 - [[xanadu-founder-and-ceo-dr-cweedbrook-will-be-hosting-an-ama-]]
+
+## Jafari
+*Mentioned in 2 entries*
+
+- [[separating-the-convec-sets-of-mixed-linear-and-abelian-secre]]
+- [[torsion-sensitive-lower-bounds-for-homomorphic-secret-sharin]]
+
+## Khazaei
+*Mentioned in 2 entries*
+
+- [[separating-the-convec-sets-of-mixed-linear-and-abelian-secre]]
+- [[torsion-sensitive-lower-bounds-for-homomorphic-secret-sharin]]

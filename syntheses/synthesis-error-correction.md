@@ -1,48 +1,48 @@
 ---
 title: "Synthesis: Error-Correction"
-date: "2026-12-20"
-updated: "2026-12-20"
+date: "2026-12-27"
+updated: "2026-12-27"
 source: "agent"
 category: "syntheses"
 tags: [synthesis, error-correction, auto-generated]
 url: ""
-summary: "Auto-generated synthesis of 1538 entries about error-correction"
-last_verified: "2026-12-20"
-review_by: "2026-12-20"
+summary: "Auto-generated synthesis of 1590 entries about error-correction"
+last_verified: "2026-12-27"
+review_by: "2026-12-27"
 stale: false
 ---
 
-# Error-Correction: AI Knowledge Wiki Overview
+# Error-Correction: Knowledge Wiki Synthesis
 
-## Current State
-Quantum error correction (QEC) is rapidly maturing from theoretical foundations into large-scale, real-time implementations, driven by advances in decoder design, novel code architectures, and hardware integration. The field is transitioning from proof-of-concept demonstrations toward fault-tolerant quantum computation capable of running practical algorithms. Achieving low error rates at scale remains the central engineering challenge.
+## Overview
+Quantum error correction (QEC) has advanced rapidly from theoretical frameworks to large-scale, real-time implementations, emerging as the critical bottleneck between current noisy quantum hardware and fault-tolerant quantum computing. Researchers are now demonstrating decoders operating at megaqubit scales with error rates as low as one in ten million, even under significant noise conditions (~8.5%). The field is maturing from academic research into active industrial deployment, with major technology companies and specialized startups racing to solve decoding speed, scalability, and hardware integration challenges.
 
 ---
 
 ## Key Developments
-- **Hierarchical QEC schemes** concatenating hypergraph product codes with rotated surface codes are demonstrating improved performance thresholds
-- **Real-time, large-scale decoding** at megaqubit scale has been demonstrated, addressing a critical speed bottleneck
-- **AI/reinforcement learning** is being applied (notably by Google) to optimize error correction strategies dynamically
-- **Single-CPU decoders** (IonQ) are targeting hardware-efficient error correction to reduce overhead
-- Researchers have achieved error rates as low as **one in ten million** at 8.5% noise levels
-- **Quantum LDPC codes** (including CPM-based and pair-partition constructions) are advancing as scalable alternatives to surface codes
-- **Entanglement distillation** methods are enabling distributed surface code patch connections without postselection
+- **Hierarchical QEC schemes** concatenating hypergraph product codes with rotated surface codes show promise for improved logical error suppression
+- **First large-scale real-time decoder** demonstrated at megaqubit scale (Min Ye, Andrii Maksymov, Nicolas Delfosse)
+- **AI/reinforcement learning** applied by Google to optimize QEC strategies dynamically
+- **IonQ** targeting decoder bottlenecks with single-CPU decoding architectures
+- **Graph state generation** in linear optics advancing as an alternative QEC resource
+- **Distributed QEC** via entanglement distillation enabling surface code patch connectivity without postselection
+- Improved decoding strategies substantially reducing **computational overhead** for fault-tolerant operation
 
 ---
 
 ## Key Players
-| Organization | Focus Area |
+| Organization | Focus |
 |---|---|
-| **Google** | AI-driven QEC, surface codes |
-| **Microsoft** | Logical qubit software & error correction |
-| **IonQ** | Hardware-efficient single-CPU decoders |
-| **QuTech** | Open-architecture superconducting systems |
-| **Riverlane** | Dedicated decoding hardware & software |
+| Google | AI-driven QEC, surface codes |
+| Microsoft | Logical qubit software/error correction |
+| IonQ | Single-CPU decoder hardware |
+| Riverlane | Dedicated decoding hardware/software |
+| QuTech | Open-architecture superconducting systems |
 
 ---
 
 ## Outlook
-Error correction is converging toward **fault-tolerant execution of full quantum algorithms**, with decoder speed and resource overhead as the primary remaining barriers. Hybrid approaches combining classical AI, improved code families, and modular hardware architectures are expected to deliver commercially relevant logical qubit systems within the next several years.
+Error correction is transitioning from proof-of-concept to **engineering discipline**, with near-term priorities focused on real-time decoder performance, hardware co-design, and reducing resource overhead. As logical qubit fidelity improves, QEC will unlock practical quantum advantage for high-impact applications in chemistry, cryptography, and optimization—though fully fault-tolerant systems at commercial scale remain several years away.
 
 ## Source Entries
 

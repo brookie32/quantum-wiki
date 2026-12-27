@@ -14,7 +14,7 @@ stale: false
 
 # All Models
 
-Auto-generated index of models extracted from wiki entries. 33 models with 2+ mentions.
+Auto-generated index of models extracted from wiki entries. 35 models with 2+ mentions.
 
 ## Claude
 *Mentioned in 13 entries*
@@ -148,6 +148,12 @@ Auto-generated index of models extracted from wiki entries. 33 models with 2+ me
 - [[trainability-and-mode-separation-of-mixed-iqp-qcbms]]
 - [[trained-iqp-born-machines-are-classically-sampleable-at-thei]]
 
+## RBM
+*Mentioned in 2 entries*
+
+- [[local-connectivity-in-quantum-generative-models-when-less-is]]
+- [[longitudinal-field-driven-transition-in-a-non-integrable-non]]
+
 ## Kolmogorov-Arnold Networks
 *Mentioned in 2 entries*
 
@@ -249,3 +255,9 @@ Auto-generated index of models extracted from wiki entries. 33 models with 2+ me
 
 - [[grow-compress-and-perturb-a-hybrid-quantum-classical-pathway]]
 - [[researchers-cut-variational-quantum-eigensolver-energy-error]]
+
+## DeepVariant
+*Mentioned in 2 entries*
+
+- [[quantum-machine-learning-heads-on-deepvariant-representation]]
+- [[scientists-are-using-google-ai-to-help-restore-giant-kelp-fo]]
